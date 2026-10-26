@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>English–Khmer Dictionary | វចនានុក្រមអង់គ្លេស–ខ្មែរ</title>
+  <meta name="description" content="Look up English words and get Khmer translations, parts of speech and example sentences.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1f3fa8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Khmer Dic">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#q">Skip to search</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <div class="header-titles">
+        <h1>
+          <span class="title-km" lang="km">វចនានុក្រមអង់គ្លេស–ខ្មែរ</span>
+          <span class="title-en">English–Khmer Dictionary</span>
+        </h1>
+        <p class="stats" id="stats"></p>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn btn-install" id="install-btn" hidden>
+          <span aria-hidden="true">📲</span>
+          <span>Install App · <span lang="km">ដំឡើងលើទូរសព្ទ</span></span>
+        </button>
+        <span class="badge-status" id="offline-badge" title="អាចប្រើប្រាស់ Offline បាន ១០០%">⚡ Offline Ready</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <search class="search-panel">
+      <form id="search-form">
+        <label class="visually-hidden" for="q">Search a word · ស្វែងរកពាក្យ</label>
+        <div class="search-row">
+          <input
+            type="search"
+            id="q"
+            name="q"
+            placeholder="Search English or Khmer · ស្វែងរកពាក្យ…"
+            inputmode="search"
+            enterkeyhint="search"
+            autocomplete="off"
+            autocapitalize="none"
+            spellcheck="false"
+            autofocus>
+          <button type="submit" class="btn btn-primary">Search <span lang="km">ស្វែងរក</span></button>
+          <button type="button" class="btn" id="random-btn" title="Random word">
+            <span aria-hidden="true">🎲</span> Random
+          </button>
+        </div>
+        <fieldset class="filters">
+          <legend class="visually-hidden">Filter by part of speech · ថ្នាក់ពាក្យ</legend>
+          <div class="chips" id="pos-filters"></div>
+        </fieldset>
+      </form>
+      <p class="hint">Tip: press <kbd>/</kbd> to search, <kbd>↓</kbd> to move into the results.</p>
+    </search>
+
+    <div class="layout">
+      <section class="results-panel" aria-labelledby="results-title">
+        <h2 id="results-title">Words <span class="count" id="result-count"></span></h2>
+        <p class="notice" id="notice" role="status"></p>
+        <ul class="results" id="results"></ul>
+      </section>
+
+      <article class="detail-panel" id="detail" tabindex="-1" aria-live="polite"></article>
+
+      <aside class="extras" aria-label="Saved words">
+        <section>
+          <h2>★ Favorites <span lang="km">ពាក្យចូលចិត្ត</span></h2>
+          <ul class="word-chips" id="favorites"></ul>
+        </section>
+        <section>
+          <div class="section-head">
+            <h2>Recent <span lang="km">ពាក្យថ្មីៗ</span></h2>
+            <button type="button" class="link-btn" id="clear-history">Clear</button>
+          </div>
+          <ul class="word-chips" id="history"></ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>Add more words in <code>src/data/dictionary.js</code>, or import thousands with <code>tools/import-csv.js</code>. Pronunciation uses your browser's built-in English voice.</p>
+    <p id="attribution"></p>
+  </footer>
+
+  <!-- iOS Safari Install Guide Modal -->
+  <div class="modal-backdrop" id="ios-install-modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <h3 id="modal-title">របៀបដំឡើងលើ iPhone / iPad</h3>
+        <button type="button" class="btn-close" id="close-modal-btn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <ol class="install-steps">
+          <li>បើកគេហទំព័រនេះដោយប្រើកម្មវិធី <strong>Safari</strong>។</li>
+          <li>ចុចលើប៊ូតុង <strong>Share</strong> (រូបសញ្ញា <span class="share-icon">📤</span> នៅផ្នែកខាងក្រោមនៃអេក្រង់)។</li>
+          <li>អូសចុះក្រោមបន្តិច រួចជ្រើសរើសយក <strong>«Add to Home Screen»</strong> (ឬ <strong>«បន្ថែមទៅអេក្រង់ដើម»</strong>)។</li>
+          <li>ចុចប៊ូតុង <strong>«Add»</strong> (បន្ថែម) នៅជ្រុងខាងស្តាំខាងលើ ជាការស្រេច!</li>
+        </ol>
+        <p class="modal-note">⚡ បន្ទាប់ពីដំឡើងរួច លោកអ្នកអាចបើកប្រើបានភ្លាមៗពីអេក្រង់ដើមទូរសព្ទ ដោយមិនបាច់ភ្ជាប់អ៊ីនធឺណិតឡើយ។</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/data/dictionary.js"></script>
+  <script src="src/data/shards/manifest.js"></script>
+  <script src="src/services/search.js"></script>
+  <script src="src/services/loader.js"></script>
+  <script src="src/services/storage.js"></script>
+  <script src="src/services/speech.js"></script>
+  <script src="src/services/pwa.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

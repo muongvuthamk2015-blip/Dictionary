@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded Background -->
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+
+  <!-- Inner Book Container -->
+  <g filter="url(#shadow)">
+    <!-- Book Back / Cover -->
+    <path d="M96 112 C96 98 108 86 122 86 L390 86 C404 86 416 98 416 112 L416 400 C416 414 404 426 390 426 L122 426 C108 426 96 414 96 400 Z" fill="#0f172a" />
+    
+    <!-- Open Book Pages Left & Right -->
+    <path d="M120 120 L248 136 L248 396 L120 380 Z" fill="#f8fafc" />
+    <path d="M264 136 L392 120 L392 380 L264 396 Z" fill="#f1f5f9" />
+    
+    <!-- Book Spine -->
+    <rect x="248" y="130" width="16" height="270" fill="#cbd5e1" rx="4" />
+
+    <!-- Ribbon Bookmark -->
+    <path d="M250 86 L250 200 L256 186 L262 200 L262 86 Z" fill="url(#gold)" />
+  </g>
+
+  <!-- Bilingual Characters -->
+  <!-- 'EN' on Left Page -->
+  <text x="184" y="270" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="64" fill="#0284c7" text-anchor="middle">EN</text>
+  
+  <!-- 'ខ្មែរ' on Right Page -->
+  <text x="328" y="270" font-family="'Khmer OS Siemreap', 'Kantumruy Pro', 'Khmer OS', sans-serif" font-weight="bold" font-size="52" fill="#0369a1" text-anchor="middle">ខ្មែរ</text>
+
+  <!-- Subtitle Lines / Decorative dots -->
+  <circle cx="184" cy="320" r="6" fill="#94a3b8" />
+  <circle cx="204" cy="320" r="4" fill="#cbd5e1" />
+  <circle cx="164" cy="320" r="4" fill="#cbd5e1" />
+
+  <circle cx="328" cy="320" r="6" fill="#94a3b8" />
+  <circle cx="348" cy="320" r="4" fill="#cbd5e1" />
+  <circle cx="308" cy="320" r="4" fill="#cbd5e1" />
+</svg>

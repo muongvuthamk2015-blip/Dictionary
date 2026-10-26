@@ -1,0 +1,32 @@
+{
+  "name": "វចនានុក្រមអង់គ្លេស–ខ្មែរ (English–Khmer Dictionary)",
+  "short_name": "Khmer Dic",
+  "description": "Offline English–Khmer bilingual dictionary with over 10,900 curated words, parts of speech, definitions, and bilingual examples.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "lang": "km",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
