@@ -88,6 +88,14 @@
         color: '#ff0000',
         tagline: 'ស្តាប់ជនជាតិដើមនិយាយក្នុង YouTube',
       },
+      thesaurus: {
+        name: 'Thesaurus.com',
+        kmName: 'Thesaurus (ពាក្យន័យដូច)',
+        url: `https://www.thesaurus.com/browse/${encodeURIComponent(lower)}`,
+        icon: '🔄',
+        color: '#d97706',
+        tagline: 'ស្វែងរកពាក្យន័យដូច & ន័យផ្ទុយរាប់ម៉ឺនពាក្យ',
+      },
     };
   }
 
@@ -132,17 +140,24 @@
         word: first.word || clean,
         phonetic: first.phonetic || (first.phonetics && first.phonetics[0] && first.phonetics[0].text) || '',
         audioUrl: audioObj ? audioObj.audio : '',
-        meanings: (first.meanings || []).map((m) => ({
-          partOfSpeech: m.partOfSpeech || '',
-          definitions: (m.definitions || []).slice(0, 4).map((d) => ({
-            definition: d.definition || '',
-            example: d.example || '',
-            synonyms: (d.synonyms || []).slice(0, 5),
-            antonyms: (d.antonyms || []).slice(0, 5),
-          })),
-          synonyms: (m.synonyms || []).slice(0, 6),
-          antonyms: (m.antonyms || []).slice(0, 6),
-        })),
+        meanings: (first.meanings || []).map((m) => {
+          const defSyns = (m.definitions || []).flatMap((d) => d.synonyms || []);
+          const allSyns = Array.from(new Set([...(m.synonyms || []), ...defSyns])).filter(Boolean);
+          const defAnts = (m.definitions || []).flatMap((d) => d.antonyms || []);
+          const allAnts = Array.from(new Set([...(m.antonyms || []), ...defAnts])).filter(Boolean);
+
+          return {
+            partOfSpeech: m.partOfSpeech || '',
+            definitions: (m.definitions || []).slice(0, 4).map((d) => ({
+              definition: d.definition || '',
+              example: d.example || '',
+              synonyms: (d.synonyms || []).slice(0, 6),
+              antonyms: (d.antonyms || []).slice(0, 6),
+            })),
+            synonyms: allSyns.slice(0, 10),
+            antonyms: allAnts.slice(0, 8),
+          };
+        }),
         sourceUrls: first.sourceUrls || [],
       };
 

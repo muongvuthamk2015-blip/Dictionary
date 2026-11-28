@@ -3,7 +3,7 @@
  * Provides 100% offline functionality for all 10,961+ words.
  */
 
-const CACHE_NAME = 'khmer-dic-v2.2';
+const CACHE_NAME = 'khmer-dic-v2.3';
 
 // All alphabet shards A-Z and _
 const SHARD_FILES = [
@@ -18,6 +18,7 @@ const PRECACHE_URLS = [
   './src/styles.css',
   './src/app.js',
   './src/data/dictionary.js',
+  './src/data/thesaurus.js',
   './src/data/shards/manifest.js',
   './src/services/search.js',
   './src/services/loader.js',

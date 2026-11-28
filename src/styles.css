@@ -561,6 +561,9 @@ code { font-size: .9em; background: var(--surface-2); padding: .1rem .35rem; bor
 .ext-link-btn.youglish {
   border-left: 3px solid #ff0000;
 }
+.ext-link-btn.thesaurus {
+  border-left: 3px solid #d97706;
+}
 
 .ext-icon {
   font-size: 1rem;
@@ -720,6 +723,101 @@ code { font-size: .9em; background: var(--surface-2); padding: .1rem .35rem; bor
   background: var(--brand);
   color: var(--brand-ink);
   border-color: var(--brand);
+}
+
+/* ───────── Offline Thesaurus (Synonyms & Antonyms) ───────── */
+.thesaurus-panel {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: color-mix(in srgb, #d97706 6%, var(--surface-2));
+  border: 1px solid color-mix(in srgb, #d97706 25%, var(--border));
+  border-radius: 12px;
+}
+
+.thesaurus-title {
+  margin: 0 0 .75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.thesaurus-icon {
+  font-size: 1.1rem;
+}
+
+.km-syn-box, .en-syn-box, .en-ant-box {
+  margin-top: .6rem;
+  font-size: .92rem;
+  line-height: 1.6;
+}
+
+.km-syn-box {
+  background: var(--surface);
+  padding: .5rem .75rem;
+  border-radius: 8px;
+  border: 1px dashed color-mix(in srgb, #d97706 35%, var(--border));
+}
+
+.syn-label {
+  font-weight: 700;
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.ant-label {
+  font-weight: 700;
+  color: #dc2626;
+  font-size: .85rem;
+}
+
+.km-syn-text {
+  font-family: var(--font-km);
+  font-weight: 500;
+  color: var(--text);
+}
+
+.thes-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem;
+  margin-top: .35rem;
+}
+
+.antonyms-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .35rem;
+  margin-top: .4rem;
+  font-size: .85rem;
+}
+
+.antonyms-label {
+  font-weight: 700;
+  color: #dc2626;
+  font-size: .8rem;
+}
+
+.antonym-chip {
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, #dc2626 40%, var(--border));
+  padding: .1rem .45rem;
+  border-radius: 4px;
+  color: #dc2626;
+  cursor: pointer;
+  font-size: .82rem;
+  font-weight: 500;
+  transition: all .15s ease;
+}
+
+.antonym-chip:hover {
+  background: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
 }
 
 /* ───────── Not Found & Translation Cards ───────── */

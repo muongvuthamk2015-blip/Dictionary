@@ -279,6 +279,13 @@
               rel: 'noopener noreferrer',
               title: urls.youglish.tagline,
             }, h('span', { class: 'ext-icon' }, '▶️'), h('span', null, 'YouGlish (ស្តាប់វីដេអូ)')),
+            urls.thesaurus ? h('a', {
+              class: 'ext-link-btn thesaurus',
+              href: urls.thesaurus.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+              title: urls.thesaurus.tagline,
+            }, h('span', { class: 'ext-icon' }, '🔄'), h('span', null, 'Thesaurus.com')) : null,
             h('a', {
               class: 'ext-link-btn',
               href: urls.wiktionary.url,
@@ -293,6 +300,54 @@
     const groups = POS_ORDER
       .map((pos) => ({ pos, senses: entry.senses.filter((s) => s.pos === pos) }))
       .filter((g) => g.senses.length);
+
+    // Offline Thesaurus: Synonyms & Antonyms
+    const wordKey = entry.word.toLowerCase();
+    const thesEntry = (window.KD.thesaurus && window.KD.thesaurus[wordKey]) || null;
+    const thesaurusSection = thesEntry
+      ? h('section', { class: 'thesaurus-panel' },
+          h('h3', { class: 'thesaurus-title' },
+            h('span', { class: 'thesaurus-icon' }, '🔄'),
+            h('span', null, 'ពាក្យន័យដូច & ស្រដៀង · Synonyms & Related Words'),
+          ),
+          thesEntry.kmSyn
+            ? h('div', { class: 'km-syn-box' },
+                h('span', { class: 'syn-label' }, 'ន័យស្រដៀងជាភាសាខ្មែរ: '),
+                h('span', { class: 'km-syn-text', lang: 'km' }, thesEntry.kmSyn),
+              )
+            : null,
+          thesEntry.syn && thesEntry.syn.length
+            ? h('div', { class: 'en-syn-box' },
+                h('span', { class: 'syn-label' }, 'Synonyms (ពាក្យអង់គ្លេសន័យដូច): '),
+                h('div', { class: 'thes-chips' },
+                  ...thesEntry.syn.map((synWord) =>
+                    h('button', {
+                      type: 'button',
+                      class: 'synonym-chip',
+                      title: `Search "${synWord}" · ស្វែងរក "${synWord}"`,
+                      on: { click: () => openWord(synWord, true) },
+                    }, synWord)
+                  )
+                ),
+              )
+            : null,
+          thesEntry.ant && thesEntry.ant.length
+            ? h('div', { class: 'en-ant-box' },
+                h('span', { class: 'ant-label' }, 'Antonyms (ពាក្យន័យផ្ទុយ): '),
+                h('div', { class: 'thes-chips' },
+                  ...thesEntry.ant.map((antWord) =>
+                    h('button', {
+                      type: 'button',
+                      class: 'antonym-chip',
+                      title: `Search "${antWord}" · ស្វែងរក "${antWord}"`,
+                      on: { click: () => openWord(antWord, true) },
+                    }, antWord)
+                  )
+                ),
+              )
+            : null,
+        )
+      : null;
 
     // Live In-Depth English Definition container
     const enDefSection = h('section', { class: 'en-def-section' });
@@ -340,6 +395,7 @@
           ),
         ),
       ),
+      thesaurusSection,
       enDefSection,
     );
 
@@ -423,6 +479,19 @@
                         title: `Search "${syn}"`,
                         on: { click: () => openWord(syn, true) },
                       }, syn)
+                    )
+                  )
+                : null,
+              m.antonyms && m.antonyms.length
+                ? h('div', { class: 'antonyms-container' },
+                    h('span', { class: 'antonyms-label' }, 'Antonyms (ពាក្យផ្ទុយ):'),
+                    ...m.antonyms.map((ant) =>
+                      h('button', {
+                        type: 'button',
+                        class: 'antonym-chip',
+                        title: `Search "${ant}"`,
+                        on: { click: () => openWord(ant, true) },
+                      }, ant)
                     )
                   )
                 : null
