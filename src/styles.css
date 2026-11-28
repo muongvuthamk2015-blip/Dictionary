@@ -892,6 +892,96 @@ code { font-size: .9em; background: var(--surface-2); padding: .1rem .35rem; bor
   text-align: start;
 }
 
+/* ───────── Auto Live Translation Card ───────── */
+.live-trans-loading {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  padding: 1.25rem 1.5rem;
+  background: color-mix(in srgb, var(--brand) 6%, var(--surface-2));
+  border: 1px dashed color-mix(in srgb, var(--brand) 40%, var(--border));
+  border-radius: 12px;
+  text-align: start;
+}
+
+.live-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid color-mix(in srgb, var(--brand) 25%, transparent);
+  border-top-color: var(--brand);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.live-loading-info strong {
+  display: block;
+  font-size: .95rem;
+  color: var(--brand);
+  margin-bottom: .25rem;
+}
+
+.live-loading-info p {
+  margin: 0;
+  font-size: .85rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.live-entry-banner {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.25rem;
+}
+
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .25rem .65rem;
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 700;
+  background: color-mix(in srgb, #10b981 12%, var(--surface));
+  color: #059669;
+  border: 1px solid color-mix(in srgb, #10b981 30%, transparent);
+}
+
+.live-main-translation {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--brand);
+  padding: 1.1rem 1.25rem;
+  border-radius: 10px;
+  margin-bottom: 1.25rem;
+  text-align: start;
+}
+
+.live-trans-text {
+  font-family: var(--font-km);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--brand);
+  margin: 0 0 .5rem;
+  line-height: 1.5;
+}
+
+.live-alts-box {
+  margin-top: .5rem;
+  font-size: .92rem;
+  color: var(--muted);
+  border-top: 1px dashed var(--border);
+  padding-top: .5rem;
+  line-height: 1.6;
+}
+
 .not-found-card h3 {
   margin: 0 0 .5rem;
   font-size: 1.1rem;

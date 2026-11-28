@@ -169,9 +169,92 @@
     }
   }
 
+  const transCache = new Map();
+
+  /**
+   * Fetches automatic live translation & English definitions for any word
+   * not found in the local offline database.
+   */
+  async function fetchLiveTranslation(query) {
+    const raw = query.trim();
+    const clean = getCleanWord(raw);
+    if (!clean) return null;
+
+    const cacheKey = clean.toLowerCase();
+    if (transCache.has(cacheKey)) {
+      return transCache.get(cacheKey);
+    }
+
+    const khmer = isKhmer(clean);
+    const sl = khmer ? 'km' : 'en';
+    const tl = khmer ? 'en' : 'km';
+
+    let translation = '';
+    let alternatives = [];
+
+    // Parallel fetch: Google Translate + Free Dictionary API
+    const gTranslatePromise = (async () => {
+      try {
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 6000);
+        const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${sl}&tl=${tl}&dt=t&dt=bd&dt=rm&q=${encodeURIComponent(clean)}`;
+        const resp = await fetch(url, { signal: controller.signal });
+        clearTimeout(timeoutId);
+        if (resp.ok) {
+          const json = await resp.json();
+          if (Array.isArray(json) && json[0]) {
+            translation = json[0].map((chunk) => chunk[0]).filter(Boolean).join('');
+          }
+          if (Array.isArray(json[1])) {
+            json[1].forEach((block) => {
+              if (Array.isArray(block) && Array.isArray(block[1])) {
+                alternatives.push(...block[1]);
+              }
+            });
+          }
+        }
+      } catch (err) {
+        console.warn('[OnlineDict] Google Translate fetch error:', err.message);
+      }
+    })();
+
+    const enDefPromise = (!khmer && !clean.includes(' '))
+      ? fetchEnglishDefinition(clean).catch(() => null)
+      : Promise.resolve(null);
+
+    await Promise.all([gTranslatePromise, enDefPromise]);
+    const enDef = await enDefPromise;
+
+    if (!translation && (!enDef || enDef.notFound || enDef.offline)) {
+      const failed = { notFound: true, word: clean };
+      transCache.set(cacheKey, failed);
+      return failed;
+    }
+
+    const uniqueAlts = Array.from(new Set(alternatives))
+      .filter((a) => a && a.trim() !== translation.trim())
+      .slice(0, 8);
+
+    const result = {
+      word: clean,
+      rawQuery: raw,
+      isKhmer: khmer,
+      translation: translation || (enDef && enDef.meanings && enDef.meanings[0] && enDef.meanings[0].definitions[0] && enDef.meanings[0].definitions[0].definition) || '',
+      alternatives: uniqueAlts,
+      phonetic: (enDef && enDef.phonetic) || '',
+      audioUrl: (enDef && enDef.audioUrl) || '',
+      meanings: (enDef && enDef.meanings) || [],
+      isLive: true,
+    };
+
+    transCache.set(cacheKey, result);
+    return result;
+  }
+
   window.KD.online = {
     buildUrls,
     fetchEnglishDefinition,
+    fetchLiveTranslation,
     isKhmer,
   };
 })();

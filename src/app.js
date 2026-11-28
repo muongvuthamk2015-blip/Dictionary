@@ -525,73 +525,174 @@
 
   function renderNotFound(suggestions) {
     const query = state.query.trim();
-    const urls = online ? online.buildUrls(query) : null;
+    if (!query) return;
 
-    const notFoundActionCard = urls
-      ? h('div', { class: 'not-found-card' },
-          h('h3', null, '🌐 ស្វែងរកការបកប្រែ & ការពន្យល់អនឡាញ'),
-          h('p', { class: 'not-found-desc' },
-            'ពាក្យនេះមិនទាន់មានក្នុងទិន្នន័យ Offline ទេ។ លោកអ្នកអាចស្វែងរកការបកប្រែច្បាស់ៗតាមរយៈសេវាកម្មខាងក្រោម៖'
+    if (!online || !online.fetchLiveTranslation) {
+      renderOfflineNotFound(query, suggestions);
+      return;
+    }
+
+    // Show live loading state immediately in detail panel
+    els.detail.replaceChildren(
+      h('header', { class: 'entry-head' },
+        h('h2', { lang: online.isKhmer(query) ? 'km' : 'en' }, query),
+      ),
+      h('div', { class: 'live-trans-loading' },
+        h('div', { class: 'live-spinner' }),
+        h('div', { class: 'live-loading-info' },
+          h('strong', null, 'កំពុងទាញយកការបកប្រែ & និយមន័យពី Online ដោយស្វ័យប្រវត្តិ...'),
+          h('p', null, 'ពាក្យនេះមិនទាន់មានក្នុងទិន្នន័យ Backup (Offline) ទេ។ កម្មវិធីកំពុងភ្ជាប់ Google Translate & វចនានុក្រមអនឡាញដើម្បីបកប្រែជូនភ្លាមៗ...'),
+        ),
+      ),
+    );
+
+    online.fetchLiveTranslation(query).then((res) => {
+      if (state.query.trim() !== query) return;
+
+      if (!res || res.notFound || (!res.translation && (!res.meanings || !res.meanings.length))) {
+        renderOfflineNotFound(query, suggestions);
+        return;
+      }
+
+      renderLiveEntry(res, suggestions);
+    }).catch((err) => {
+      console.warn('[LiveTranslation] Error:', err);
+      if (state.query.trim() === query) {
+        renderOfflineNotFound(query, suggestions);
+      }
+    });
+  }
+
+  function renderLiveEntry(res, suggestions) {
+    const speakButton = speech.supported
+      ? h('button', {
+          type: 'button',
+          class: 'icon-btn',
+          'aria-label': `Pronounce “${res.word}”`,
+          title: 'Pronounce · ស្តាប់សំឡេង',
+          on: {
+            click: () => {
+              if (res.audioUrl) {
+                new Audio(res.audioUrl).play().catch(() => speech.speak(res.word));
+              } else {
+                speech.speak(res.word);
+              }
+            },
+          },
+        }, '🔊')
+      : null;
+
+    const favButton = h('button', {
+      type: 'button',
+      class: 'icon-btn',
+      'aria-pressed': String(store.isFavorite(res.word)),
+      'aria-label': 'Favorite · ចូលចិត្ត',
+      title: 'Favorite',
+      on: {
+        click: () => {
+          const now = store.toggleFavorite(res.word);
+          favButton.setAttribute('aria-pressed', String(now));
+          favButton.textContent = now ? '★' : '☆';
+          renderSaved();
+        },
+      },
+    }, store.isFavorite(res.word) ? '★' : '☆');
+
+    store.addHistory(res.word);
+    renderSaved();
+
+    const banner = h('div', { class: 'live-entry-banner' },
+      h('span', { class: 'live-badge' }, '🌐 បកប្រែផ្ទាល់ពី Online (Auto Live-Lookup)'),
+      res.phonetic ? h('span', { class: 'ipa-badge' }, res.phonetic) : null,
+    );
+
+    const translationSection = res.translation
+      ? h('section', { class: 'live-khmer-section' },
+          h('h3', { class: 'section-heading' },
+            h('span', null, res.isKhmer ? '🇬🇧 ការបកប្រែជាភាសាអង់គ្លេស · English Translation' : '🇰🇭 ការបកប្រែជាភាសាខ្មែរ · Khmer Meaning')
           ),
-          h('div', { class: 'not-found-btn-grid' },
-            h('a', {
-              class: 'not-found-action-btn primary-action',
-              href: urls.googleTranslate.url,
-              target: '_blank',
-              rel: 'noopener noreferrer',
-            },
-              h('span', { class: 'action-icon' }, '🌐'),
-              h('div', { class: 'action-info' },
-                h('span', { class: 'action-title' }, 'Google Translate'),
-                h('span', { class: 'action-desc' }, urls.googleTranslate.tagline),
+          h('div', { class: 'live-main-translation' },
+            h('p', { class: 'live-trans-text', lang: res.isKhmer ? 'en' : 'km' }, res.translation),
+            res.alternatives && res.alternatives.length
+              ? h('div', { class: 'live-alts-box' },
+                  h('span', { class: 'syn-label' }, 'ន័យស្រដៀងផ្សេងទៀត: '),
+                  h('span', { class: 'km-syn-text' }, res.alternatives.join(', ')),
+                )
+              : null,
+          )
+        )
+      : null;
+
+    const enMeaningsSection = res.meanings && res.meanings.length
+      ? h('section', { class: 'en-def-section' },
+          h('h3', { class: 'section-heading' },
+            h('span', null, '🇬🇧 និយមន័យជាភាសាអង់គ្លេស · English Definitions & Examples')
+          ),
+          h('div', { class: 'en-def-card' },
+            ...res.meanings.map((m) =>
+              h('div', { class: 'en-pos-block' },
+                h('span', { class: 'en-pos-label' }, m.partOfSpeech),
+                h('ol', { class: 'en-senses-list' },
+                  ...m.definitions.map((d) =>
+                    h('li', { class: 'en-sense-item' },
+                      h('span', { class: 'en-def-text' }, d.definition),
+                      d.example ? h('span', { class: 'en-def-example' }, `“${d.example}”`) : null,
+                    )
+                  )
+                ),
+                m.synonyms && m.synonyms.length
+                  ? h('div', { class: 'synonyms-container' },
+                      h('span', { class: 'synonyms-label' }, 'Synonyms (ពាក្យដូច):'),
+                      ...m.synonyms.map((syn) =>
+                        h('button', {
+                          type: 'button',
+                          class: 'synonym-chip',
+                          title: `Search "${syn}"`,
+                          on: { click: () => openWord(syn, true) },
+                        }, syn)
+                      )
+                    )
+                  : null,
+                m.antonyms && m.antonyms.length
+                  ? h('div', { class: 'antonyms-container' },
+                      h('span', { class: 'antonyms-label' }, 'Antonyms (ពាក្យផ្ទុយ):'),
+                      ...m.antonyms.map((ant) =>
+                        h('button', {
+                          type: 'button',
+                          class: 'antonym-chip',
+                          title: `Search "${ant}"`,
+                          on: { click: () => openWord(ant, true) },
+                        }, ant)
+                      )
+                    )
+                  : null,
               )
-            ),
-            h('a', {
-              class: 'not-found-action-btn',
-              href: urls.cambridge.url,
-              target: '_blank',
-              rel: 'noopener noreferrer',
-            },
-              h('span', { class: 'action-icon' }, '📘'),
-              h('div', { class: 'action-info' },
-                h('span', { class: 'action-title' }, 'Cambridge Dictionary'),
-                h('span', { class: 'action-desc' }, 'និយមន័យអង់គ្លេសកម្រិតអន្តរជាតិ'),
-              )
-            ),
-            h('a', {
-              class: 'not-found-action-btn',
-              href: urls.oxford.url,
-              target: '_blank',
-              rel: 'noopener noreferrer',
-            },
-              h('span', { class: 'action-icon' }, '🎓'),
-              h('div', { class: 'action-info' },
-                h('span', { class: 'action-title' }, 'Oxford Learner’s'),
-                h('span', { class: 'action-desc' }, 'ពន្យល់ក្បោះក្បាយសម្រាប់អ្នករៀន'),
-              )
-            ),
-            h('a', {
-              class: 'not-found-action-btn',
-              href: urls.wiktionary.url,
-              target: '_blank',
-              rel: 'noopener noreferrer',
-            },
-              h('span', { class: 'action-icon' }, '📖'),
-              h('div', { class: 'action-info' },
-                h('span', { class: 'action-title' }, 'Wiktionary'),
-                h('span', { class: 'action-desc' }, 'ប្រភពវាក្យសព្ទសេរីទូទាំងពិភពលោក'),
-              )
-            ),
+            )
           )
         )
       : null;
 
     els.detail.replaceChildren(
+      h('header', { class: 'entry-head' },
+        h('h2', { lang: res.isKhmer ? 'km' : 'en' }, res.word),
+        h('div', { class: 'entry-actions' }, speakButton, favButton),
+      ),
+      banner,
+      translationSection,
+      enMeaningsSection,
+    );
+  }
+
+  function renderOfflineNotFound(query, suggestions) {
+    els.detail.replaceChildren(
       h('div', { class: 'empty' },
         h('p', { class: 'big', 'aria-hidden': 'true' }, '🔍'),
-        h('h2', null, `No results for “${state.query.trim()}”`),
-        h('p', { lang: 'km' }, 'រកមិនឃើញពាក្យនេះក្នុងទិន្នន័យមូលដ្ឋានទេ។'),
-        suggestions.length
+        h('h2', null, `No results for “${query}”`),
+        h('p', { lang: 'km' }, 'រកមិនឃើញពាក្យនេះក្នុងទិន្នន័យ Backup (Offline) ទេ។'),
+        h('p', { style: 'color: var(--muted); font-size: .9rem; line-height: 1.6;' },
+          '⚡ ប្រសិនបើលោកអ្នកកំពុងប្រើ Offline សូមភ្ជាប់អ៊ីនធឺណិតដើម្បីឱ្យប្រព័ន្ធទាញយកការបកប្រែអូតូពី Google Translate និងវចនានុក្រមអនឡាញ។'
+        ),
+        suggestions && suggestions.length
           ? h('div', null,
               h('p', null, 'Did you mean:'),
               h('div', { class: 'suggestions' },
@@ -601,7 +702,6 @@
               ),
             )
           : null,
-        notFoundActionCard,
       ),
     );
   }
