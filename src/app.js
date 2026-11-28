@@ -752,7 +752,8 @@
   const statsText = () => `${loader.totalWords().toLocaleString()} words · ពាក្យ`;
   els.stats.textContent = statsText();
   const credit = loader.attribution();
-  if (credit) $('#attribution').textContent = credit;
+  const attrEl = $('#attribution');
+  if (credit && attrEl) attrEl.textContent = credit;
   renderFilters();
   renderSaved();
 

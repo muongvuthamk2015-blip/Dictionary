@@ -377,7 +377,12 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
 }
 .word-chips button:hover { border-color: var(--brand); }
 
-.site-footer { padding-block: 1rem 2rem; color: var(--muted); font-size: .85rem; }
+.site-footer {
+  display: none !important;
+  padding-block: 1rem 2rem;
+  color: var(--muted);
+  font-size: .85rem;
+}
 .site-footer p { margin: 0 0 .4rem; }
 .results .more { padding: .5rem; text-align: center; }
 .results .more .btn { width: 100%; min-height: 44px; font-size: .9rem; }
