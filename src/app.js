@@ -16,6 +16,7 @@
   const els = {
     form: $('#search-form'),
     input: $('#q'),
+    clearSearch: $('#clear-search-btn'),
     filters: $('#pos-filters'),
     random: $('#random-btn'),
     results: $('#results'),
@@ -653,13 +654,49 @@
     }
   }
 
+  /* ───────── clear search helper ───────── */
+  function clearSearch() {
+    state.query = '';
+    els.input.value = '';
+    state.selected = null;
+    if (location.hash) {
+      history.replaceState(null, '', location.pathname + location.search);
+    }
+    if (els.clearSearch) els.clearSearch.hidden = true;
+    updateSentenceHelper();
+    runSearch('none');
+    renderWelcome();
+    els.input.focus();
+  }
+
   /* ───────── events ───────── */
   els.input.addEventListener('input', () => {
     state.query = els.input.value;
+    if (els.clearSearch) {
+      els.clearSearch.hidden = !els.input.value;
+    }
     updateSentenceHelper();
     runSearch('top');
-    if (!state.query.trim() && !state.selected) renderWelcome();
+    if (!state.query.trim()) {
+      state.selected = null;
+      if (location.hash) {
+        history.replaceState(null, '', location.pathname + location.search);
+      }
+      renderWelcome();
+    }
   });
+
+  els.input.addEventListener('search', () => {
+    if (!els.input.value) {
+      clearSearch();
+    }
+  });
+
+  if (els.clearSearch) {
+    els.clearSearch.addEventListener('click', () => {
+      clearSearch();
+    });
+  }
 
   els.form.addEventListener('submit', (event) => {
     event.preventDefault();
@@ -672,6 +709,7 @@
   els.clearHistory.addEventListener('click', () => {
     store.clearHistory();
     renderSaved();
+    clearSearch();
   });
 
   // Keyboard: "/" focuses search, ↓ enters the list, arrows move inside it.
@@ -717,8 +755,15 @@
   if (credit) $('#attribution').textContent = credit;
   renderFilters();
   renderSaved();
+
+  // Reset search box to clean state on reload, refresh, or reopen
+  els.input.value = '';
+  state.query = '';
+  state.selected = null;
+  if (location.hash) {
+    history.replaceState(null, '', location.pathname + location.search);
+  }
+  if (els.clearSearch) els.clearSearch.hidden = true;
   renderWelcome();
   runSearch('none');
-  const initial = location.hash ? decodeURIComponent(location.hash.slice(1)) : '';
-  if (initial) openWord(initial);
 })();

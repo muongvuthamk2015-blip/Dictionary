@@ -13,7 +13,7 @@
   <meta name="apple-mobile-web-app-title" content="Khmer Dic">
   <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="src/styles.css?v=2.3.2">
+  <link rel="stylesheet" href="src/styles.css?v=2.3.3">
 </head>
 <body>
   <a class="skip-link" href="#q">Skip to search</a>
@@ -27,7 +27,7 @@
         </h1>
         <div class="header-sub">
           <p class="stats" id="stats"></p>
-          <span class="badge-version" id="version-badge" title="កំណែប្រព័ន្ធចុងក្រោយ · Latest Version">v2.3.2</span>
+          <span class="badge-version" id="version-badge" title="កំណែប្រព័ន្ធចុងក្រោយ · Latest Version">v2.3.3</span>
         </div>
       </div>
       <div class="header-actions">
@@ -43,20 +43,24 @@
 
   <main class="wrap">
     <search class="search-panel">
-      <form id="search-form">
+      <form id="search-form" autocomplete="off">
         <label class="visually-hidden" for="q">Search a word · ស្វែងរកពាក្យ</label>
         <div class="search-row">
-          <input
-            type="search"
-            id="q"
-            name="q"
-            placeholder="Search English or Khmer · ស្វែងរកពាក្យ…"
-            inputmode="search"
-            enterkeyhint="search"
-            autocomplete="off"
-            autocapitalize="none"
-            spellcheck="false"
-            autofocus>
+          <div class="search-input-wrap">
+            <input
+              type="search"
+              id="q"
+              name="search_term"
+              placeholder="Search English or Khmer · ស្វែងរកពាក្យ…"
+              inputmode="search"
+              enterkeyhint="search"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              autofocus>
+            <button type="button" class="btn-clear-input" id="clear-search-btn" title="Clear · លុប" aria-label="Clear search" hidden>✕</button>
+          </div>
           <button type="submit" class="btn btn-primary">Search <span lang="km">ស្វែងរក</span></button>
           <button type="button" class="btn" id="random-btn" title="Random word">
             <span aria-hidden="true">🎲</span> Random
@@ -121,14 +125,14 @@
   </div>
 
   <script src="src/data/dictionary.js"></script>
-  <script src="src/data/thesaurus.js?v=2.3.2"></script>
+  <script src="src/data/thesaurus.js?v=2.3.3"></script>
   <script src="src/data/shards/manifest.js"></script>
-  <script src="src/services/search.js?v=2.3.2"></script>
-  <script src="src/services/loader.js?v=2.3.2"></script>
-  <script src="src/services/storage.js?v=2.3.2"></script>
-  <script src="src/services/speech.js?v=2.3.2"></script>
-  <script src="src/services/onlineDict.js?v=2.3.2"></script>
-  <script src="src/services/pwa.js?v=2.3.2"></script>
-  <script src="src/app.js?v=2.3.2"></script>
+  <script src="src/services/search.js?v=2.3.3"></script>
+  <script src="src/services/loader.js?v=2.3.3"></script>
+  <script src="src/services/storage.js?v=2.3.3"></script>
+  <script src="src/services/speech.js?v=2.3.3"></script>
+  <script src="src/services/onlineDict.js?v=2.3.3"></script>
+  <script src="src/services/pwa.js?v=2.3.3"></script>
+  <script src="src/app.js?v=2.3.3"></script>
 </body>
 </html>
