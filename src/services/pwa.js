@@ -12,17 +12,38 @@
 
   // Register Service Worker
   if ('serviceWorker' in navigator) {
+    let refreshing = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!refreshing) {
+        refreshing = true;
+        window.location.reload();
+      }
+    });
+
     window.addEventListener('load', () => {
       navigator.serviceWorker.register('./sw.js')
         .then((reg) => {
           console.log('[PWA] Service Worker registered with scope:', reg.scope);
+
+          // Force check for updates immediately
+          reg.update().catch(() => {});
+
+          // Check for updates when tab or app becomes visible
+          document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'visible') {
+              reg.update().catch(() => {});
+            }
+          });
 
           // Check for SW updates
           reg.onupdatefound = () => {
             const installing = reg.installing;
             installing.onstatechange = () => {
               if (installing.state === 'installed' && navigator.serviceWorker.controller) {
-                console.log('[PWA] New version available, showing update banner...');
+                console.log('[PWA] New version available, activating...');
+                if (installing) {
+                  installing.postMessage({ type: 'SKIP_WAITING' });
+                }
                 showUpdateNotification();
               }
             };
@@ -41,19 +62,45 @@
       banner.id = 'pwa-update-banner';
       banner.className = 'pwa-update-banner';
       banner.innerHTML = `
-        <span class="pwa-update-text">🎉 មានកំណែថ្មី <strong>v2.2.0</strong> (ភ្ជាប់ Google Translate & Cambridge)!</span>
-        <button type="button" class="btn-update-now" onclick="window.location.reload()">ចុច Update ភ្លាមៗ</button>
+        <span class="pwa-update-text">🎉 មានកំណែថ្មី <strong>v2.3.2</strong> (ពាក្យន័យដូច & កែសម្រួលទម្រង់បង្ហាញ)!</span>
+        <button type="button" class="btn-update-now" onclick="window.KD.forceUpdate()">ចុច Update ភ្លាមៗ</button>
       `;
       document.body.prepend(banner);
     }
   }
 
+  // Force update helper: clears all caches and reloads
+  window.KD = window.KD || {};
+  window.KD.forceUpdate = async function () {
+    try {
+      if ('caches' in window) {
+        const keys = await caches.keys();
+        await Promise.all(keys.map((k) => caches.delete(k)));
+      }
+      if ('serviceWorker' in navigator) {
+        const registrations = await navigator.serviceWorker.getRegistrations();
+        await Promise.all(registrations.map((r) => r.unregister()));
+      }
+    } catch (e) {
+      console.warn('Error clearing caches:', e);
+    }
+    window.location.href = window.location.origin + window.location.pathname + '?reload=' + Date.now();
+  };
+
   // DOM elements
   document.addEventListener('DOMContentLoaded', () => {
     const installBtn = document.getElementById('install-btn');
     const offlineBadge = document.getElementById('offline-badge');
+    const forceUpdateBtn = document.getElementById('force-update-btn');
     const iosModal = document.getElementById('ios-install-modal');
     const closeModalBtn = document.getElementById('close-modal-btn');
+
+    if (forceUpdateBtn) {
+      forceUpdateBtn.addEventListener('click', () => {
+        forceUpdateBtn.textContent = '⏳';
+        window.KD.forceUpdate();
+      });
+    }
 
     // Update online / offline badge
     function updateOnlineStatus() {

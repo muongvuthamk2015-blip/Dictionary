@@ -3,7 +3,7 @@
  * Provides 100% offline functionality for all 10,961+ words.
  */
 
-const CACHE_NAME = 'khmer-dic-v2.3.1';
+const CACHE_NAME = 'khmer-dic-v2.3.2';
 
 // All alphabet shards A-Z and _
 const SHARD_FILES = [
@@ -62,18 +62,51 @@ self.addEventListener('activate', event => {
   );
 });
 
-// Fetch Event: Cache First, Network Fallback
+// Fetch Event: Network-First for App Shell (instant updates on mobile), Cache-First for offline data shards
 self.addEventListener('fetch', event => {
-  // Only handle GET requests
   if (event.request.method !== 'GET') return;
 
+  const url = new URL(event.request.url);
+
+  // App shell files that change when code updates: HTML, CSS, app JS, services
+  const isAppShell = url.pathname.endsWith('index.html') ||
+                     url.pathname.endsWith('/') ||
+                     url.pathname.includes('/src/styles.css') ||
+                     url.pathname.includes('/src/app.js') ||
+                     url.pathname.includes('/src/services/') ||
+                     url.pathname.includes('/src/data/thesaurus.js');
+
+  if (isAppShell) {
+    event.respondWith(
+      fetch(event.request)
+        .then(response => {
+          if (response && response.status === 200) {
+            const responseToCache = response.clone();
+            caches.open(CACHE_NAME).then(cache => {
+              cache.put(event.request, responseToCache);
+            });
+          }
+          return response;
+        })
+        .catch(() => {
+          return caches.match(event.request, { ignoreSearch: true }).then(cached => {
+            if (cached) return cached;
+            if (event.request.headers.get('accept') && event.request.headers.get('accept').includes('text/html')) {
+              return caches.match('./index.html');
+            }
+          });
+        })
+    );
+    return;
+  }
+
+  // Shards, icons, fonts: Cache-First, Network Fallback
   event.respondWith(
     caches.match(event.request, { ignoreSearch: true }).then(cachedResponse => {
       if (cachedResponse) {
         return cachedResponse;
       }
 
-      // If not in cache, fetch from network and store in cache
       return fetch(event.request)
         .then(response => {
           if (!response || response.status !== 200 || response.type !== 'basic') {
@@ -88,7 +121,6 @@ self.addEventListener('fetch', event => {
           return response;
         })
         .catch(() => {
-          // If offline and request is HTML, return root
           if (event.request.headers.get('accept') && event.request.headers.get('accept').includes('text/html')) {
             return caches.match('./index.html');
           }

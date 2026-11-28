@@ -13,7 +13,7 @@
   <meta name="apple-mobile-web-app-title" content="Khmer Dic">
   <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="src/styles.css">
+  <link rel="stylesheet" href="src/styles.css?v=2.3.2">
 </head>
 <body>
   <a class="skip-link" href="#q">Skip to search</a>
@@ -27,7 +27,7 @@
         </h1>
         <div class="header-sub">
           <p class="stats" id="stats"></p>
-          <span class="badge-version" id="version-badge" title="កំណែប្រព័ន្ធចុងក្រោយ · Latest Version">v2.3.1</span>
+          <span class="badge-version" id="version-badge" title="កំណែប្រព័ន្ធចុងក្រោយ · Latest Version">v2.3.2</span>
         </div>
       </div>
       <div class="header-actions">
@@ -36,6 +36,7 @@
           <span>Install App · <span lang="km">ដំឡើងលើទូរសព្ទ</span></span>
         </button>
         <span class="badge-status" id="offline-badge" title="អាចប្រើប្រាស់ Offline បាន ១០០%">⚡ Offline Ready</span>
+        <button type="button" class="btn-refresh" id="force-update-btn" title="ផ្ទុកឡើងវិញកំណែចុងក្រោយ · Reload / Update">🔄</button>
       </div>
     </div>
   </header>
@@ -120,14 +121,14 @@
   </div>
 
   <script src="src/data/dictionary.js"></script>
-  <script src="src/data/thesaurus.js"></script>
+  <script src="src/data/thesaurus.js?v=2.3.2"></script>
   <script src="src/data/shards/manifest.js"></script>
-  <script src="src/services/search.js"></script>
-  <script src="src/services/loader.js"></script>
-  <script src="src/services/storage.js"></script>
-  <script src="src/services/speech.js"></script>
-  <script src="src/services/onlineDict.js"></script>
-  <script src="src/services/pwa.js"></script>
-  <script src="src/app.js"></script>
+  <script src="src/services/search.js?v=2.3.2"></script>
+  <script src="src/services/loader.js?v=2.3.2"></script>
+  <script src="src/services/storage.js?v=2.3.2"></script>
+  <script src="src/services/speech.js?v=2.3.2"></script>
+  <script src="src/services/onlineDict.js?v=2.3.2"></script>
+  <script src="src/services/pwa.js?v=2.3.2"></script>
+  <script src="src/app.js?v=2.3.2"></script>
 </body>
 </html>
