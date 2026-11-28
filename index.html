@@ -25,7 +25,10 @@
           <span class="title-km" lang="km">វចនានុក្រមអង់គ្លេស–ខ្មែរ</span>
           <span class="title-en">English–Khmer Dictionary</span>
         </h1>
-        <p class="stats" id="stats"></p>
+        <div class="header-sub">
+          <p class="stats" id="stats"></p>
+          <span class="badge-version" id="version-badge" title="កំណែប្រព័ន្ធចុងក្រោយ · Latest Version">v2.2.0</span>
+        </div>
       </div>
       <div class="header-actions">
         <button type="button" class="btn btn-install" id="install-btn" hidden>
@@ -94,6 +97,7 @@
   <footer class="site-footer wrap">
     <p>Add more words in <code>src/data/dictionary.js</code>, or import thousands with <code>tools/import-csv.js</code>. Pronunciation uses your browser's built-in English voice.</p>
     <p id="attribution"></p>
+    <p class="footer-meta">វចនានុក្រមអង់គ្លេស–ខ្មែរ • <span class="footer-version-tag">Version 2.2.0 (Google Translate & Online Dictionaries Edition)</span></p>
   </footer>
 
   <!-- iOS Safari Install Guide Modal -->
@@ -121,6 +125,7 @@
   <script src="src/services/loader.js"></script>
   <script src="src/services/storage.js"></script>
   <script src="src/services/speech.js"></script>
+  <script src="src/services/onlineDict.js"></script>
   <script src="src/services/pwa.js"></script>
   <script src="src/app.js"></script>
 </body>

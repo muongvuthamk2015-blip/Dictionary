@@ -7,6 +7,7 @@
   const store = window.KD.storage;
   const speech = window.KD.speech;
   const loader = window.KD.loader;
+  const online = window.KD.online;
 
   /** How many results are rendered at once (the full list can have 10,000+ words). */
   const PAGE_SIZE = 100;
@@ -238,14 +239,72 @@
         }, '🔊')
       : null;
 
+    const urls = online ? online.buildUrls(entry.word) : null;
+    const onlineToolbar = urls
+      ? h('div', { class: 'online-toolbar' },
+          h('span', { class: 'online-toolbar-label' }, '🌐 វចនានុក្រមអនឡាញ & Google បកប្រែ / Online Reference:'),
+          h('div', { class: 'online-links' },
+            h('a', {
+              class: 'ext-link-btn gtranslate',
+              href: urls.googleTranslate.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+              title: urls.googleTranslate.tagline,
+            }, h('span', { class: 'ext-icon' }, '🌐'), h('span', null, 'Google Translate')),
+            h('a', {
+              class: 'ext-link-btn cambridge',
+              href: urls.cambridge.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+              title: urls.cambridge.tagline,
+            }, h('span', { class: 'ext-icon' }, '📘'), h('span', null, 'Cambridge')),
+            h('a', {
+              class: 'ext-link-btn oxford',
+              href: urls.oxford.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+              title: urls.oxford.tagline,
+            }, h('span', { class: 'ext-icon' }, '🎓'), h('span', null, 'Oxford')),
+            h('a', {
+              class: 'ext-link-btn merriam',
+              href: urls.merriam.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+              title: urls.merriam.tagline,
+            }, h('span', { class: 'ext-icon' }, '📚'), h('span', null, 'Merriam-Webster')),
+            h('a', {
+              class: 'ext-link-btn youglish',
+              href: urls.youglish.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+              title: urls.youglish.tagline,
+            }, h('span', { class: 'ext-icon' }, '▶️'), h('span', null, 'YouGlish (ស្តាប់វីដេអូ)')),
+            h('a', {
+              class: 'ext-link-btn',
+              href: urls.wiktionary.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+              title: urls.wiktionary.tagline,
+            }, h('span', { class: 'ext-icon' }, '📖'), h('span', null, 'Wiktionary')),
+          ),
+        )
+      : null;
+
     const groups = POS_ORDER
       .map((pos) => ({ pos, senses: entry.senses.filter((s) => s.pos === pos) }))
       .filter((g) => g.senses.length);
+
+    // Live In-Depth English Definition container
+    const enDefSection = h('section', { class: 'en-def-section' });
 
     els.detail.replaceChildren(
       h('header', { class: 'entry-head' },
         h('h2', { lang: 'en' }, entry.word),
         h('div', { class: 'entry-actions' }, speakButton, favButton),
+      ),
+      onlineToolbar,
+      h('h3', { class: 'section-heading' },
+        h('span', null, '🇰🇭 ការបកប្រែជាភាសាខ្មែរ · Khmer Meanings & Examples')
       ),
       ...groups.map(({ pos, senses }) =>
         h('section', { class: 'pos-group' },
@@ -281,7 +340,107 @@
           ),
         ),
       ),
+      enDefSection,
     );
+
+    // Fetch live deep English definitions & explanations
+    const currentWord = entry.word;
+    if (online && !online.isKhmer(currentWord)) {
+      enDefSection.replaceChildren(
+        h('div', { class: 'en-def-loading' },
+          h('span', null, '⏳'),
+          h('span', null, 'កំពុងស្វែងរកការពន្យល់ជាភាសាអង់គ្លេសលម្អិត... / Loading English definitions...')
+        )
+      );
+
+      online.fetchEnglishDefinition(currentWord).then((res) => {
+        if (state.selected !== currentWord) return;
+
+        if (!res || res.notFound) {
+          enDefSection.replaceChildren(
+            h('h3', { class: 'section-heading' },
+              h('span', null, '🇬🇧 ការពន្យល់ជាភាសាអង់គ្លេស · English Explanation')
+            ),
+            h('div', { class: 'en-def-card' },
+              h('p', { style: 'margin: 0; color: var(--muted); line-height: 1.6;' },
+                'មិនមានទិន្នន័យស្វ័យប្រវត្តិនេះទេ។ លោកអ្នកអាចចុចមើលការពន្យល់ក្បោះក្បាយក្នុង ',
+                h('a', { href: urls.cambridge.url, target: '_blank', rel: 'noopener noreferrer', style: 'color: var(--brand); font-weight: 600;' }, 'Cambridge Dictionary'),
+                ' ឬ ',
+                h('a', { href: urls.oxford.url, target: '_blank', rel: 'noopener noreferrer', style: 'color: var(--brand); font-weight: 600;' }, 'Oxford Learner’s'),
+                ' បាន។'
+              )
+            )
+          );
+        } else if (res.offline) {
+          enDefSection.replaceChildren(
+            h('h3', { class: 'section-heading' },
+              h('span', null, '🇬🇧 ការពន្យល់ជាភាសាអង់គ្លេស · English Explanation')
+            ),
+            h('div', { class: 'en-def-card' },
+              h('p', { style: 'margin: 0; color: var(--muted); font-size: .9rem;' },
+                '⚡ កំពុងប្រើប្រាស់ Offline (ទិន្នន័យក្នុងម៉ាស៊ីន)។ នៅពេលភ្ជាប់អ៊ីនធឺណិត ប្រព័ន្ធនឹងបង្ហាញការពន្យល់ជាភាសាអង់គ្លេសកម្រិតស៊ីជម្រៅ សំនៀង IPA និងពាក្យដូចគ្នា (Synonyms) ដោយស្វ័យប្រវត្តិ។'
+              )
+            )
+          );
+        } else {
+          const audioBtn = res.audioUrl
+            ? h('button', {
+                type: 'button',
+                class: 'audio-btn',
+                title: 'Play Native Pronunciation Audio',
+                on: {
+                  click: () => {
+                    const audio = new Audio(res.audioUrl);
+                    audio.play().catch(() => speech.speak(res.word));
+                  },
+                },
+              }, '🔊 Native Audio')
+            : null;
+
+          const headerChildren = [
+            res.phonetic ? h('span', { class: 'ipa-badge' }, res.phonetic) : null,
+            audioBtn,
+          ].filter(Boolean);
+
+          const meaningBlocks = res.meanings.map((m) =>
+            h('div', { class: 'en-pos-block' },
+              h('span', { class: 'en-pos-label' }, m.partOfSpeech),
+              h('ol', { class: 'en-senses-list' },
+                ...m.definitions.map((d) =>
+                  h('li', { class: 'en-sense-item' },
+                    h('span', { class: 'en-def-text' }, d.definition),
+                    d.example ? h('span', { class: 'en-def-example' }, `“${d.example}”`) : null,
+                  )
+                )
+              ),
+              m.synonyms && m.synonyms.length
+                ? h('div', { class: 'synonyms-container' },
+                    h('span', { class: 'synonyms-label' }, 'Synonyms (ពាក្យដូច):'),
+                    ...m.synonyms.map((syn) =>
+                      h('button', {
+                        type: 'button',
+                        class: 'synonym-chip',
+                        title: `Search "${syn}"`,
+                        on: { click: () => openWord(syn, true) },
+                      }, syn)
+                    )
+                  )
+                : null
+            )
+          );
+
+          enDefSection.replaceChildren(
+            h('h3', { class: 'section-heading' },
+              h('span', null, '🇬🇧 ការពន្យល់ជាភាសាអង់គ្លេស · English Definitions & Explanations')
+            ),
+            h('div', { class: 'en-def-card' },
+              headerChildren.length ? h('div', { class: 'en-def-header' }, ...headerChildren) : null,
+              ...meaningBlocks
+            )
+          );
+        }
+      });
+    }
   }
 
   function renderWelcome() {
@@ -296,11 +455,73 @@
   }
 
   function renderNotFound(suggestions) {
+    const query = state.query.trim();
+    const urls = online ? online.buildUrls(query) : null;
+
+    const notFoundActionCard = urls
+      ? h('div', { class: 'not-found-card' },
+          h('h3', null, '🌐 ស្វែងរកការបកប្រែ & ការពន្យល់អនឡាញ'),
+          h('p', { class: 'not-found-desc' },
+            'ពាក្យនេះមិនទាន់មានក្នុងទិន្នន័យ Offline ទេ។ លោកអ្នកអាចស្វែងរកការបកប្រែច្បាស់ៗតាមរយៈសេវាកម្មខាងក្រោម៖'
+          ),
+          h('div', { class: 'not-found-btn-grid' },
+            h('a', {
+              class: 'not-found-action-btn primary-action',
+              href: urls.googleTranslate.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+            },
+              h('span', { class: 'action-icon' }, '🌐'),
+              h('div', { class: 'action-info' },
+                h('span', { class: 'action-title' }, 'Google Translate'),
+                h('span', { class: 'action-desc' }, urls.googleTranslate.tagline),
+              )
+            ),
+            h('a', {
+              class: 'not-found-action-btn',
+              href: urls.cambridge.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+            },
+              h('span', { class: 'action-icon' }, '📘'),
+              h('div', { class: 'action-info' },
+                h('span', { class: 'action-title' }, 'Cambridge Dictionary'),
+                h('span', { class: 'action-desc' }, 'និយមន័យអង់គ្លេសកម្រិតអន្តរជាតិ'),
+              )
+            ),
+            h('a', {
+              class: 'not-found-action-btn',
+              href: urls.oxford.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+            },
+              h('span', { class: 'action-icon' }, '🎓'),
+              h('div', { class: 'action-info' },
+                h('span', { class: 'action-title' }, 'Oxford Learner’s'),
+                h('span', { class: 'action-desc' }, 'ពន្យល់ក្បោះក្បាយសម្រាប់អ្នករៀន'),
+              )
+            ),
+            h('a', {
+              class: 'not-found-action-btn',
+              href: urls.wiktionary.url,
+              target: '_blank',
+              rel: 'noopener noreferrer',
+            },
+              h('span', { class: 'action-icon' }, '📖'),
+              h('div', { class: 'action-info' },
+                h('span', { class: 'action-title' }, 'Wiktionary'),
+                h('span', { class: 'action-desc' }, 'ប្រភពវាក្យសព្ទសេរីទូទាំងពិភពលោក'),
+              )
+            ),
+          )
+        )
+      : null;
+
     els.detail.replaceChildren(
       h('div', { class: 'empty' },
         h('p', { class: 'big', 'aria-hidden': 'true' }, '🔍'),
         h('h2', null, `No results for “${state.query.trim()}”`),
-        h('p', { lang: 'km' }, 'រកមិនឃើញពាក្យនេះទេ។'),
+        h('p', { lang: 'km' }, 'រកមិនឃើញពាក្យនេះក្នុងទិន្នន័យមូលដ្ឋានទេ។'),
         suggestions.length
           ? h('div', null,
               h('p', null, 'Did you mean:'),
@@ -311,6 +532,7 @@
               ),
             )
           : null,
+        notFoundActionCard,
       ),
     );
   }
@@ -342,9 +564,31 @@
     return true;
   }
 
+  // Smart sentence translation helper
+  const sentenceHelper = h('div', { class: 'sentence-helper', hidden: true });
+  els.form.after(sentenceHelper);
+
+  function updateSentenceHelper() {
+    const q = state.query.trim();
+    const words = q.split(/\s+/).filter(Boolean);
+    if (words.length >= 3) {
+      const gUrl = online ? online.buildUrls(q).googleTranslate.url : `https://translate.google.com/?sl=auto&tl=km&text=${encodeURIComponent(q)}&op=translate`;
+      sentenceHelper.hidden = false;
+      sentenceHelper.replaceChildren(
+        h('span', null, '💡 មើលទៅដូចជាប្រយោគពេញលេញ? ចង់បកប្រែទាំងមូលមែនទេ?'),
+        h('a', { href: gUrl, target: '_blank', rel: 'noopener noreferrer' },
+          h('span', null, '🌐 បកប្រែតាម Google Translate')
+        )
+      );
+    } else {
+      sentenceHelper.hidden = true;
+    }
+  }
+
   /* ───────── events ───────── */
   els.input.addEventListener('input', () => {
     state.query = els.input.value;
+    updateSentenceHelper();
     runSearch('top');
     if (!state.query.trim() && !state.selected) renderWelcome();
   });

@@ -22,7 +22,8 @@
             const installing = reg.installing;
             installing.onstatechange = () => {
               if (installing.state === 'installed' && navigator.serviceWorker.controller) {
-                console.log('[PWA] New version available, reloading cache...');
+                console.log('[PWA] New version available, showing update banner...');
+                showUpdateNotification();
               }
             };
           };
@@ -31,6 +32,20 @@
           console.warn('[PWA] Service Worker registration failed:', err);
         });
     });
+  }
+
+  function showUpdateNotification() {
+    let banner = document.getElementById('pwa-update-banner');
+    if (!banner) {
+      banner = document.createElement('div');
+      banner.id = 'pwa-update-banner';
+      banner.className = 'pwa-update-banner';
+      banner.innerHTML = `
+        <span class="pwa-update-text">🎉 មានកំណែថ្មី <strong>v2.2.0</strong> (ភ្ជាប់ Google Translate & Cambridge)!</span>
+        <button type="button" class="btn-update-now" onclick="window.location.reload()">ចុច Update ភ្លាមៗ</button>
+      `;
+      document.body.prepend(banner);
+    }
   }
 
   // DOM elements
