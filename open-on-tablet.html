@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>តំណភ្ជាប់ដំឡើងលើ Tablet · English-Khmer Dictionary</title>
+  <style>
+    :root {
+      --brand: #1f3fa8;
+      --accent: #f59e0b;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --font: 'Khmer OS Siemreap', 'Kantumruy Pro', 'Segoe UI', system-ui, sans-serif;
+    }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 1.5rem;
+      box-sizing: border-box;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      max-width: 620px;
+      width: 100%;
+      padding: 2.25rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 .5rem;
+      font-size: 1.6rem;
+      color: var(--brand);
+    }
+    p.subtitle {
+      margin: 0 0 1.5rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .qr-box {
+      display: inline-block;
+      padding: 1rem;
+      background: #ffffff;
+      border: 2px dashed var(--brand);
+      border-radius: 16px;
+      margin-bottom: 1.5rem;
+    }
+    .qr-box img {
+      display: block;
+      width: 220px;
+      height: 220px;
+    }
+    .qr-hint {
+      font-size: .85rem;
+      color: var(--muted);
+      margin-top: .5rem;
+    }
+    .link-box {
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: .85rem 1.25rem;
+      margin-bottom: 1.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .75rem;
+      flex-wrap: wrap;
+    }
+    .link-text {
+      font-family: monospace;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--brand);
+      word-break: break-all;
+      text-decoration: none;
+    }
+    .btn-copy {
+      background: var(--brand);
+      color: #fff;
+      border: none;
+      padding: .45rem .9rem;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: .85rem;
+      cursor: pointer;
+      transition: background-color .15s;
+    }
+    .btn-copy:hover {
+      background: #172554;
+    }
+    .instructions {
+      text-align: left;
+      background: #eff6ff;
+      border-left: 4px solid var(--brand);
+      border-radius: 0 12px 12px 0;
+      padding: 1.25rem;
+      margin-top: 1.5rem;
+      font-size: .95rem;
+      line-height: 1.8;
+    }
+    .instructions h3 {
+      margin: 0 0 .5rem;
+      font-size: 1.05rem;
+      color: var(--brand);
+    }
+    .instructions ol {
+      margin: 0;
+      padding-inline-start: 1.3rem;
+    }
+    .instructions li {
+      margin-bottom: .4rem;
+    }
+    .badge-pwa {
+      display: inline-block;
+      background: #10b981;
+      color: #fff;
+      font-size: .78rem;
+      font-weight: 700;
+      padding: .2rem .6rem;
+      border-radius: 999px;
+      margin-bottom: .8rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="badge-pwa">⚡ PWA Offline App • Version 2.2.0</span>
+    <h1>ដំឡើងវចនានុក្រមលើ Tablet</h1>
+    <p class="subtitle">English-Khmer Dictionary (១០,៩៦១ ពាក្យ ប្រើបាន Offline)</p>
+
+    <!-- QR Code for Instant Camera Scan -->
+    <div class="qr-box">
+      <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https%3A%2F%2Fmuongvuthamk2015-blip.github.io%2FDictionary%2F" alt="Scan to open on Tablet" />
+      <div class="qr-hint">📷 យកកាមេរ៉ា Tablet មកស្កេនទីនេះដើម្បីបើកភ្លាមៗ</div>
+    </div>
+
+    <!-- Clickable Direct Link -->
+    <div class="link-box">
+      <a class="link-text" id="target-link" href="https://muongvuthamk2015-blip.github.io/Dictionary/" target="_blank">
+        https://muongvuthamk2015-blip.github.io/Dictionary/
+      </a>
+      <button type="button" class="btn-copy" id="copy-btn">📋 Copy Link</button>
+    </div>
+
+    <!-- Tablet Instructions -->
+    <div class="instructions">
+      <h3>📱 របៀបដំឡើងជា App លើ Tablet៖</h3>
+      <ol>
+        <li><strong>នៅលើ iPad (Safari):</strong> បើក Link ខាងលើ រួចចុចប៊ូតុង <strong>Share (រូប 📤)</strong> នៅជ្រុងខាងលើ ឬខាងក្រោម &rarr; ជ្រើសរើសយក <strong>«Add to Home Screen»</strong> (បន្ថែមទៅអេក្រង់ដើម)។</li>
+        <li><strong>នៅលើ Android Tablet (Chrome):</strong> បើក Link ខាងលើ រួចចុចប៊ូតុង <strong>«📲 Install App · ដំឡើងលើទូរសព្ទ»</strong> ឬចុចសញ្ញាចុចបី <strong>`⋮`</strong> នៅជ្រុងលើស្តាំ &rarr; ជ្រើសរើស <strong>«Install app»</strong> ឬ <strong>«Add to Home screen»</strong>។</li>
+      </ol>
+      <p style="margin: .6rem 0 0; font-size: .88rem; color: #0369a1;">
+        ⚡ <strong>ចំណាំ៖</strong> នៅពេលដំឡើងរួចរាល់ វានឹងក្លាយជា App មួយនៅលើអេក្រង់ Tablet ដែលលោកអ្នកអាចបើកប្រើបានរហូត ដោយ<strong>មិនចាំបាច់មានអ៊ីនធឺណិត (Offline)</strong> និង<strong>មិនបាច់ពឹងផ្អែកលើកុំព្យូទ័រ</strong>ឡើយ!
+      </p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('copy-btn').addEventListener('click', () => {
+      const link = document.getElementById('target-link').href;
+      navigator.clipboard.writeText(link).then(() => {
+        const btn = document.getElementById('copy-btn');
+        btn.textContent = '✅ បាន Copy!';
+        setTimeout(() => btn.textContent = '📋 Copy Link', 2000);
+      });
+    });
+  </script>
+</body>
+</html>
