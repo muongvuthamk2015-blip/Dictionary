@@ -494,6 +494,7 @@ code { font-size: .9em; background: var(--surface-2); padding: .1rem .35rem; bor
 
 /* ───────── Online Reference Toolbar & Translation ───────── */
 .online-toolbar {
+  display: none !important;
   margin: .85rem 0 1.25rem;
   padding: .75rem 1rem;
   background: var(--surface-2);

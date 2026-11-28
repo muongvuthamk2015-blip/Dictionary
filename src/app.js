@@ -357,7 +357,6 @@
         h('h2', { lang: 'en' }, entry.word),
         h('div', { class: 'entry-actions' }, speakButton, favButton),
       ),
-      onlineToolbar,
       h('h3', { class: 'section-heading' },
         h('span', null, '🇰🇭 ការបកប្រែជាភាសាខ្មែរ · Khmer Meanings & Examples')
       ),
