@@ -787,6 +787,89 @@ code { font-size: .9em; background: var(--surface-2); padding: .1rem .35rem; bor
   border-color: var(--brand);
 }
 
+/* ───────── Offline Verb Forms (V1 – V5) ───────── */
+.verb-forms-panel {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: color-mix(in srgb, var(--brand) 5%, var(--surface-2));
+  border: 1px solid color-mix(in srgb, var(--brand) 22%, var(--border));
+  border-radius: 12px;
+}
+
+.verb-forms-title {
+  margin: 0 0 .75rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
+.verb-forms-icon {
+  font-size: 1.1rem;
+}
+
+.verb-forms-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.verb-forms-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .88rem;
+  min-width: 440px;
+}
+
+.verb-forms-table th {
+  text-align: left;
+  padding: .5rem .65rem;
+  font-size: .78rem;
+  font-weight: 700;
+  color: var(--muted);
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.verb-forms-table td {
+  padding: .5rem .65rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.verb-forms-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.verb-form-btn {
+  background: none;
+  border: none;
+  padding: .15rem .35rem;
+  margin: -.15rem -.35rem;
+  border-radius: 5px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--brand);
+  cursor: pointer;
+  text-align: left;
+  transition: background-color .15s ease;
+}
+
+.verb-form-btn:hover {
+  background: color-mix(in srgb, var(--brand) 12%, transparent);
+}
+
+.verb-km-cell {
+  font-family: var(--font-km);
+  color: var(--text);
+  font-size: .85rem;
+}
+
 /* ───────── Offline Thesaurus (Synonyms & Antonyms) ───────── */
 .thesaurus-panel {
   margin-top: 1.5rem;

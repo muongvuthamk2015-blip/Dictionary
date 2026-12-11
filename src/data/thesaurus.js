@@ -7,6 +7,32 @@
   window.KD = window.KD || {};
   window.KD.data = window.KD.data || {};
   window.KD.data.thesaurus = {
+  "abandon": {
+    "syn": [
+      "desert",
+      "forsake"
+    ],
+    "ant": [
+      "keep"
+    ],
+    "kmSyn": [
+      "បោះបង់"
+    ]
+  },
+  "abbreviate": {
+    "syn": [
+      "shorten",
+      "condense"
+    ],
+    "ant": [
+      "lengthen",
+      "increase"
+    ],
+    "kmSyn": [
+      "សរសេរជាអក្សរកាត់",
+      "បង្រួញ"
+    ]
+  },
   "ability": {
     "syn": [
       "capability",
@@ -19,7 +45,8 @@
     "ant": [
       "inability",
       "incapacity",
-      "weakness"
+      "weakness",
+      "incompetence"
     ],
     "kmSyn": [
       "លទ្ធភាព",
@@ -29,18 +56,44 @@
       "សមត្ថភាព"
     ]
   },
+  "able": {
+    "syn": [
+      "capable",
+      "qualified"
+    ],
+    "ant": [
+      "incapable"
+    ],
+    "kmSyn": [
+      "ដែលមានសមត្ថភាព"
+    ]
+  },
+  "above": {
+    "syn": [
+      "overhead"
+    ],
+    "ant": [
+      "below"
+    ],
+    "kmSyn": [
+      "ខាងលើ"
+    ]
+  },
   "abundant": {
     "syn": [
       "plentiful",
       "copious",
       "ample",
       "bountiful",
-      "rich"
+      "rich",
+      "sufficient"
     ],
     "ant": [
       "scarce",
       "meager",
-      "sparse"
+      "sparse",
+      "scanty",
+      "insufficient"
     ],
     "kmSyn": [
       "សម្បូរបែប",
@@ -75,7 +128,8 @@
       "correct",
       "exact",
       "truthful",
-      "flawless"
+      "flawless",
+      "right"
     ],
     "ant": [
       "inaccurate",
@@ -115,19 +169,74 @@
       "lively",
       "dynamic",
       "vigorous",
-      "busy"
+      "busy",
+      "animated"
     ],
     "ant": [
       "inactive",
       "passive",
       "lazy",
-      "idle"
+      "idle",
+      "lethargic",
+      "sluggish"
     ],
     "kmSyn": [
       "សកម្ម",
       "រហ័សរហួន",
       "ស្វាហាប់",
       "រស់រវើក"
+    ]
+  },
+  "adamant": {
+    "syn": [
+      "firm",
+      "unyielding"
+    ],
+    "ant": [
+      "maneuverable",
+      "yielding"
+    ],
+    "kmSyn": [
+      "ប្រកាន់ជំហររឹងមាំ"
+    ]
+  },
+  "add": {
+    "syn": [
+      "increase",
+      "total"
+    ],
+    "ant": [
+      "subtract"
+    ],
+    "kmSyn": [
+      "បន្ថែម"
+    ]
+  },
+  "adequate": {
+    "syn": [
+      "sufficient",
+      "enough",
+      "ample"
+    ],
+    "ant": [
+      "insufficient",
+      "sparse"
+    ],
+    "kmSyn": [
+      "គ្រប់គ្រាន់"
+    ]
+  },
+  "adjourn": {
+    "syn": [
+      "postpone",
+      "recess"
+    ],
+    "ant": [
+      "recommence",
+      "continue"
+    ],
+    "kmSyn": [
+      "ផ្អាកកិច្ចប្រជុំ"
     ]
   },
   "admit": {
@@ -149,6 +258,17 @@
       "ព្រម"
     ]
   },
+  "adult": {
+    "syn": [
+      "grown-up"
+    ],
+    "ant": [
+      "child"
+    ],
+    "kmSyn": [
+      "មនុស្សពេញវ័យ"
+    ]
+  },
   "advantage": {
     "syn": [
       "benefit",
@@ -167,6 +287,19 @@
       "គុណសម្បត្តិ",
       "ចំណេញ",
       "ផលចំណេញ"
+    ]
+  },
+  "advocate": {
+    "syn": [
+      "support",
+      "recommend"
+    ],
+    "ant": [
+      "oppose"
+    ],
+    "kmSyn": [
+      "គាំទ្រ",
+      "តស៊ូមតិ"
     ]
   },
   "afraid": {
@@ -190,6 +323,32 @@
       "ភ័យ"
     ]
   },
+  "after": {
+    "syn": [
+      "following",
+      "next"
+    ],
+    "ant": [
+      "before"
+    ],
+    "kmSyn": [
+      "បន្ទាប់ពី"
+    ]
+  },
+  "aggressive": {
+    "syn": [
+      "assertive",
+      "pushy",
+      "militant"
+    ],
+    "ant": [
+      "passive",
+      "peaceful"
+    ],
+    "kmSyn": [
+      "ឈ្លានពាន"
+    ]
+  },
   "agree": {
     "syn": [
       "concur",
@@ -209,6 +368,18 @@
       "ស្របតាម",
       "ត្រូវគ្នា",
       "ឯកភាព"
+    ]
+  },
+  "aid": {
+    "syn": [
+      "help",
+      "assist"
+    ],
+    "ant": [
+      "hinder"
+    ],
+    "kmSyn": [
+      "ជួយ"
     ]
   },
   "allow": {
@@ -232,6 +403,29 @@
       "ផ្តល់សិទ្ធិ"
     ]
   },
+  "always": {
+    "syn": [
+      "forever"
+    ],
+    "ant": [
+      "never"
+    ],
+    "kmSyn": [
+      "ជានិច្ច"
+    ]
+  },
+  "amateur": {
+    "syn": [
+      "beginner",
+      "novice"
+    ],
+    "ant": [
+      "professional"
+    ],
+    "kmSyn": [
+      "អ្នកមិនមែនអាជីព"
+    ]
+  },
   "amazing": {
     "syn": [
       "astonishing",
@@ -251,6 +445,19 @@
       "គួរឱ្យស្ងើចសរសើរ",
       "ប្លែកអស្ចារ្យ",
       "ល្អឥតខ្ចោះ"
+    ]
+  },
+  "ambitious": {
+    "syn": [
+      "aspiring",
+      "driven"
+    ],
+    "ant": [
+      "lazy",
+      "indifferent"
+    ],
+    "kmSyn": [
+      "មានមហិច្ឆតា"
     ]
   },
   "angry": {
@@ -315,6 +522,19 @@
       "ចម្លើយ"
     ]
   },
+  "antagonize": {
+    "syn": [
+      "provoke",
+      "embitter"
+    ],
+    "ant": [
+      "soothe",
+      "tranquilize"
+    ],
+    "kmSyn": [
+      "បង្កឱ្យមានការប្រឆាំង"
+    ]
+  },
   "anxious": {
     "syn": [
       "worried",
@@ -334,6 +554,19 @@
       "ភ័យអន្ទះសា",
       "មិនស្ងប់ចិត្ត",
       "តានតឹង"
+    ]
+  },
+  "apparent": {
+    "syn": [
+      "obvious",
+      "evident"
+    ],
+    "ant": [
+      "hidden",
+      "obscure"
+    ],
+    "kmSyn": [
+      "ជាក់ស្តែង"
     ]
   },
   "appear": {
@@ -382,12 +615,14 @@
       "accept",
       "sanction",
       "support",
-      "confirm"
+      "confirm",
+      "ratify"
     ],
     "ant": [
       "disapprove",
       "reject",
-      "condemn"
+      "condemn",
+      "censure"
     ],
     "kmSyn": [
       "អនុម័ត",
@@ -414,6 +649,32 @@
       "ទៅដល់",
       "ជិតដល់",
       "ចូលមក"
+    ]
+  },
+  "arrogant": {
+    "syn": [
+      "haughty",
+      "stuck-up"
+    ],
+    "ant": [
+      "humble",
+      "modest"
+    ],
+    "kmSyn": [
+      "ក្រអឺតក្រទម"
+    ]
+  },
+  "artificial": {
+    "syn": [
+      "fake",
+      "synthetic"
+    ],
+    "ant": [
+      "real",
+      "authentic"
+    ],
+    "kmSyn": [
+      "សិប្បនិម្មិត"
     ]
   },
   "ask": {
@@ -456,6 +717,20 @@
       "គាំទ្រ"
     ]
   },
+  "atrocious": {
+    "syn": [
+      "dreadful",
+      "contemptible",
+      "vile"
+    ],
+    "ant": [
+      "kind",
+      "wonderful"
+    ],
+    "kmSyn": [
+      "អាក្រក់ឃោរឃៅខ្លាំង"
+    ]
+  },
   "attempt": {
     "syn": [
       "try",
@@ -496,6 +771,34 @@
       "ស្រូបយក"
     ]
   },
+  "authentic": {
+    "syn": [
+      "genuine",
+      "real",
+      "factual"
+    ],
+    "ant": [
+      "false",
+      "artificial"
+    ],
+    "kmSyn": [
+      "ពិតប្រាកដ"
+    ]
+  },
+  "average": {
+    "syn": [
+      "ordinary",
+      "fair"
+    ],
+    "ant": [
+      "unusual",
+      "exceptional"
+    ],
+    "kmSyn": [
+      "មធ្យម",
+      "ធម្មតា"
+    ]
+  },
   "avoid": {
     "syn": [
       "evade",
@@ -515,6 +818,31 @@
       "គេច",
       "ចៀសចេញ",
       "មិនប៉ះពាល់"
+    ]
+  },
+  "awful": {
+    "syn": [
+      "dreadful",
+      "atrocious"
+    ],
+    "ant": [
+      "pleasant"
+    ],
+    "kmSyn": [
+      "អាក្រក់ខ្លាំង"
+    ]
+  },
+  "awkward": {
+    "syn": [
+      "clumsy",
+      "uncoordinated"
+    ],
+    "ant": [
+      "graceful"
+    ],
+    "kmSyn": [
+      "ឆ្គង",
+      "មិនស្ទាត់"
     ]
   },
   "bad": {
@@ -540,6 +868,46 @@
       "ថោកទាប"
     ]
   },
+  "ban": {
+    "syn": [
+      "prohibit",
+      "forbid",
+      "outlaw"
+    ],
+    "ant": [
+      "allow",
+      "permit"
+    ],
+    "kmSyn": [
+      "ហាមឃាត់"
+    ]
+  },
+  "barren": {
+    "syn": [
+      "unproductive",
+      "infertile"
+    ],
+    "ant": [
+      "fertile",
+      "productive"
+    ],
+    "kmSyn": [
+      "គ្មានជីជាតិ"
+    ]
+  },
+  "bashful": {
+    "syn": [
+      "shy",
+      "timid"
+    ],
+    "ant": [
+      "outgoing",
+      "assured"
+    ],
+    "kmSyn": [
+      "អៀនខ្មាស"
+    ]
+  },
   "beautiful": {
     "syn": [
       "pretty",
@@ -561,6 +929,19 @@
       "គួរឱ្យស្រឡាញ់"
     ]
   },
+  "before": {
+    "syn": [
+      "prior",
+      "earlier"
+    ],
+    "ant": [
+      "after",
+      "behind"
+    ],
+    "kmSyn": [
+      "មុន"
+    ]
+  },
   "begin": {
     "syn": [
       "start",
@@ -580,6 +961,19 @@
       "ផ្តួចផ្តើម",
       "បើកក្បាល",
       "កកើត"
+    ]
+  },
+  "beginning": {
+    "syn": [
+      "start",
+      "initiate"
+    ],
+    "ant": [
+      "finish",
+      "end"
+    ],
+    "kmSyn": [
+      "ការចាប់ផ្តើម"
     ]
   },
   "behavior": {
@@ -620,6 +1014,32 @@
       "យល់ឃើញ"
     ]
   },
+  "below": {
+    "syn": [
+      "under",
+      "lower"
+    ],
+    "ant": [
+      "above"
+    ],
+    "kmSyn": [
+      "ខាងក្រោម"
+    ]
+  },
+  "beneficial": {
+    "syn": [
+      "helpful",
+      "useful",
+      "advantageous"
+    ],
+    "ant": [
+      "harmful",
+      "adverse"
+    ],
+    "kmSyn": [
+      "មានប្រយោជន៍"
+    ]
+  },
   "benefit": {
     "syn": [
       "profit",
@@ -639,6 +1059,18 @@
       "ផលចំណេញ",
       "គុណប្រយោជន៍",
       "ការជួយ"
+    ]
+  },
+  "best": {
+    "syn": [
+      "finest",
+      "choice"
+    ],
+    "ant": [
+      "worst"
+    ],
+    "kmSyn": [
+      "ល្អបំផុត"
     ]
   },
   "big": {
@@ -664,6 +1096,43 @@
       "ទូលំទូលាយ"
     ]
   },
+  "birth": {
+    "syn": [
+      "beginning"
+    ],
+    "ant": [
+      "death",
+      "end"
+    ],
+    "kmSyn": [
+      "កំណើត"
+    ]
+  },
+  "blend": {
+    "syn": [
+      "combine",
+      "mix"
+    ],
+    "ant": [
+      "separate"
+    ],
+    "kmSyn": [
+      "លាយបញ្ចូលគ្នា"
+    ]
+  },
+  "bottom": {
+    "syn": [
+      "base",
+      "foundation"
+    ],
+    "ant": [
+      "top"
+    ],
+    "kmSyn": [
+      "បាត",
+      "ផ្នែកខាងក្រោម"
+    ]
+  },
   "brave": {
     "syn": [
       "courageous",
@@ -684,6 +1153,20 @@
       "អង់អាច",
       "មិនខ្លាច",
       "ហ៊ាន"
+    ]
+  },
+  "break": {
+    "syn": [
+      "fracture",
+      "burst"
+    ],
+    "ant": [
+      "repair",
+      "heal"
+    ],
+    "kmSyn": [
+      "បំបែក",
+      "ធ្វើឱ្យខូច"
     ]
   },
   "brief": {
@@ -729,6 +1212,18 @@
       "ស្រស់"
     ]
   },
+  "broad": {
+    "syn": [
+      "wide",
+      "expansive"
+    ],
+    "ant": [
+      "narrow"
+    ],
+    "kmSyn": [
+      "ទូលំទូលាយ"
+    ]
+  },
   "build": {
     "syn": [
       "construct",
@@ -756,7 +1251,8 @@
       "hectic",
       "active",
       "engaged",
-      "swamped"
+      "swamped",
+      "working"
     ],
     "ant": [
       "idle",
@@ -771,6 +1267,17 @@
       "មិនទំនេរ"
     ]
   },
+  "buy": {
+    "syn": [
+      "purchase"
+    ],
+    "ant": [
+      "sell"
+    ],
+    "kmSyn": [
+      "ទិញ"
+    ]
+  },
   "calm": {
     "syn": [
       "peaceful",
@@ -778,13 +1285,16 @@
       "quiet",
       "serene",
       "composed",
-      "placid"
+      "placid",
+      "still"
     ],
     "ant": [
       "nervous",
       "agitated",
       "stormy",
-      "angry"
+      "angry",
+      "excited",
+      "turbulent"
     ],
     "kmSyn": [
       "ស្ងប់ស្ងាត់",
@@ -811,6 +1321,32 @@
       "ពូកែ",
       "ប៉ិនប្រសប់",
       "អាចធ្វើបាន"
+    ]
+  },
+  "capture": {
+    "syn": [
+      "apprehend",
+      "seize",
+      "arrest"
+    ],
+    "ant": [
+      "free",
+      "release"
+    ],
+    "kmSyn": [
+      "ចាប់យក"
+    ]
+  },
+  "care": {
+    "syn": [
+      "concern",
+      "protection"
+    ],
+    "ant": [
+      "neglect"
+    ],
+    "kmSyn": [
+      "ការយកចិត្តទុកដាក់"
     ]
   },
   "careful": {
@@ -856,6 +1392,33 @@
       "បណ្តាលឱ្យ"
     ]
   },
+  "cease": {
+    "syn": [
+      "stop",
+      "discontinue"
+    ],
+    "ant": [
+      "continue",
+      "recommence"
+    ],
+    "kmSyn": [
+      "បញ្ឈប់"
+    ]
+  },
+  "certain": {
+    "syn": [
+      "positive",
+      "sure",
+      "definite"
+    ],
+    "ant": [
+      "uncertain",
+      "unsure"
+    ],
+    "kmSyn": [
+      "ប្រាកដ"
+    ]
+  },
   "challenge": {
     "syn": [
       "difficulty",
@@ -897,6 +1460,21 @@
       "ប្រែប្រួល"
     ]
   },
+  "charming": {
+    "syn": [
+      "delightful",
+      "appealing",
+      "enchanting"
+    ],
+    "ant": [
+      "obnoxious",
+      "gross",
+      "vulgar"
+    ],
+    "kmSyn": [
+      "មានមន្តស្នេហ៍"
+    ]
+  },
   "cheap": {
     "syn": [
       "inexpensive",
@@ -915,6 +1493,43 @@
       "តម្លៃសមរម្យ",
       "ធូរថ្លៃ",
       "មិនថ្លៃ"
+    ]
+  },
+  "chilly": {
+    "syn": [
+      "cool",
+      "nippy"
+    ],
+    "ant": [
+      "warm"
+    ],
+    "kmSyn": [
+      "ត្រជាក់បន្តិច"
+    ]
+  },
+  "chubby": {
+    "syn": [
+      "plump",
+      "pudgy"
+    ],
+    "ant": [
+      "thin",
+      "skinny"
+    ],
+    "kmSyn": [
+      "ធាត់ទ្រលុកទ្រលន់"
+    ]
+  },
+  "clarify": {
+    "syn": [
+      "explain",
+      "simplify"
+    ],
+    "ant": [
+      "confuse"
+    ],
+    "kmSyn": [
+      "បញ្ជាក់ឱ្យច្បាស់"
     ]
   },
   "clean": {
@@ -983,6 +1598,35 @@
       "មានប្រាជ្ញា"
     ]
   },
+  "close": {
+    "syn": [
+      "shut",
+      "fasten",
+      "near",
+      "imminent"
+    ],
+    "ant": [
+      "open",
+      "far"
+    ],
+    "kmSyn": [
+      "បិទ",
+      "ជិត"
+    ]
+  },
+  "coarse": {
+    "syn": [
+      "bumpy",
+      "rough"
+    ],
+    "ant": [
+      "fine",
+      "smooth"
+    ],
+    "kmSyn": [
+      "គ្រើម"
+    ]
+  },
   "cold": {
     "syn": [
       "chilly",
@@ -1002,6 +1646,48 @@
       "រងារ",
       "កក",
       "ស្រៀវ"
+    ]
+  },
+  "colossal": {
+    "syn": [
+      "enormous",
+      "immense",
+      "mammoth"
+    ],
+    "ant": [
+      "tiny",
+      "insignificant",
+      "trivial"
+    ],
+    "kmSyn": [
+      "ធំសម្បើម"
+    ]
+  },
+  "combine": {
+    "syn": [
+      "blend",
+      "unite",
+      "join"
+    ],
+    "ant": [
+      "separate"
+    ],
+    "kmSyn": [
+      "រួមបញ្ចូល"
+    ]
+  },
+  "comical": {
+    "syn": [
+      "amusing",
+      "funny",
+      "humorous"
+    ],
+    "ant": [
+      "tragic",
+      "sorrowful"
+    ],
+    "kmSyn": [
+      "គួរឱ្យអស់សំណើច"
     ]
   },
   "common": {
@@ -1024,6 +1710,19 @@
       "ទូទៅ",
       "ញឹកញាប់",
       "សាមញ្ញ"
+    ]
+  },
+  "competent": {
+    "syn": [
+      "capable",
+      "qualified"
+    ],
+    "ant": [
+      "incompetent",
+      "inept"
+    ],
+    "kmSyn": [
+      "មានសមត្ថភាព"
     ]
   },
   "complete": {
@@ -1067,6 +1766,98 @@
       "ច្រើនជាន់"
     ]
   },
+  "comprehend": {
+    "syn": [
+      "understand",
+      "grasp"
+    ],
+    "ant": [
+      "confuse",
+      "misinterpret"
+    ],
+    "kmSyn": [
+      "យល់"
+    ]
+  },
+  "compress": {
+    "syn": [
+      "crush",
+      "condense",
+      "squeeze"
+    ],
+    "ant": [
+      "expand"
+    ],
+    "kmSyn": [
+      "បង្រួម",
+      "សង្កត់"
+    ]
+  },
+  "concrete": {
+    "syn": [
+      "real",
+      "tangible",
+      "solid"
+    ],
+    "ant": [
+      "abstract",
+      "flimsy"
+    ],
+    "kmSyn": [
+      "ជាក់ស្តែង",
+      "អាចប៉ះបាន"
+    ]
+  },
+  "concur": {
+    "syn": [
+      "agree",
+      "cooperate"
+    ],
+    "ant": [
+      "disagree"
+    ],
+    "kmSyn": [
+      "យល់ស្រប"
+    ]
+  },
+  "condemn": {
+    "syn": [
+      "censure",
+      "denounce"
+    ],
+    "ant": [
+      "approve"
+    ],
+    "kmSyn": [
+      "ថ្កោលទោស"
+    ]
+  },
+  "condense": {
+    "syn": [
+      "compress",
+      "concentrate"
+    ],
+    "ant": [
+      "expand",
+      "enlarge"
+    ],
+    "kmSyn": [
+      "បង្រួញ",
+      "សង្ខេប"
+    ]
+  },
+  "confess": {
+    "syn": [
+      "admit",
+      "acknowledge"
+    ],
+    "ant": [
+      "deny"
+    ],
+    "kmSyn": [
+      "សារភាព"
+    ]
+  },
   "confident": {
     "syn": [
       "assured",
@@ -1087,13 +1878,63 @@
       "ម៉ឺងម៉ាត់"
     ]
   },
+  "confine": {
+    "syn": [
+      "contain",
+      "enclose",
+      "restrain"
+    ],
+    "ant": [
+      "free",
+      "release"
+    ],
+    "kmSyn": [
+      "ឃុំឃាំង",
+      "កំណត់ព្រំដែន"
+    ]
+  },
+  "conflict": {
+    "syn": [
+      "oppose",
+      "differ",
+      "clash",
+      "fight",
+      "battle",
+      "struggle"
+    ],
+    "ant": [
+      "agree",
+      "peace",
+      "harmony"
+    ],
+    "kmSyn": [
+      "ខ្វែងគំនិតគ្នា",
+      "ជម្លោះ"
+    ]
+  },
+  "conform": {
+    "syn": [
+      "comply",
+      "submit"
+    ],
+    "ant": [
+      "dissent",
+      "dispute"
+    ],
+    "kmSyn": [
+      "អនុវត្តតាម"
+    ]
+  },
   "confuse": {
     "syn": [
       "bewilder",
       "puzzle",
       "perplex",
       "baffle",
-      "mix up"
+      "mix up",
+      "complicate",
+      "muddle",
+      "jumble"
     ],
     "ant": [
       "clarify",
@@ -1105,6 +1946,19 @@
       "វង្វេង",
       "ងឿងឆ្ងល់",
       "ស្មុគ"
+    ]
+  },
+  "congested": {
+    "syn": [
+      "overcrowded",
+      "stuffed"
+    ],
+    "ant": [
+      "empty",
+      "unfilled"
+    ],
+    "kmSyn": [
+      "ចង្អៀតណែន"
     ]
   },
   "connect": {
@@ -1128,6 +1982,176 @@
       "រួមគ្នា"
     ]
   },
+  "conscientious": {
+    "syn": [
+      "scrupulous",
+      "virtuous"
+    ],
+    "ant": [
+      "neglectful",
+      "careless"
+    ],
+    "kmSyn": [
+      "មានមនសិការ",
+      "យកចិត្តទុកដាក់"
+    ]
+  },
+  "conscious": {
+    "syn": [
+      "aware",
+      "cognizant"
+    ],
+    "ant": [
+      "unaware",
+      "unconscious"
+    ],
+    "kmSyn": [
+      "ដឹងខ្លួន"
+    ]
+  },
+  "consecutive": {
+    "syn": [
+      "successive",
+      "continuous"
+    ],
+    "ant": [
+      "interrupted"
+    ],
+    "kmSyn": [
+      "ជាប់ៗគ្នា"
+    ]
+  },
+  "conservative": {
+    "syn": [
+      "cautious",
+      "restrained"
+    ],
+    "ant": [
+      "radical",
+      "extreme"
+    ],
+    "kmSyn": [
+      "អភិរក្សនិយម",
+      "ប្រយ័ត្នប្រយែង"
+    ]
+  },
+  "considerate": {
+    "syn": [
+      "thoughtful",
+      "sympathetic",
+      "mindful"
+    ],
+    "ant": [
+      "thoughtless",
+      "selfish"
+    ],
+    "kmSyn": [
+      "ចេះគិតគូរពីអ្នកដទៃ"
+    ]
+  },
+  "constantly": {
+    "syn": [
+      "always",
+      "continually"
+    ],
+    "ant": [
+      "scarcely",
+      "seldom"
+    ],
+    "kmSyn": [
+      "ជាប់ជានិច្ច"
+    ]
+  },
+  "contaminate": {
+    "syn": [
+      "pollute",
+      "defile",
+      "infect"
+    ],
+    "ant": [
+      "purify"
+    ],
+    "kmSyn": [
+      "ធ្វើឱ្យកខ្វក់"
+    ]
+  },
+  "contented": {
+    "syn": [
+      "satisfied",
+      "pleased"
+    ],
+    "ant": [
+      "dissatisfied",
+      "unhappy"
+    ],
+    "kmSyn": [
+      "ពេញចិត្ត"
+    ]
+  },
+  "continue": {
+    "syn": [
+      "persist",
+      "persevere"
+    ],
+    "ant": [
+      "discontinue",
+      "stop"
+    ],
+    "kmSyn": [
+      "បន្ត"
+    ]
+  },
+  "convalesce": {
+    "syn": [
+      "recuperate",
+      "recover",
+      "heal"
+    ],
+    "ant": [
+      "relapse"
+    ],
+    "kmSyn": [
+      "សះស្បើយពីជំងឺ"
+    ]
+  },
+  "convenient": {
+    "syn": [
+      "handy",
+      "accessible"
+    ],
+    "ant": [
+      "inconvenient"
+    ],
+    "kmSyn": [
+      "ងាយស្រួល"
+    ]
+  },
+  "conventional": {
+    "syn": [
+      "customary",
+      "traditional"
+    ],
+    "ant": [
+      "unusual"
+    ],
+    "kmSyn": [
+      "តាមទម្លាប់"
+    ]
+  },
+  "correct": {
+    "syn": [
+      "accurate",
+      "right",
+      "proper"
+    ],
+    "ant": [
+      "wrong",
+      "incorrect"
+    ],
+    "kmSyn": [
+      "ត្រឹមត្រូវ"
+    ]
+  },
   "courage": {
     "syn": [
       "bravery",
@@ -1145,6 +2169,69 @@
       "ភាពក្លាហាន",
       "សេចក្តីអង់អាច",
       "ភាពមិនខ្លាចរអា"
+    ]
+  },
+  "courteous": {
+    "syn": [
+      "polite",
+      "civil"
+    ],
+    "ant": [
+      "rude"
+    ],
+    "kmSyn": [
+      "សុភាពរាបសា"
+    ]
+  },
+  "cover": {
+    "syn": [
+      "conceal",
+      "hide"
+    ],
+    "ant": [
+      "expose"
+    ],
+    "kmSyn": [
+      "គ្រប",
+      "លាក់បាំង"
+    ]
+  },
+  "cozy": {
+    "syn": [
+      "comfortable",
+      "snug",
+      "homey"
+    ],
+    "ant": [
+      "uncomfortable"
+    ],
+    "kmSyn": [
+      "មានផាសុកភាព"
+    ]
+  },
+  "cranky": {
+    "syn": [
+      "cross",
+      "irritable"
+    ],
+    "ant": [
+      "good-humored"
+    ],
+    "kmSyn": [
+      "ឆាប់ខឹង"
+    ]
+  },
+  "crazy": {
+    "syn": [
+      "insane",
+      "daft",
+      "mad"
+    ],
+    "ant": [
+      "sane"
+    ],
+    "kmSyn": [
+      "ឆ្កួត"
     ]
   },
   "create": {
@@ -1169,6 +2256,58 @@
       "បង្កើតឡើង"
     ]
   },
+  "cruel": {
+    "syn": [
+      "mean",
+      "heartless",
+      "ruthless"
+    ],
+    "ant": [
+      "kind",
+      "humane"
+    ],
+    "kmSyn": [
+      "ឃោរឃៅ"
+    ]
+  },
+  "cry": {
+    "syn": [
+      "sob",
+      "weep"
+    ],
+    "ant": [
+      "laugh"
+    ],
+    "kmSyn": [
+      "យំ"
+    ]
+  },
+  "dally": {
+    "syn": [
+      "loiter",
+      "linger"
+    ],
+    "ant": [
+      "rush"
+    ],
+    "kmSyn": [
+      "បង្អង់ពេល"
+    ]
+  },
+  "damage": {
+    "syn": [
+      "hurt",
+      "impair",
+      "harm"
+    ],
+    "ant": [
+      "remedy",
+      "repair"
+    ],
+    "kmSyn": [
+      "ធ្វើឱ្យខូចខាត"
+    ]
+  },
   "danger": {
     "syn": [
       "peril",
@@ -1189,6 +2328,32 @@
       "ហានិភ័យ"
     ]
   },
+  "dangerous": {
+    "syn": [
+      "unsafe",
+      "hazardous",
+      "perilous"
+    ],
+    "ant": [
+      "safe"
+    ],
+    "kmSyn": [
+      "គ្រោះថ្នាក់"
+    ]
+  },
+  "daring": {
+    "syn": [
+      "bold",
+      "audacious"
+    ],
+    "ant": [
+      "cautious"
+    ],
+    "kmSyn": [
+      "ហ៊ាន",
+      "ក្លាហាន"
+    ]
+  },
   "dark": {
     "syn": [
       "dim",
@@ -1196,7 +2361,8 @@
       "shadowy",
       "murky",
       "black",
-      "obscure"
+      "obscure",
+      "dismal"
     ],
     "ant": [
       "bright",
@@ -1209,6 +2375,44 @@
       "ស្រអាប់",
       "ងងឹតស្លុប",
       "អាប់អួ"
+    ]
+  },
+  "dawn": {
+    "syn": [
+      "daybreak",
+      "sunrise"
+    ],
+    "ant": [
+      "evening"
+    ],
+    "kmSyn": [
+      "ព្រលឹម"
+    ]
+  },
+  "dead": {
+    "syn": [
+      "lifeless",
+      "deceased"
+    ],
+    "ant": [
+      "alive",
+      "active"
+    ],
+    "kmSyn": [
+      "ស្លាប់"
+    ]
+  },
+  "decay": {
+    "syn": [
+      "rot",
+      "spoil"
+    ],
+    "ant": [
+      "bloom",
+      "flourish"
+    ],
+    "kmSyn": [
+      "រលួយ"
     ]
   },
   "decide": {
@@ -1253,6 +2457,18 @@
       "ធ្លាក់ចុះ"
     ]
   },
+  "deduct": {
+    "syn": [
+      "subtract",
+      "remove"
+    ],
+    "ant": [
+      "add"
+    ],
+    "kmSyn": [
+      "ដកចេញ"
+    ]
+  },
   "defend": {
     "syn": [
       "protect",
@@ -1271,6 +2487,33 @@
       "ទប់ស្កាត់",
       "តស៊ូការពារ",
       "រារាំង"
+    ]
+  },
+  "defy": {
+    "syn": [
+      "resist",
+      "challenge"
+    ],
+    "ant": [
+      "obey",
+      "comply"
+    ],
+    "kmSyn": [
+      "ផ្គើន",
+      "ប្រឆាំង"
+    ]
+  },
+  "delicate": {
+    "syn": [
+      "fragile",
+      "dainty"
+    ],
+    "ant": [
+      "sturdy"
+    ],
+    "kmSyn": [
+      "ផុយស្រួយ",
+      "ទន់ភ្លន់"
     ]
   },
   "delicious": {
@@ -1294,25 +2537,181 @@
       "ជាប់មាត់"
     ]
   },
+  "demolish": {
+    "syn": [
+      "destroy",
+      "wreck"
+    ],
+    "ant": [
+      "restore"
+    ],
+    "kmSyn": [
+      "វាយកម្ទេច"
+    ]
+  },
+  "denounce": {
+    "syn": [
+      "blame",
+      "censure",
+      "indict"
+    ],
+    "ant": [
+      "commend"
+    ],
+    "kmSyn": [
+      "ថ្កោលទោស"
+    ]
+  },
+  "dense": {
+    "syn": [
+      "thick",
+      "heavy",
+      "compressed"
+    ],
+    "ant": [
+      "sparse",
+      "empty"
+    ],
+    "kmSyn": [
+      "ក្រាស់",
+      "ណែន"
+    ]
+  },
+  "depart": {
+    "syn": [
+      "leave",
+      "exit"
+    ],
+    "ant": [
+      "arrive"
+    ],
+    "kmSyn": [
+      "ចាកចេញ"
+    ]
+  },
+  "deposit": {
+    "syn": [
+      "store",
+      "place"
+    ],
+    "ant": [
+      "withdraw"
+    ],
+    "kmSyn": [
+      "ដាក់",
+      "ដាក់ប្រាក់"
+    ]
+  },
+  "desolate": {
+    "syn": [
+      "barren",
+      "forsaken"
+    ],
+    "ant": [
+      "dense",
+      "verdant"
+    ],
+    "kmSyn": [
+      "ស្ងាត់ជ្រងំ",
+      "សោះកក្រោះ"
+    ]
+  },
+  "despise": {
+    "syn": [
+      "hate",
+      "detest",
+      "loathe"
+    ],
+    "ant": [
+      "love"
+    ],
+    "kmSyn": [
+      "ស្អប់ខ្ពើម"
+    ]
+  },
+  "destitute": {
+    "syn": [
+      "poor",
+      "penniless"
+    ],
+    "ant": [
+      "wealthy"
+    ],
+    "kmSyn": [
+      "ក្រីក្រខ្លាំង"
+    ]
+  },
   "destroy": {
     "syn": [
       "ruin",
       "demolish",
       "wreck",
       "shatter",
-      "annihilate"
+      "annihilate",
+      "devastate"
     ],
     "ant": [
       "build",
       "construct",
       "create",
-      "repair"
+      "repair",
+      "restore"
     ],
     "kmSyn": [
       "បំផ្លាញ",
       "រំលាយ",
       "កម្ទេច",
       "កម្ទេចចោល"
+    ]
+  },
+  "detach": {
+    "syn": [
+      "separate",
+      "unfasten",
+      "remove"
+    ],
+    "ant": [
+      "attach"
+    ],
+    "kmSyn": [
+      "ផ្តាច់ចេញ"
+    ]
+  },
+  "deter": {
+    "syn": [
+      "hinder",
+      "prevent"
+    ],
+    "ant": [
+      "encourage"
+    ],
+    "kmSyn": [
+      "រារាំង"
+    ]
+  },
+  "determined": {
+    "syn": [
+      "sure",
+      "convinced",
+      "resolute"
+    ],
+    "ant": [
+      "doubtful"
+    ],
+    "kmSyn": [
+      "ប្តេជ្ញាចិត្ត"
+    ]
+  },
+  "die": {
+    "syn": [
+      "expire",
+      "perish"
+    ],
+    "ant": [
+      "live"
+    ],
+    "kmSyn": [
+      "ស្លាប់"
     ]
   },
   "different": {
@@ -1356,6 +2755,57 @@
       "តឹងតែង"
     ]
   },
+  "dilute": {
+    "syn": [
+      "weaken",
+      "thin"
+    ],
+    "ant": [
+      "strengthen"
+    ],
+    "kmSyn": [
+      "ធ្វើឱ្យរាវ",
+      "បន្ថយកំហាប់"
+    ]
+  },
+  "diminish": {
+    "syn": [
+      "curtail",
+      "lessen",
+      "decrease"
+    ],
+    "ant": [
+      "increase",
+      "amplify"
+    ],
+    "kmSyn": [
+      "កាត់បន្ថយ"
+    ]
+  },
+  "dirty": {
+    "syn": [
+      "soiled",
+      "messy"
+    ],
+    "ant": [
+      "clean"
+    ],
+    "kmSyn": [
+      "កខ្វក់"
+    ]
+  },
+  "disagree": {
+    "syn": [
+      "differ",
+      "dispute"
+    ],
+    "ant": [
+      "agree"
+    ],
+    "kmSyn": [
+      "មិនយល់ស្រប"
+    ]
+  },
   "discover": {
     "syn": [
       "find",
@@ -1374,6 +2824,189 @@
       "ស្វែងយល់",
       "លាតត្រដាង",
       "ដឹង"
+    ]
+  },
+  "dispute": {
+    "syn": [
+      "debate",
+      "oppose"
+    ],
+    "ant": [
+      "agree"
+    ],
+    "kmSyn": [
+      "ជំទាស់",
+      "ជជែកតវ៉ា"
+    ]
+  },
+  "diverse": {
+    "syn": [
+      "different",
+      "distinct"
+    ],
+    "ant": [
+      "same",
+      "similar"
+    ],
+    "kmSyn": [
+      "ចម្រុះ"
+    ]
+  },
+  "divide": {
+    "syn": [
+      "separate",
+      "split"
+    ],
+    "ant": [
+      "unite"
+    ],
+    "kmSyn": [
+      "បែងចែក"
+    ]
+  },
+  "docile": {
+    "syn": [
+      "tame",
+      "gentle"
+    ],
+    "ant": [
+      "wild",
+      "stubborn"
+    ],
+    "kmSyn": [
+      "ស្លូត",
+      "ងាយស្តាប់បង្គាប់"
+    ]
+  },
+  "dormant": {
+    "syn": [
+      "sleeping",
+      "inactive"
+    ],
+    "ant": [
+      "awake",
+      "active"
+    ],
+    "kmSyn": [
+      "អសកម្ម",
+      "ស្ងប់ស្ងាត់"
+    ]
+  },
+  "doubt": {
+    "syn": [
+      "mistrust",
+      "dispute"
+    ],
+    "ant": [
+      "believe"
+    ],
+    "kmSyn": [
+      "សង្ស័យ"
+    ]
+  },
+  "drab": {
+    "syn": [
+      "dull",
+      "lifeless"
+    ],
+    "ant": [
+      "bright"
+    ],
+    "kmSyn": [
+      "ស្រអាប់",
+      "គ្មានភាពទាក់ទាញ"
+    ]
+  },
+  "drastic": {
+    "syn": [
+      "severe",
+      "extreme",
+      "tough"
+    ],
+    "ant": [
+      "mild",
+      "moderate"
+    ],
+    "kmSyn": [
+      "ធ្ងន់ធ្ងរ",
+      "ខ្លាំងក្លា"
+    ]
+  },
+  "dreadful": {
+    "syn": [
+      "terrible",
+      "unpleasant"
+    ],
+    "ant": [
+      "splendid",
+      "super"
+    ],
+    "kmSyn": [
+      "គួរឱ្យខ្លាច",
+      "អាក្រក់ខ្លាំង"
+    ]
+  },
+  "dry": {
+    "syn": [
+      "arid",
+      "parched"
+    ],
+    "ant": [
+      "wet"
+    ],
+    "kmSyn": [
+      "ស្ងួត"
+    ]
+  },
+  "dubious": {
+    "syn": [
+      "doubtful",
+      "questionable"
+    ],
+    "ant": [
+      "certain"
+    ],
+    "kmSyn": [
+      "គួរឱ្យសង្ស័យ"
+    ]
+  },
+  "dull": {
+    "syn": [
+      "blunt",
+      "dreary"
+    ],
+    "ant": [
+      "sharp",
+      "bright"
+    ],
+    "kmSyn": [
+      "ទាល",
+      "គួរឱ្យធុញ"
+    ]
+  },
+  "dumb": {
+    "syn": [
+      "stupid",
+      "dense"
+    ],
+    "ant": [
+      "smart"
+    ],
+    "kmSyn": [
+      "ល្ងង់"
+    ]
+  },
+  "early": {
+    "syn": [
+      "premature",
+      "beforetime"
+    ],
+    "ant": [
+      "late"
+    ],
+    "kmSyn": [
+      "មុនពេល",
+      "ពីព្រលឹម"
     ]
   },
   "easy": {
@@ -1395,6 +3028,32 @@
       "ស្រួល",
       "មិនលំបាក",
       "សាមញ្ញ"
+    ]
+  },
+  "eccentric": {
+    "syn": [
+      "peculiar",
+      "unusual"
+    ],
+    "ant": [
+      "normal"
+    ],
+    "kmSyn": [
+      "ប្លែកខុសធម្មតា"
+    ]
+  },
+  "ecstasy": {
+    "syn": [
+      "joy",
+      "rapture",
+      "elation"
+    ],
+    "ant": [
+      "sadness",
+      "depression"
+    ],
+    "kmSyn": [
+      "ភាពរីករាយខ្លាំង"
     ]
   },
   "effective": {
@@ -1423,19 +3082,23 @@
       "hollow",
       "bare",
       "unoccupied",
-      "deserted"
+      "deserted",
+      "drain",
+      "unload"
     ],
     "ant": [
       "full",
       "packed",
       "crowded",
-      "occupied"
+      "occupied",
+      "fill"
     ],
     "kmSyn": [
       "ទទេ",
       "ស្ងាត់ជ្រងំ",
       "គ្មានអ្វីសោះ",
-      "ទំនេរ"
+      "ទំនេរ",
+      "ធ្វើឱ្យទទេ"
     ]
   },
   "encourage": {
@@ -1444,7 +3107,10 @@
       "motivate",
       "cheer",
       "heartened",
-      "stimulate"
+      "stimulate",
+      "promote",
+      "support",
+      "urge"
     ],
     "ant": [
       "discourage",
@@ -1495,7 +3161,21 @@
       "រីករាយ",
       "ចូលចិត្ត",
       "ពេញចិត្ត",
-      "សប្បាយ"
+      "សប្បាយ",
+      "រីករាយនឹង"
+    ]
+  },
+  "enlarge": {
+    "syn": [
+      "expand",
+      "magnify"
+    ],
+    "ant": [
+      "reduce",
+      "shrink"
+    ],
+    "kmSyn": [
+      "ពង្រីក"
     ]
   },
   "enormous": {
@@ -1511,13 +3191,40 @@
       "tiny",
       "minute",
       "miniature",
-      "small"
+      "small",
+      "microscopic"
     ],
     "kmSyn": [
       "ធំសម្បើម",
       "មហិមា",
       "ធំធេង",
       "ធំក្រៃលែង"
+    ]
+  },
+  "enough": {
+    "syn": [
+      "sufficient",
+      "ample",
+      "plenty"
+    ],
+    "ant": [
+      "insufficient"
+    ],
+    "kmSyn": [
+      "គ្រប់គ្រាន់"
+    ]
+  },
+  "entirely": {
+    "syn": [
+      "wholly",
+      "completely",
+      "solely"
+    ],
+    "ant": [
+      "partly"
+    ],
+    "kmSyn": [
+      "ទាំងស្រុង"
     ]
   },
   "error": {
@@ -1562,6 +3269,48 @@
       "គ្រឹះ"
     ]
   },
+  "eternal": {
+    "syn": [
+      "always",
+      "perpetual",
+      "everlasting"
+    ],
+    "ant": [
+      "temporary",
+      "passing"
+    ],
+    "kmSyn": [
+      "អស់កល្បជានិច្ច"
+    ]
+  },
+  "evident": {
+    "syn": [
+      "apparent",
+      "obvious",
+      "clear"
+    ],
+    "ant": [
+      "doubtful",
+      "vague"
+    ],
+    "kmSyn": [
+      "ជាក់ស្តែង"
+    ]
+  },
+  "evil": {
+    "syn": [
+      "bad",
+      "wrong",
+      "wicked"
+    ],
+    "ant": [
+      "good"
+    ],
+    "kmSyn": [
+      "អាក្រក់",
+      "ទុច្ចរិត"
+    ]
+  },
   "excellent": {
     "syn": [
       "superb",
@@ -1583,23 +3332,56 @@
       "វិសេសវិសាល"
     ]
   },
+  "exceptional": {
+    "syn": [
+      "remarkable",
+      "outstanding"
+    ],
+    "ant": [
+      "ordinary",
+      "commonplace"
+    ],
+    "kmSyn": [
+      "ល្អឆ្នើម",
+      "ពិសេស"
+    ]
+  },
   "excite": {
     "syn": [
       "thrill",
       "stimulate",
       "electrify",
       "inspire",
-      "animate"
+      "animate",
+      "arouse",
+      "provoke",
+      "incite"
     ],
     "ant": [
       "bore",
       "depress",
-      "calm"
+      "calm",
+      "compose"
     ],
     "kmSyn": [
       "ធ្វើឱ្យរំភើប",
       "ដាស់អារម្មណ៍",
       "ធ្វើឱ្យរំជើបរំជួល"
+    ]
+  },
+  "exhilarated": {
+    "syn": [
+      "overjoyed",
+      "ecstatic",
+      "elated"
+    ],
+    "ant": [
+      "depressed",
+      "dejected",
+      "sad"
+    ],
+    "kmSyn": [
+      "រំភើបរីករាយខ្លាំង"
     ]
   },
   "explain": {
@@ -1620,6 +3402,84 @@
       "បកស្រាយ",
       "រៀបរាប់",
       "បង្ហាញហេតុផល"
+    ]
+  },
+  "explicit": {
+    "syn": [
+      "exact",
+      "distinct",
+      "unmistakable"
+    ],
+    "ant": [
+      "indefinite",
+      "unclear"
+    ],
+    "kmSyn": [
+      "ច្បាស់លាស់"
+    ]
+  },
+  "exquisite": {
+    "syn": [
+      "delightful",
+      "charming",
+      "lovely"
+    ],
+    "ant": [
+      "revolting",
+      "repulsive"
+    ],
+    "kmSyn": [
+      "ល្អប្រណីត"
+    ]
+  },
+  "exterior": {
+    "syn": [
+      "outside",
+      "outer"
+    ],
+    "ant": [
+      "interior"
+    ],
+    "kmSyn": [
+      "ផ្នែកខាងក្រៅ"
+    ]
+  },
+  "extravagant": {
+    "syn": [
+      "extreme",
+      "excessive",
+      "luxurious"
+    ],
+    "ant": [
+      "meager"
+    ],
+    "kmSyn": [
+      "ខ្ជះខ្ជាយ",
+      "ហួសហេតុ"
+    ]
+  },
+  "fabulous": {
+    "syn": [
+      "marvelous",
+      "amazing"
+    ],
+    "ant": [
+      "unexciting"
+    ],
+    "kmSyn": [
+      "អស្ចារ្យ"
+    ]
+  },
+  "face": {
+    "syn": [
+      "confront",
+      "meet"
+    ],
+    "ant": [
+      "avoid"
+    ],
+    "kmSyn": [
+      "ប្រឈមមុខ"
     ]
   },
   "fair": {
@@ -1643,6 +3503,33 @@
       "មិនលម្អៀង"
     ]
   },
+  "fake": {
+    "syn": [
+      "imitation",
+      "phony",
+      "artificial"
+    ],
+    "ant": [
+      "real",
+      "genuine"
+    ],
+    "kmSyn": [
+      "ក្លែងក្លាយ"
+    ]
+  },
+  "false": {
+    "syn": [
+      "incorrect",
+      "untrue"
+    ],
+    "ant": [
+      "true"
+    ],
+    "kmSyn": [
+      "មិនពិត",
+      "ខុស"
+    ]
+  },
   "famous": {
     "syn": [
       "renowned",
@@ -1661,6 +3548,33 @@
       "ល្បីឈ្មោះ",
       "មានកេរ្តិ៍ឈ្មោះ",
       "លេចធ្លោ"
+    ]
+  },
+  "fancy": {
+    "syn": [
+      "elaborate",
+      "ornate",
+      "fussy"
+    ],
+    "ant": [
+      "simple",
+      "plain"
+    ],
+    "kmSyn": [
+      "មានលម្អប្រណីត"
+    ]
+  },
+  "fantastic": {
+    "syn": [
+      "incredible",
+      "outrageous"
+    ],
+    "ant": [
+      "ordinary",
+      "usual"
+    ],
+    "kmSyn": [
+      "អស្ចារ្យ"
     ]
   },
   "fast": {
@@ -1682,6 +3596,126 @@
       "រហ័ស",
       "រហ័សរហួន",
       "ឆាប់"
+    ]
+  },
+  "fat": {
+    "syn": [
+      "chubby",
+      "plump",
+      "stout"
+    ],
+    "ant": [
+      "thin"
+    ],
+    "kmSyn": [
+      "ធាត់"
+    ]
+  },
+  "fatal": {
+    "syn": [
+      "deadly",
+      "mortal",
+      "killing"
+    ],
+    "ant": [],
+    "kmSyn": [
+      "បណ្តាលឱ្យស្លាប់"
+    ]
+  },
+  "fatigue": {
+    "syn": [
+      "tire",
+      "exhaust"
+    ],
+    "ant": [],
+    "kmSyn": [
+      "ធ្វើឱ្យហត់នឿយ"
+    ]
+  },
+  "feasible": {
+    "syn": [
+      "possible",
+      "attainable",
+      "practical"
+    ],
+    "ant": [
+      "impossible"
+    ],
+    "kmSyn": [
+      "អាចអនុវត្តបាន"
+    ]
+  },
+  "feeble": {
+    "syn": [
+      "weak",
+      "frail"
+    ],
+    "ant": [
+      "strong"
+    ],
+    "kmSyn": [
+      "ទន់ខ្សោយ"
+    ]
+  },
+  "ferocious": {
+    "syn": [
+      "fierce",
+      "savage",
+      "brutal"
+    ],
+    "ant": [
+      "tame",
+      "gentle"
+    ],
+    "kmSyn": [
+      "កាចសាហាវ"
+    ]
+  },
+  "fertile": {
+    "syn": [
+      "fruitful",
+      "productive"
+    ],
+    "ant": [
+      "unproductive",
+      "barren"
+    ],
+    "kmSyn": [
+      "មានជីជាតិ"
+    ]
+  },
+  "few": {
+    "syn": [],
+    "ant": [
+      "many"
+    ],
+    "kmSyn": [
+      "តិចតួច"
+    ]
+  },
+  "fiction": {
+    "syn": [
+      "fantasy",
+      "untruth",
+      "myth"
+    ],
+    "ant": [
+      "truth"
+    ],
+    "kmSyn": [
+      "រឿងប្រឌិត"
+    ]
+  },
+  "fill": {
+    "syn": [
+      "load",
+      "pack"
+    ],
+    "ant": [
+      "empty"
+    ],
+    "kmSyn": [
+      "បំពេញ"
     ]
   },
   "finish": {
@@ -1724,6 +3758,135 @@
       "ធ្វើឱ្យល្អឡើងវិញ"
     ]
   },
+  "flaw": {
+    "syn": [
+      "defect",
+      "fault",
+      "blemish"
+    ],
+    "ant": [
+      "perfection"
+    ],
+    "kmSyn": [
+      "កំហុស",
+      "ចំណុចខ្វះខាត"
+    ]
+  },
+  "flimsy": {
+    "syn": [
+      "frail",
+      "fragile",
+      "delicate"
+    ],
+    "ant": [
+      "sturdy",
+      "strong"
+    ],
+    "kmSyn": [
+      "មិនរឹងមាំ"
+    ]
+  },
+  "flippant": {
+    "syn": [
+      "impudent",
+      "sassy"
+    ],
+    "ant": [
+      "polite",
+      "respectful"
+    ],
+    "kmSyn": [
+      "ខ្វះការគោរព"
+    ]
+  },
+  "fluid": {
+    "syn": [
+      "liquid"
+    ],
+    "ant": [
+      "solid"
+    ],
+    "kmSyn": [
+      "សារធាតុរាវ"
+    ]
+  },
+  "foe": {
+    "syn": [
+      "enemy",
+      "adversary",
+      "opponent"
+    ],
+    "ant": [
+      "friend"
+    ],
+    "kmSyn": [
+      "សត្រូវ"
+    ]
+  },
+  "follow": {
+    "syn": [
+      "succeed",
+      "trail"
+    ],
+    "ant": [
+      "lead",
+      "precede"
+    ],
+    "kmSyn": [
+      "ដើរតាម",
+      "អនុវត្តតាម"
+    ]
+  },
+  "forbid": {
+    "syn": [
+      "prohibit",
+      "ban",
+      "bar"
+    ],
+    "ant": [
+      "encourage"
+    ],
+    "kmSyn": [
+      "ហាមឃាត់"
+    ]
+  },
+  "forgive": {
+    "syn": [
+      "pardon",
+      "excuse",
+      "absolve"
+    ],
+    "ant": [],
+    "kmSyn": [
+      "អភ័យទោស"
+    ]
+  },
+  "former": {
+    "syn": [
+      "previous",
+      "earlier"
+    ],
+    "ant": [
+      "latter"
+    ],
+    "kmSyn": [
+      "ពីមុន"
+    ]
+  },
+  "fraction": {
+    "syn": [
+      "part",
+      "portion",
+      "segment"
+    ],
+    "ant": [
+      "whole"
+    ],
+    "kmSyn": [
+      "ប្រភាគ",
+      "ចំណែក"
+    ]
+  },
   "fragile": {
     "syn": [
       "delicate",
@@ -1743,6 +3906,19 @@
       "ស្រួយ",
       "ទន់ខ្សោយ",
       "ផុយ"
+    ]
+  },
+  "frank": {
+    "syn": [
+      "candid",
+      "straightforward",
+      "blunt"
+    ],
+    "ant": [
+      "evasive"
+    ],
+    "kmSyn": [
+      "និយាយត្រង់ៗ"
     ]
   },
   "free": {
@@ -1765,6 +3941,34 @@
       "ឯករាជ្យ"
     ]
   },
+  "frenzy": {
+    "syn": [
+      "fury",
+      "rage"
+    ],
+    "ant": [
+      "serenity",
+      "calmness"
+    ],
+    "kmSyn": [
+      "ភាពច្របូកច្របល់ខ្លាំង",
+      "កំហឹង"
+    ]
+  },
+  "fresh": {
+    "syn": [
+      "unused",
+      "new"
+    ],
+    "ant": [
+      "old",
+      "stale"
+    ],
+    "kmSyn": [
+      "ស្រស់",
+      "ថ្មី"
+    ]
+  },
   "friend": {
     "syn": [
       "companion",
@@ -1783,6 +3987,56 @@
       "សម្លាញ់",
       "មិត្ត",
       "គ្នីគ្នា"
+    ]
+  },
+  "frigid": {
+    "syn": [
+      "freezing",
+      "frosty"
+    ],
+    "ant": [
+      "warm",
+      "hot"
+    ],
+    "kmSyn": [
+      "ត្រជាក់ខ្លាំង"
+    ]
+  },
+  "frivolous": {
+    "syn": [
+      "trivial",
+      "unimportant",
+      "silly"
+    ],
+    "ant": [
+      "important",
+      "serious"
+    ],
+    "kmSyn": [
+      "ឥតសារៈសំខាន់"
+    ]
+  },
+  "front": {
+    "syn": [
+      "fore"
+    ],
+    "ant": [
+      "back"
+    ],
+    "kmSyn": [
+      "ខាងមុខ"
+    ]
+  },
+  "full": {
+    "syn": [
+      "packed",
+      "stuffed"
+    ],
+    "ant": [
+      "empty"
+    ],
+    "kmSyn": [
+      "ពេញ"
     ]
   },
   "funny": {
@@ -1806,13 +4060,109 @@
       "សើច"
     ]
   },
+  "furious": {
+    "syn": [
+      "angry",
+      "enraged",
+      "infuriated"
+    ],
+    "ant": [
+      "calm",
+      "placid"
+    ],
+    "kmSyn": [
+      "ខឹងខ្លាំង"
+    ]
+  },
+  "future": {
+    "syn": [
+      "coming",
+      "tomorrow"
+    ],
+    "ant": [
+      "past"
+    ],
+    "kmSyn": [
+      "អនាគត"
+    ]
+  },
+  "gain": {
+    "syn": [
+      "acquire",
+      "obtain",
+      "receive"
+    ],
+    "ant": [
+      "lose"
+    ],
+    "kmSyn": [
+      "ទទួលបាន"
+    ]
+  },
+  "gallant": {
+    "syn": [
+      "chivalrous",
+      "stately"
+    ],
+    "ant": [
+      "ungentlemanly"
+    ],
+    "kmSyn": [
+      "ក្លាហាន",
+      "មានសុជីវធម៌"
+    ]
+  },
+  "gather": {
+    "syn": [
+      "collect",
+      "accumulate",
+      "compile"
+    ],
+    "ant": [
+      "scatter",
+      "disperse"
+    ],
+    "kmSyn": [
+      "ប្រមូល"
+    ]
+  },
+  "gaudy": {
+    "syn": [
+      "showy",
+      "garish",
+      "vulgar"
+    ],
+    "ant": [
+      "tasteful",
+      "refined"
+    ],
+    "kmSyn": [
+      "ឆើតឆាយហួសហេតុ"
+    ]
+  },
+  "gaunt": {
+    "syn": [
+      "scrawny",
+      "skinny",
+      "thin"
+    ],
+    "ant": [
+      "overweight",
+      "plump"
+    ],
+    "kmSyn": [
+      "ស្គមស្គាំង"
+    ]
+  },
   "generous": {
     "syn": [
       "charitable",
       "benevolent",
       "giving",
       "magnanimous",
-      "liberal"
+      "liberal",
+      "selfless",
+      "big-hearted"
     ],
     "ant": [
       "stingy",
@@ -1825,6 +4175,62 @@
       "ចិត្តទូលាយ",
       "ចូលចិត្តចែករំលែក",
       "មានមេត្តា"
+    ]
+  },
+  "gentle": {
+    "syn": [
+      "tender",
+      "mild"
+    ],
+    "ant": [
+      "rough",
+      "harsh"
+    ],
+    "kmSyn": [
+      "ទន់ភ្លន់"
+    ]
+  },
+  "genuine": {
+    "syn": [
+      "real",
+      "authentic",
+      "sincere"
+    ],
+    "ant": [
+      "fake",
+      "phony"
+    ],
+    "kmSyn": [
+      "ពិតប្រាកដ",
+      "ស្មោះត្រង់"
+    ]
+  },
+  "gigantic": {
+    "syn": [
+      "immense",
+      "colossal",
+      "enormous"
+    ],
+    "ant": [
+      "tiny",
+      "minute"
+    ],
+    "kmSyn": [
+      "ធំមហិមា"
+    ]
+  },
+  "give": {
+    "syn": [
+      "donate",
+      "present",
+      "offer"
+    ],
+    "ant": [
+      "take",
+      "receive"
+    ],
+    "kmSyn": [
+      "ឱ្យ"
     ]
   },
   "glad": {
@@ -1847,6 +4253,36 @@
       "ត្រេកអរ"
     ]
   },
+  "gloomy": {
+    "syn": [
+      "dark",
+      "dismal",
+      "depressing"
+    ],
+    "ant": [
+      "cheery",
+      "bright"
+    ],
+    "kmSyn": [
+      "ស្រអាប់",
+      "សោកសៅ"
+    ]
+  },
+  "glorious": {
+    "syn": [
+      "splendid",
+      "magnificent",
+      "superb"
+    ],
+    "ant": [
+      "terrible",
+      "awful"
+    ],
+    "kmSyn": [
+      "រុងរឿង",
+      "អស្ចារ្យ"
+    ]
+  },
   "good": {
     "syn": [
       "fine",
@@ -1854,13 +4290,16 @@
       "superior",
       "worthy",
       "virtuous",
-      "great"
+      "great",
+      "nice",
+      "well-behaved"
     ],
     "ant": [
       "bad",
       "evil",
       "poor",
-      "wicked"
+      "wicked",
+      "awful"
     ],
     "kmSyn": [
       "ល្អ",
@@ -1869,24 +4308,68 @@
       "មានគុណធម៌"
     ]
   },
+  "gorgeous": {
+    "syn": [
+      "ravishing",
+      "dazzling",
+      "stunning"
+    ],
+    "ant": [
+      "hideous",
+      "unattractive"
+    ],
+    "kmSyn": [
+      "ស្រស់ស្អាតខ្លាំង"
+    ]
+  },
+  "gratitude": {
+    "syn": [
+      "thankfulness",
+      "appreciation"
+    ],
+    "ant": [
+      "ungratefulness"
+    ],
+    "kmSyn": [
+      "ការដឹងគុណ"
+    ]
+  },
   "great": {
     "syn": [
       "grand",
       "magnificent",
       "immense",
       "distinguished",
-      "remarkable"
+      "remarkable",
+      "outstanding"
     ],
     "ant": [
       "small",
       "insignificant",
-      "minor"
+      "minor",
+      "unimportant"
     ],
     "kmSyn": [
       "អស្ចារ្យ",
       "ធំធេង",
       "ឧត្តម",
-      "ខ្ពង់ខ្ពស់"
+      "ខ្ពង់ខ្ពស់",
+      "សំខាន់"
+    ]
+  },
+  "handy": {
+    "syn": [
+      "useful",
+      "convenient",
+      "skillful"
+    ],
+    "ant": [
+      "inconvenient",
+      "inept"
+    ],
+    "kmSyn": [
+      "ងាយស្រួលប្រើ",
+      "មានជំនាញ"
     ]
   },
   "happy": {
@@ -1988,7 +4471,8 @@
       "hinder",
       "harm",
       "impede",
-      "obstruct"
+      "obstruct",
+      "thwart"
     ],
     "kmSyn": [
       "ជួយ",
@@ -2018,6 +4502,33 @@
       "ពួន"
     ]
   },
+  "high": {
+    "syn": [
+      "elevated",
+      "lofty"
+    ],
+    "ant": [
+      "low"
+    ],
+    "kmSyn": [
+      "ខ្ពស់"
+    ]
+  },
+  "hold": {
+    "syn": [
+      "grasp",
+      "grip",
+      "retain"
+    ],
+    "ant": [
+      "release",
+      "discharge"
+    ],
+    "kmSyn": [
+      "កាន់",
+      "រក្សាទុក"
+    ]
+  },
   "honest": {
     "syn": [
       "truthful",
@@ -2031,7 +4542,9 @@
       "dishonest",
       "deceitful",
       "corrupt",
-      "false"
+      "false",
+      "untruthful",
+      "insincere"
     ],
     "kmSyn": [
       "ស្មោះត្រង់",
@@ -2040,13 +4553,44 @@
       "ឥតក្លែងបន្លំ"
     ]
   },
+  "hospitable": {
+    "syn": [
+      "welcoming",
+      "cordial",
+      "gracious"
+    ],
+    "ant": [
+      "rude",
+      "unfriendly"
+    ],
+    "kmSyn": [
+      "រាក់ទាក់ចំពោះភ្ញៀវ"
+    ]
+  },
+  "hostile": {
+    "syn": [
+      "antagonistic",
+      "aggressive",
+      "militant"
+    ],
+    "ant": [
+      "friendly",
+      "cordial"
+    ],
+    "kmSyn": [
+      "មានចិត្តប្រឆាំង",
+      "ជាសត្រូវ"
+    ]
+  },
   "huge": {
     "syn": [
       "enormous",
       "gigantic",
       "massive",
       "colossal",
-      "immense"
+      "immense",
+      "vast",
+      "great"
     ],
     "ant": [
       "tiny",
@@ -2059,6 +4603,33 @@
       "មហិមា",
       "ធំធេង",
       "ធំខ្លាំង"
+    ]
+  },
+  "humble": {
+    "syn": [
+      "modest",
+      "unpretentious"
+    ],
+    "ant": [
+      "vain",
+      "showy"
+    ],
+    "kmSyn": [
+      "រាបទាប"
+    ]
+  },
+  "humiliate": {
+    "syn": [
+      "embarrass",
+      "disgrace",
+      "dishonor"
+    ],
+    "ant": [
+      "honor",
+      "dignify"
+    ],
+    "kmSyn": [
+      "ធ្វើឱ្យអាម៉ាស់"
     ]
   },
   "idea": {
@@ -2078,6 +4649,153 @@
       "ការយល់ឃើញ"
     ]
   },
+  "identical": {
+    "syn": [
+      "alike",
+      "duplicate"
+    ],
+    "ant": [
+      "different",
+      "varied"
+    ],
+    "kmSyn": [
+      "ដូចគ្នាបេះបិទ"
+    ]
+  },
+  "idle": {
+    "syn": [
+      "inactive",
+      "lazy"
+    ],
+    "ant": [
+      "busy",
+      "ambitious"
+    ],
+    "kmSyn": [
+      "អសកម្ម",
+      "ខ្ជិល"
+    ]
+  },
+  "ignorant": {
+    "syn": [
+      "uninformed",
+      "unaware"
+    ],
+    "ant": [
+      "knowledgeable"
+    ],
+    "kmSyn": [
+      "ល្ងង់ខ្លៅ",
+      "មិនដឹង"
+    ]
+  },
+  "immaculate": {
+    "syn": [
+      "spotless",
+      "pure"
+    ],
+    "ant": [
+      "dirty",
+      "filthy"
+    ],
+    "kmSyn": [
+      "ស្អាតឥតខ្ចោះ"
+    ]
+  },
+  "immature": {
+    "syn": [
+      "childish",
+      "inexperienced"
+    ],
+    "ant": [
+      "mature",
+      "adult"
+    ],
+    "kmSyn": [
+      "មិនទាន់មានភាពចាស់ទុំ"
+    ]
+  },
+  "immune": {
+    "syn": [
+      "resistant",
+      "exempt"
+    ],
+    "ant": [
+      "susceptible"
+    ],
+    "kmSyn": [
+      "មានភាពស៊ាំ",
+      "រួចផុត"
+    ]
+  },
+  "impartial": {
+    "syn": [
+      "neutral",
+      "unbiased",
+      "fair"
+    ],
+    "ant": [
+      "prejudiced"
+    ],
+    "kmSyn": [
+      "មិនលម្អៀង"
+    ]
+  },
+  "impatient": {
+    "syn": [
+      "eager",
+      "anxious",
+      "intolerant"
+    ],
+    "ant": [
+      "patient"
+    ],
+    "kmSyn": [
+      "មិនចេះអត់ធ្មត់"
+    ]
+  },
+  "imperative": {
+    "syn": [
+      "compulsory",
+      "crucial",
+      "mandatory"
+    ],
+    "ant": [
+      "unnecessary",
+      "optional"
+    ],
+    "kmSyn": [
+      "ចាំបាច់បំផុត"
+    ]
+  },
+  "imperfect": {
+    "syn": [
+      "marred",
+      "defective",
+      "faulty"
+    ],
+    "ant": [
+      "perfect",
+      "flawless"
+    ],
+    "kmSyn": [
+      "មិនល្អឥតខ្ចោះ"
+    ]
+  },
+  "impetuous": {
+    "syn": [
+      "impulsive",
+      "rash",
+      "reckless"
+    ],
+    "ant": [
+      "restrained",
+      "careful"
+    ],
+    "kmSyn": [
+      "ប្រញាប់ប្រញាល់ដោយមិនគិត"
+    ]
+  },
   "important": {
     "syn": [
       "crucial",
@@ -2085,13 +4803,15 @@
       "significant",
       "vital",
       "major",
-      "key"
+      "key",
+      "meaningful"
     ],
     "ant": [
       "trivial",
       "minor",
       "insignificant",
-      "unimportant"
+      "unimportant",
+      "meaningless"
     ],
     "kmSyn": [
       "សំខាន់",
@@ -2122,6 +4842,98 @@
       "ឡើងថ្លៃ"
     ]
   },
+  "independent": {
+    "syn": [
+      "self-reliant",
+      "autonomous"
+    ],
+    "ant": [
+      "dependent",
+      "unsure"
+    ],
+    "kmSyn": [
+      "ឯករាជ្យ"
+    ]
+  },
+  "inferior": {
+    "syn": [
+      "lesser",
+      "substandard"
+    ],
+    "ant": [
+      "superior"
+    ],
+    "kmSyn": [
+      "អន់ជាង"
+    ]
+  },
+  "infuriate": {
+    "syn": [
+      "enrage",
+      "agitate",
+      "provoke"
+    ],
+    "ant": [
+      "soothe",
+      "calm"
+    ],
+    "kmSyn": [
+      "ធ្វើឱ្យខឹងខ្លាំង"
+    ]
+  },
+  "ingenious": {
+    "syn": [
+      "clever",
+      "creative",
+      "original"
+    ],
+    "ant": [
+      "unoriginal",
+      "dull"
+    ],
+    "kmSyn": [
+      "ប៉ិនប្រសប់",
+      "មានគំនិតច្នៃប្រឌិត"
+    ]
+  },
+  "innocent": {
+    "syn": [
+      "guiltless",
+      "blameless"
+    ],
+    "ant": [
+      "guilty"
+    ],
+    "kmSyn": [
+      "គ្មានទោស"
+    ]
+  },
+  "insane": {
+    "syn": [
+      "crazy",
+      "deranged",
+      "mad"
+    ],
+    "ant": [
+      "sane"
+    ],
+    "kmSyn": [
+      "វិកលចរិត"
+    ]
+  },
+  "insufficient": {
+    "syn": [
+      "inadequate",
+      "deficient"
+    ],
+    "ant": [
+      "adequate",
+      "enough"
+    ],
+    "kmSyn": [
+      "មិនគ្រប់គ្រាន់"
+    ]
+  },
   "intelligent": {
     "syn": [
       "smart",
@@ -2129,19 +4941,23 @@
       "bright",
       "sharp",
       "wise",
-      "brilliant"
+      "brilliant",
+      "sensible",
+      "rational"
     ],
     "ant": [
       "stupid",
       "foolish",
       "dull",
-      "dense"
+      "dense",
+      "ignorant"
     ],
     "kmSyn": [
       "ឆ្លាត",
       "មានប្រាជ្ញា",
       "វៃឆ្លាត",
-      "ពូកែ"
+      "ពូកែ",
+      "ឆ្លាតវៃ"
     ]
   },
   "interesting": {
@@ -2150,7 +4966,9 @@
       "engaging",
       "captivating",
       "intriguing",
-      "appealing"
+      "appealing",
+      "provocative",
+      "engrossing"
     ],
     "ant": [
       "boring",
@@ -2165,6 +4983,88 @@
       "គួរឱ្យចង់ដឹង"
     ]
   },
+  "intermittent": {
+    "syn": [
+      "sporadic",
+      "periodic"
+    ],
+    "ant": [
+      "regular",
+      "continual"
+    ],
+    "kmSyn": [
+      "ម្តងម្កាល",
+      "ដាច់ៗ"
+    ]
+  },
+  "internal": {
+    "syn": [
+      "inner",
+      "inside"
+    ],
+    "ant": [
+      "external",
+      "outer"
+    ],
+    "kmSyn": [
+      "ខាងក្នុង"
+    ]
+  },
+  "intolerant": {
+    "syn": [
+      "bigoted",
+      "prejudiced"
+    ],
+    "ant": [
+      "understanding",
+      "accepting"
+    ],
+    "kmSyn": [
+      "មិនចេះអធ្យាស្រ័យ"
+    ]
+  },
+  "intriguing": {
+    "syn": [
+      "fascinating",
+      "enthralling"
+    ],
+    "ant": [
+      "uninteresting",
+      "dull"
+    ],
+    "kmSyn": [
+      "គួរឱ្យចង់ដឹង"
+    ]
+  },
+  "irrelevant": {
+    "syn": [
+      "inappropriate",
+      "unrelated"
+    ],
+    "ant": [
+      "relevant",
+      "pertinent",
+      "applicable"
+    ],
+    "kmSyn": [
+      "មិនពាក់ព័ន្ធ"
+    ]
+  },
+  "irritate": {
+    "syn": [
+      "annoy",
+      "agitate",
+      "provoke"
+    ],
+    "ant": [
+      "soothe",
+      "calm"
+    ],
+    "kmSyn": [
+      "ធ្វើឱ្យរំខាន",
+      "ធ្វើឱ្យខឹង"
+    ]
+  },
   "join": {
     "syn": [
       "connect",
@@ -2176,13 +5076,29 @@
     "ant": [
       "leave",
       "separate",
-      "disconnect"
+      "disconnect",
+      "detach"
     ],
     "kmSyn": [
       "ចូលរួម",
       "ភ្ជាប់",
       "រួមគ្នា",
       "ជួបជុំ"
+    ]
+  },
+  "jolly": {
+    "syn": [
+      "merry",
+      "jovial",
+      "joyful"
+    ],
+    "ant": [
+      "sad",
+      "grim",
+      "glum"
+    ],
+    "kmSyn": [
+      "រីករាយ"
     ]
   },
   "joy": {
@@ -2206,19 +5122,51 @@
       "ការត្រេកអរ"
     ]
   },
+  "jubilant": {
+    "syn": [
+      "overjoyed",
+      "delighted",
+      "elated"
+    ],
+    "ant": [
+      "dejected",
+      "depressed"
+    ],
+    "kmSyn": [
+      "រីករាយយ៉ាងខ្លាំង"
+    ]
+  },
+  "keep": {
+    "syn": [
+      "save",
+      "protect",
+      "guard"
+    ],
+    "ant": [
+      "discard",
+      "lose"
+    ],
+    "kmSyn": [
+      "រក្សាទុក"
+    ]
+  },
   "kind": {
     "syn": [
       "caring",
       "gentle",
       "compassionate",
       "benevolent",
-      "generous"
+      "generous",
+      "considerate",
+      "tender",
+      "thoughtful"
     ],
     "ant": [
       "cruel",
       "unkind",
       "mean",
-      "harsh"
+      "harsh",
+      "inconsiderate"
     ],
     "kmSyn": [
       "ចិត្តល្អ",
@@ -2245,6 +5193,46 @@
       "ស្គាល់",
       "យល់",
       "យល់ច្បាស់"
+    ]
+  },
+  "lament": {
+    "syn": [
+      "mourn",
+      "grieve"
+    ],
+    "ant": [
+      "rejoice",
+      "celebrate"
+    ],
+    "kmSyn": [
+      "ទួញសោក"
+    ]
+  },
+  "large": {
+    "syn": [
+      "big",
+      "massive",
+      "huge"
+    ],
+    "ant": [
+      "small",
+      "little"
+    ],
+    "kmSyn": [
+      "ធំ"
+    ]
+  },
+  "last": {
+    "syn": [
+      "final",
+      "end"
+    ],
+    "ant": [
+      "first",
+      "beginning"
+    ],
+    "kmSyn": [
+      "ចុងក្រោយ"
     ]
   },
   "lazy": {
@@ -2288,6 +5276,20 @@
       "ហាត់រៀន"
     ]
   },
+  "least": {
+    "syn": [
+      "fewest",
+      "minimum",
+      "smallest"
+    ],
+    "ant": [
+      "most",
+      "maximum"
+    ],
+    "kmSyn": [
+      "តិចបំផុត"
+    ]
+  },
   "leave": {
     "syn": [
       "depart",
@@ -2307,6 +5309,84 @@
       "ចេញដំណើរ",
       "ចាកចោល",
       "ទៅបាត់"
+    ]
+  },
+  "legible": {
+    "syn": [
+      "readable",
+      "clear"
+    ],
+    "ant": [
+      "illegible",
+      "unreadable"
+    ],
+    "kmSyn": [
+      "អាចអានបានច្បាស់"
+    ]
+  },
+  "lenient": {
+    "syn": [
+      "lax",
+      "unrestrained",
+      "easy"
+    ],
+    "ant": [
+      "harsh",
+      "strict"
+    ],
+    "kmSyn": [
+      "ធូររលុង",
+      "អនុគ្រោះ"
+    ]
+  },
+  "listless": {
+    "syn": [
+      "lethargic",
+      "tired"
+    ],
+    "ant": [
+      "active",
+      "energetic"
+    ],
+    "kmSyn": [
+      "គ្មានកម្លាំងចិត្ត"
+    ]
+  },
+  "logical": {
+    "syn": [
+      "sensible",
+      "sane",
+      "rational"
+    ],
+    "ant": [
+      "illogical",
+      "unreasonable"
+    ],
+    "kmSyn": [
+      "សមហេតុផល"
+    ]
+  },
+  "long": {
+    "syn": [
+      "lengthy"
+    ],
+    "ant": [
+      "short"
+    ],
+    "kmSyn": [
+      "វែង"
+    ]
+  },
+  "loose": {
+    "syn": [
+      "slack",
+      "limp"
+    ],
+    "ant": [
+      "tight"
+    ],
+    "kmSyn": [
+      "រលុង"
     ]
   },
   "love": {
@@ -2350,6 +5430,223 @@
       "មិនក្បត់"
     ]
   },
+  "lure": {
+    "syn": [
+      "attract",
+      "seduce",
+      "entice"
+    ],
+    "ant": [
+      "repel"
+    ],
+    "kmSyn": [
+      "ទាក់ទាញ",
+      "ល្បួង"
+    ]
+  },
+  "luxurious": {
+    "syn": [
+      "extravagant",
+      "elegant"
+    ],
+    "ant": [
+      "meager",
+      "scanty"
+    ],
+    "kmSyn": [
+      "ប្រណីត",
+      "ហ៊ឺហា"
+    ]
+  },
+  "magnify": {
+    "syn": [
+      "expand",
+      "enlarge",
+      "exaggerate"
+    ],
+    "ant": [
+      "reduce",
+      "minimize"
+    ],
+    "kmSyn": [
+      "ពង្រីក"
+    ]
+  },
+  "mandatory": {
+    "syn": [
+      "required",
+      "compulsory"
+    ],
+    "ant": [
+      "optional"
+    ],
+    "kmSyn": [
+      "ជាកាតព្វកិច្ច"
+    ]
+  },
+  "maneuver": {
+    "syn": [
+      "manipulate",
+      "handle",
+      "scheme"
+    ],
+    "ant": [],
+    "kmSyn": [
+      "បត់បែន",
+      "ចាត់ចែង"
+    ]
+  },
+  "maximum": {
+    "syn": [
+      "greatest",
+      "uppermost",
+      "highest"
+    ],
+    "ant": [
+      "minimum",
+      "least"
+    ],
+    "kmSyn": [
+      "អតិបរមា"
+    ]
+  },
+  "meager": {
+    "syn": [
+      "scanty",
+      "sparse",
+      "poor"
+    ],
+    "ant": [
+      "abundant",
+      "generous"
+    ],
+    "kmSyn": [
+      "តិចតួចស្តួចស្តើង"
+    ]
+  },
+  "mean": {
+    "syn": [
+      "unkind",
+      "malicious",
+      "nasty"
+    ],
+    "ant": [
+      "pleasant",
+      "nice"
+    ],
+    "kmSyn": [
+      "ចិត្តអាក្រក់"
+    ]
+  },
+  "mediocre": {
+    "syn": [
+      "fair",
+      "moderate",
+      "so-so"
+    ],
+    "ant": [
+      "outstanding"
+    ],
+    "kmSyn": [
+      "មធ្យម",
+      "មិនសូវល្អ"
+    ]
+  },
+  "mend": {
+    "syn": [
+      "repair",
+      "fix"
+    ],
+    "ant": [
+      "break"
+    ],
+    "kmSyn": [
+      "ជួសជុល"
+    ]
+  },
+  "migrant": {
+    "syn": [
+      "drifting",
+      "traveling",
+      "transient"
+    ],
+    "ant": [
+      "stationary",
+      "immovable"
+    ],
+    "kmSyn": [
+      "អ្នកចំណាកស្រុក"
+    ]
+  },
+  "militant": {
+    "syn": [
+      "combative",
+      "aggressive",
+      "warlike"
+    ],
+    "ant": [
+      "peaceful"
+    ],
+    "kmSyn": [
+      "មានចរិតប្រយុទ្ធ"
+    ]
+  },
+  "minor": {
+    "syn": [
+      "lesser",
+      "inferior",
+      "secondary"
+    ],
+    "ant": [
+      "major"
+    ],
+    "kmSyn": [
+      "តូចតាច",
+      "មិនសូវសំខាន់"
+    ]
+  },
+  "mirth": {
+    "syn": [
+      "merriment",
+      "fun",
+      "laughter"
+    ],
+    "ant": [
+      "gloom",
+      "sadness"
+    ],
+    "kmSyn": [
+      "ភាពសប្បាយរីករាយ"
+    ]
+  },
+  "mischievous": {
+    "syn": [
+      "naughty",
+      "impish"
+    ],
+    "ant": [
+      "well-behaved",
+      "angelic"
+    ],
+    "kmSyn": [
+      "រពិស",
+      "ចូលចិត្តបង្ករឿង"
+    ]
+  },
+  "misfortune": {
+    "syn": [
+      "hardship",
+      "catastrophe",
+      "mishap"
+    ],
+    "ant": [
+      "good luck",
+      "fortune"
+    ],
+    "kmSyn": [
+      "សំណាងអាក្រក់"
+    ]
+  },
   "mistake": {
     "syn": [
       "error",
@@ -2368,6 +5665,34 @@
       "ការភាន់ច្រឡំ",
       "ការធ្វើខុស",
       "ការភ្លាត់ស្នៀត"
+    ]
+  },
+  "mobile": {
+    "syn": [
+      "moveable",
+      "changeable"
+    ],
+    "ant": [
+      "immobile",
+      "stationary"
+    ],
+    "kmSyn": [
+      "អាចចល័តបាន"
+    ]
+  },
+  "moderate": {
+    "syn": [
+      "temperate",
+      "lenient",
+      "medium"
+    ],
+    "ant": [
+      "extreme",
+      "harsh"
+    ],
+    "kmSyn": [
+      "មធ្យម",
+      "ល្មម"
     ]
   },
   "modern": {
@@ -2391,6 +5716,119 @@
       "សម័យថ្មី"
     ]
   },
+  "momentous": {
+    "syn": [
+      "important",
+      "powerful",
+      "outstanding"
+    ],
+    "ant": [
+      "unimportant",
+      "insignificant"
+    ],
+    "kmSyn": [
+      "មានសារៈសំខាន់ខ្លាំង"
+    ]
+  },
+  "monotonous": {
+    "syn": [
+      "boring",
+      "tedious",
+      "dreary",
+      "humdrum"
+    ],
+    "ant": [
+      "interesting"
+    ],
+    "kmSyn": [
+      "ដដែលៗគួរឱ្យធុញ"
+    ]
+  },
+  "moral": {
+    "syn": [
+      "ethical",
+      "virtuous",
+      "righteous"
+    ],
+    "ant": [
+      "immoral",
+      "unethical"
+    ],
+    "kmSyn": [
+      "ប្រកបដោយសីលធម៌"
+    ]
+  },
+  "morbid": {
+    "syn": [
+      "appalling",
+      "awful",
+      "ghastly"
+    ],
+    "ant": [
+      "pleasant"
+    ],
+    "kmSyn": [
+      "គួរឱ្យរន្ធត់",
+      "ចាប់អារម្មណ៍លើរឿងស្លាប់"
+    ]
+  },
+  "morose": {
+    "syn": [
+      "gloomy",
+      "sullen",
+      "moody",
+      "glum"
+    ],
+    "ant": [
+      "cheerful",
+      "optimistic"
+    ],
+    "kmSyn": [
+      "ស្រងូតស្រងាត់"
+    ]
+  },
+  "mourn": {
+    "syn": [
+      "grieve",
+      "lament",
+      "bemoan"
+    ],
+    "ant": [
+      "rejoice"
+    ],
+    "kmSyn": [
+      "កាន់ទុក្ខ"
+    ]
+  },
+  "mysterious": {
+    "syn": [
+      "elusive",
+      "occult",
+      "secret"
+    ],
+    "ant": [
+      "obvious",
+      "known"
+    ],
+    "kmSyn": [
+      "អាថ៌កំបាំង"
+    ]
+  },
+  "naughty": {
+    "syn": [
+      "bad",
+      "disobedient",
+      "wrong"
+    ],
+    "ant": [
+      "good",
+      "appropriate"
+    ],
+    "kmSyn": [
+      "រពិស",
+      "មិនស្តាប់បង្គាប់"
+    ]
+  },
   "neat": {
     "syn": [
       "tidy",
@@ -2402,12 +5840,57 @@
     "ant": [
       "messy",
       "disorderly",
-      "untidy"
+      "untidy",
+      "sloppy"
     ],
     "kmSyn": [
       "មានរបៀបរៀបរយ",
       "ស្អាតបាត",
-      "ត្រឹមត្រូវ"
+      "ត្រឹមត្រូវ",
+      "រៀបរយ",
+      "ស្អាត"
+    ]
+  },
+  "negligent": {
+    "syn": [
+      "careless",
+      "derelict",
+      "inattentive"
+    ],
+    "ant": [
+      "conscientious",
+      "careful"
+    ],
+    "kmSyn": [
+      "ធ្វេសប្រហែស"
+    ]
+  },
+  "nervous": {
+    "syn": [
+      "ruffled",
+      "flustered",
+      "perturbed"
+    ],
+    "ant": [
+      "composed",
+      "calm"
+    ],
+    "kmSyn": [
+      "ភ័យ",
+      "តានតឹង"
+    ]
+  },
+  "neutral": {
+    "syn": [
+      "impartial",
+      "unprejudiced"
+    ],
+    "ant": [
+      "prejudiced",
+      "partial"
+    ],
+    "kmSyn": [
+      "អព្យាក្រឹត"
     ]
   },
   "new": {
@@ -2416,19 +5899,36 @@
       "fresh",
       "modern",
       "recent",
-      "current"
+      "current",
+      "unused"
     ],
     "ant": [
       "old",
       "ancient",
       "stale",
-      "outdated"
+      "outdated",
+      "antique"
     ],
     "kmSyn": [
       "ថ្មី",
       "ស្រស់",
       "ទើបតែមាន",
       "ថ្មីស្រឡាង"
+    ]
+  },
+  "nice": {
+    "syn": [
+      "pleasing",
+      "desirable",
+      "fine"
+    ],
+    "ant": [
+      "unpleasant",
+      "naughty"
+    ],
+    "kmSyn": [
+      "ល្អ",
+      "គួរឱ្យពេញចិត្ត"
     ]
   },
   "noisy": {
@@ -2452,6 +5952,134 @@
       "កងរំពង"
     ]
   },
+  "nonchalant": {
+    "syn": [
+      "indifferent",
+      "lackadaisical",
+      "blase"
+    ],
+    "ant": [
+      "concerned",
+      "apprehensive"
+    ],
+    "kmSyn": [
+      "ព្រងើយកន្តើយ"
+    ]
+  },
+  "normal": {
+    "syn": [
+      "ordinary",
+      "typical",
+      "usual"
+    ],
+    "ant": [
+      "abnormal",
+      "unusual"
+    ],
+    "kmSyn": [
+      "ធម្មតា"
+    ]
+  },
+  "numerous": {
+    "syn": [
+      "several",
+      "abundant",
+      "considerable"
+    ],
+    "ant": [
+      "few",
+      "scanty"
+    ],
+    "kmSyn": [
+      "ជាច្រើន"
+    ]
+  },
+  "obey": {
+    "syn": [
+      "mind",
+      "heed",
+      "comply"
+    ],
+    "ant": [
+      "disobey",
+      "resist"
+    ],
+    "kmSyn": [
+      "គោរពតាម"
+    ]
+  },
+  "oblivious": {
+    "syn": [
+      "unconscious",
+      "preoccupied",
+      "dazed"
+    ],
+    "ant": [
+      "mindful",
+      "aware"
+    ],
+    "kmSyn": [
+      "មិនដឹងខ្លួន",
+      "មិនចាប់អារម្មណ៍"
+    ]
+  },
+  "obnoxious": {
+    "syn": [
+      "offensive",
+      "abominable",
+      "repulsive"
+    ],
+    "ant": [
+      "pleasant",
+      "pleasing"
+    ],
+    "kmSyn": [
+      "គួរឱ្យស្អប់ខ្ពើម"
+    ]
+  },
+  "observe": {
+    "syn": [
+      "examine",
+      "study",
+      "scrutinize"
+    ],
+    "ant": [
+      "ignore",
+      "disregard"
+    ],
+    "kmSyn": [
+      "សង្កេត"
+    ]
+  },
+  "obsolete": {
+    "syn": [
+      "extinct",
+      "dated",
+      "antiquated"
+    ],
+    "ant": [
+      "stylish",
+      "vogue",
+      "current"
+    ],
+    "kmSyn": [
+      "ហួសសម័យ"
+    ]
+  },
+  "obstinate": {
+    "syn": [
+      "stubborn",
+      "bullheaded",
+      "adamant"
+    ],
+    "ant": [
+      "maneuverable",
+      "flexible"
+    ],
+    "kmSyn": [
+      "រឹងរូស"
+    ]
+  },
   "obvious": {
     "syn": [
       "clear",
@@ -2471,6 +6099,34 @@
       "ច្បាស់ក្រឡែត",
       "ឃើញច្បាស់",
       "ប្រចក្ស"
+    ]
+  },
+  "odd": {
+    "syn": [
+      "peculiar",
+      "weird",
+      "strange"
+    ],
+    "ant": [
+      "usual",
+      "ordinary"
+    ],
+    "kmSyn": [
+      "ចម្លែក"
+    ]
+  },
+  "offend": {
+    "syn": [
+      "displease",
+      "affront",
+      "disgust"
+    ],
+    "ant": [
+      "please",
+      "delight"
+    ],
+    "kmSyn": [
+      "ធ្វើឱ្យអាក់អន់ចិត្ត"
     ]
   },
   "old": {
@@ -2494,6 +6150,59 @@
       "ចាស់ទុំ"
     ]
   },
+  "ominous": {
+    "syn": [
+      "threatening",
+      "menacing"
+    ],
+    "ant": [],
+    "kmSyn": [
+      "ជាប្រផ្នូលអាក្រក់"
+    ]
+  },
+  "opaque": {
+    "syn": [
+      "obscure",
+      "murky",
+      "unclear"
+    ],
+    "ant": [
+      "transparent",
+      "clear"
+    ],
+    "kmSyn": [
+      "មិនថ្លា",
+      "មិនច្បាស់"
+    ]
+  },
+  "open": {
+    "syn": [
+      "begin",
+      "unfold",
+      "originate"
+    ],
+    "ant": [
+      "close"
+    ],
+    "kmSyn": [
+      "បើក",
+      "ចាប់ផ្តើម"
+    ]
+  },
+  "opponent": {
+    "syn": [
+      "enemy",
+      "rival",
+      "foe"
+    ],
+    "ant": [
+      "ally",
+      "friend"
+    ],
+    "kmSyn": [
+      "គូប្រជែង"
+    ]
+  },
   "opportunity": {
     "syn": [
       "chance",
@@ -2513,6 +6222,31 @@
       "លទ្ធភាព"
     ]
   },
+  "optimistic": {
+    "syn": [
+      "hopeful",
+      "confident"
+    ],
+    "ant": [
+      "pessimistic"
+    ],
+    "kmSyn": [
+      "មានសុទិដ្ឋិនិយម"
+    ]
+  },
+  "optional": {
+    "syn": [
+      "voluntary",
+      "elective"
+    ],
+    "ant": [
+      "required"
+    ],
+    "kmSyn": [
+      "ជាជម្រើស",
+      "មិនបង្ខំ"
+    ]
+  },
   "ordinary": {
     "syn": [
       "common",
@@ -2525,13 +6259,96 @@
       "extraordinary",
       "exceptional",
       "rare",
-      "unique"
+      "unique",
+      "unusual",
+      "remarkable"
     ],
     "kmSyn": [
       "ធម្មតា",
       "សាមញ្ញ",
       "ទូទៅ",
       "មធ្យម"
+    ]
+  },
+  "outrageous": {
+    "syn": [
+      "preposterous",
+      "shocking"
+    ],
+    "ant": [
+      "warranted",
+      "acceptable"
+    ],
+    "kmSyn": [
+      "ហួសហេតុ",
+      "គួរឱ្យខឹង"
+    ]
+  },
+  "outstanding": {
+    "syn": [
+      "extraordinary",
+      "distinguished"
+    ],
+    "ant": [
+      "insignificant",
+      "inconsequential"
+    ],
+    "kmSyn": [
+      "លេចធ្លោ",
+      "ឆ្នើម"
+    ]
+  },
+  "painstaking": {
+    "syn": [
+      "meticulous",
+      "precise",
+      "fastidious"
+    ],
+    "ant": [
+      "careless",
+      "negligent"
+    ],
+    "kmSyn": [
+      "ម៉ត់ចត់",
+      "យកចិត្តទុកដាក់ខ្លាំង"
+    ]
+  },
+  "passive": {
+    "syn": [
+      "compliant",
+      "submissive",
+      "yielding"
+    ],
+    "ant": [
+      "forceful"
+    ],
+    "kmSyn": [
+      "អកម្ម"
+    ]
+  },
+  "past": {
+    "syn": [
+      "former",
+      "previous",
+      "preceding"
+    ],
+    "ant": [
+      "future"
+    ],
+    "kmSyn": [
+      "អតីតកាល"
+    ]
+  },
+  "patience": {
+    "syn": [
+      "tolerance",
+      "perseverance"
+    ],
+    "ant": [
+      "impatience"
+    ],
+    "kmSyn": [
+      "ការអត់ធ្មត់"
     ]
   },
   "patient": {
@@ -2575,18 +6392,33 @@
       "ភាពសុខសាន្ត"
     ]
   },
+  "peculiar": {
+    "syn": [
+      "weird",
+      "bizarre"
+    ],
+    "ant": [
+      "normal",
+      "conventional"
+    ],
+    "kmSyn": [
+      "ចម្លែក"
+    ]
+  },
   "perfect": {
     "syn": [
       "flawless",
       "faultless",
       "ideal",
       "impeccable",
-      "pure"
+      "pure",
+      "accurate"
     ],
     "ant": [
       "imperfect",
       "flawed",
-      "defective"
+      "defective",
+      "faulty"
     ],
     "kmSyn": [
       "ឥតខ្ចោះ",
@@ -2595,13 +6427,98 @@
       "គ្មានទាស់"
     ]
   },
+  "permanent": {
+    "syn": [
+      "enduring",
+      "lasting"
+    ],
+    "ant": [
+      "temporary",
+      "changing"
+    ],
+    "kmSyn": [
+      "អចិន្ត្រៃយ៍"
+    ]
+  },
+  "perpetual": {
+    "syn": [
+      "eternal",
+      "endless",
+      "incessant"
+    ],
+    "ant": [
+      "short-lived",
+      "fleeting"
+    ],
+    "kmSyn": [
+      "ឥតឈប់ឈរ",
+      "ជានិច្ច"
+    ]
+  },
+  "persuade": {
+    "syn": [
+      "convince",
+      "influence"
+    ],
+    "ant": [
+      "dissuade",
+      "deter"
+    ],
+    "kmSyn": [
+      "បញ្ចុះបញ្ចូល"
+    ]
+  },
+  "plausible": {
+    "syn": [
+      "believable",
+      "reasonable",
+      "logical"
+    ],
+    "ant": [
+      "unbelievable"
+    ],
+    "kmSyn": [
+      "គួរឱ្យជឿ",
+      "សមហេតុផល"
+    ]
+  },
+  "plentiful": {
+    "syn": [
+      "ample",
+      "enough",
+      "abundant"
+    ],
+    "ant": [
+      "scarce",
+      "insufficient"
+    ],
+    "kmSyn": [
+      "សម្បូរបែប"
+    ]
+  },
+  "pliable": {
+    "syn": [
+      "supple",
+      "flexible",
+      "compliant"
+    ],
+    "ant": [
+      "rigid",
+      "closed-minded"
+    ],
+    "kmSyn": [
+      "អាចបត់បែនបាន"
+    ]
+  },
   "polite": {
     "syn": [
       "courteous",
       "respectful",
       "civil",
       "mannerly",
-      "well-mannered"
+      "well-mannered",
+      "gracious",
+      "refined"
     ],
     "ant": [
       "rude",
@@ -2614,6 +6531,273 @@
       "សុភាពរាបសា",
       "មានមារយាទ",
       "ថ្លៃថ្នូរ"
+    ]
+  },
+  "poor": {
+    "syn": [
+      "destitute",
+      "needy",
+      "impoverished"
+    ],
+    "ant": [
+      "rich",
+      "wealthy"
+    ],
+    "kmSyn": [
+      "ក្រីក្រ"
+    ]
+  },
+  "portion": {
+    "syn": [
+      "part",
+      "segment",
+      "piece"
+    ],
+    "ant": [
+      "whole",
+      "total"
+    ],
+    "kmSyn": [
+      "ចំណែក"
+    ]
+  },
+  "possible": {
+    "syn": [
+      "conceivable",
+      "feasible",
+      "plausible"
+    ],
+    "ant": [
+      "impossible",
+      "unachievable"
+    ],
+    "kmSyn": [
+      "អាចទៅរួច"
+    ]
+  },
+  "precarious": {
+    "syn": [
+      "dangerous",
+      "uncertain",
+      "shaky"
+    ],
+    "ant": [
+      "sure",
+      "safe"
+    ],
+    "kmSyn": [
+      "មិននឹងនរ",
+      "ប្រថុយប្រថាន"
+    ]
+  },
+  "precious": {
+    "syn": [
+      "cherished",
+      "valuable",
+      "prized"
+    ],
+    "ant": [
+      "cheap",
+      "worthless"
+    ],
+    "kmSyn": [
+      "មានតម្លៃ"
+    ]
+  },
+  "prejudiced": {
+    "syn": [
+      "biased",
+      "opinionated",
+      "influenced"
+    ],
+    "ant": [
+      "impartial"
+    ],
+    "kmSyn": [
+      "មានភាពលម្អៀង"
+    ]
+  },
+  "premature": {
+    "syn": [
+      "early",
+      "hasty"
+    ],
+    "ant": [
+      "late",
+      "delayed"
+    ],
+    "kmSyn": [
+      "មុនពេលកំណត់"
+    ]
+  },
+  "premeditated": {
+    "syn": [
+      "planned",
+      "intended",
+      "calculated"
+    ],
+    "ant": [
+      "spontaneous",
+      "accidental"
+    ],
+    "kmSyn": [
+      "បានគ្រោងទុកជាមុន"
+    ]
+  },
+  "preserve": {
+    "syn": [
+      "uphold",
+      "guard",
+      "save"
+    ],
+    "ant": [
+      "destroy",
+      "neglect"
+    ],
+    "kmSyn": [
+      "ថែរក្សា",
+      "អភិរក្ស"
+    ]
+  },
+  "pretty": {
+    "syn": [
+      "lovely",
+      "beautiful",
+      "attractive"
+    ],
+    "ant": [
+      "homely",
+      "unattractive"
+    ],
+    "kmSyn": [
+      "ស្រស់ស្អាត"
+    ]
+  },
+  "prevalent": {
+    "syn": [
+      "customary",
+      "widespread"
+    ],
+    "ant": [
+      "uncommon",
+      "unusual"
+    ],
+    "kmSyn": [
+      "រីករាលដាល",
+      "មានជាទូទៅ"
+    ]
+  },
+  "prevent": {
+    "syn": [
+      "thwart",
+      "prohibit",
+      "hinder"
+    ],
+    "ant": [
+      "permit",
+      "allow"
+    ],
+    "kmSyn": [
+      "ទប់ស្កាត់"
+    ]
+  },
+  "probable": {
+    "syn": [
+      "likely",
+      "apt",
+      "liable"
+    ],
+    "ant": [
+      "improbable",
+      "doubtful"
+    ],
+    "kmSyn": [
+      "ទំនងជាកើតឡើង"
+    ]
+  },
+  "proficient": {
+    "syn": [
+      "skilled",
+      "adept",
+      "competent"
+    ],
+    "ant": [
+      "inefficient",
+      "inept"
+    ],
+    "kmSyn": [
+      "ស្ទាត់ជំនាញ"
+    ]
+  },
+  "profit": {
+    "syn": [
+      "gain",
+      "earnings",
+      "benefit"
+    ],
+    "ant": [
+      "loss"
+    ],
+    "kmSyn": [
+      "ប្រាក់ចំណេញ",
+      "ផលប្រយោជន៍"
+    ]
+  },
+  "prohibit": {
+    "syn": [
+      "forbid",
+      "bar",
+      "restrict"
+    ],
+    "ant": [
+      "allow",
+      "permit"
+    ],
+    "kmSyn": [
+      "ហាមឃាត់"
+    ]
+  },
+  "prominent": {
+    "syn": [
+      "distinguished",
+      "eminent"
+    ],
+    "ant": [
+      "unknown",
+      "not renowned"
+    ],
+    "kmSyn": [
+      "លេចធ្លោ",
+      "មានកេរ្តិ៍ឈ្មោះ"
+    ]
+  },
+  "prompt": {
+    "syn": [
+      "punctual",
+      "timely"
+    ],
+    "ant": [
+      "late",
+      "slow"
+    ],
+    "kmSyn": [
+      "ទាន់ពេល",
+      "រហ័ស"
+    ]
+  },
+  "prosperous": {
+    "syn": [
+      "thriving",
+      "successful",
+      "flourishing"
+    ],
+    "ant": [
+      "unsuccessful",
+      "fruitless"
+    ],
+    "kmSyn": [
+      "រីកចម្រើន",
+      "រុងរឿង"
     ]
   },
   "protect": {
@@ -2643,7 +6827,9 @@
       "honored",
       "gratified",
       "dignified",
-      "satisfied"
+      "satisfied",
+      "arrogant",
+      "elated"
     ],
     "ant": [
       "ashamed",
@@ -2654,7 +6840,47 @@
       "មានមោទនភាព",
       "ពេញចិត្ត",
       "អំនួត",
-      "សរសើរ"
+      "សរសើរ",
+      "អួតអាង"
+    ]
+  },
+  "push": {
+    "syn": [
+      "shove",
+      "propel"
+    ],
+    "ant": [
+      "pull"
+    ],
+    "kmSyn": [
+      "រុញ"
+    ]
+  },
+  "qualified": {
+    "syn": [
+      "competent",
+      "suited",
+      "capable"
+    ],
+    "ant": [
+      "unfit",
+      "unsuited"
+    ],
+    "kmSyn": [
+      "មានគុណវុឌ្ឍិគ្រប់គ្រាន់"
+    ]
+  },
+  "question": {
+    "syn": [
+      "interrogate",
+      "inquire",
+      "ask"
+    ],
+    "ant": [
+      "answer"
+    ],
+    "kmSyn": [
+      "សួរ"
     ]
   },
   "quick": {
@@ -2683,7 +6909,8 @@
       "peaceful",
       "calm",
       "noiseless",
-      "tranquil"
+      "tranquil",
+      "hushed"
     ],
     "ant": [
       "noisy",
@@ -2696,6 +6923,60 @@
       "ស្ងប់ស្ងាត់",
       "មិនឮសំឡេង",
       "ស្ងប់"
+    ]
+  },
+  "quit": {
+    "syn": [
+      "cease",
+      "stop",
+      "withdraw"
+    ],
+    "ant": [
+      "continue",
+      "remain"
+    ],
+    "kmSyn": [
+      "ឈប់"
+    ]
+  },
+  "racket": {
+    "syn": [
+      "noise",
+      "commotion",
+      "disturbance"
+    ],
+    "ant": [
+      "peace",
+      "quiet"
+    ],
+    "kmSyn": [
+      "សំឡេងរំខាន"
+    ]
+  },
+  "radiant": {
+    "syn": [
+      "luminous",
+      "shining",
+      "lustrous"
+    ],
+    "ant": [
+      "dim",
+      "not illuminated"
+    ],
+    "kmSyn": [
+      "ភ្លឺចែងចាំង"
+    ]
+  },
+  "raise": {
+    "syn": [
+      "hoist",
+      "elevate"
+    ],
+    "ant": [
+      "lower"
+    ],
+    "kmSyn": [
+      "លើកឡើង"
     ]
   },
   "rare": {
@@ -2719,6 +7000,61 @@
       "មានតម្លៃ"
     ]
   },
+  "ratify": {
+    "syn": [
+      "approve",
+      "confirm",
+      "endorse"
+    ],
+    "ant": [
+      "veto",
+      "refuse"
+    ],
+    "kmSyn": [
+      "ផ្តល់សច្ចាប័ន"
+    ]
+  },
+  "rational": {
+    "syn": [
+      "logical",
+      "level-headed",
+      "sensible"
+    ],
+    "ant": [
+      "irrational",
+      "crazy"
+    ],
+    "kmSyn": [
+      "សមហេតុផល"
+    ]
+  },
+  "ravage": {
+    "syn": [
+      "devastate",
+      "ruin",
+      "damage"
+    ],
+    "ant": [
+      "restore",
+      "revitalize"
+    ],
+    "kmSyn": [
+      "បំផ្លិចបំផ្លាញ"
+    ]
+  },
+  "raze": {
+    "syn": [
+      "destroy",
+      "demolish"
+    ],
+    "ant": [
+      "build",
+      "construct"
+    ],
+    "kmSyn": [
+      "កម្ទេចរាបដល់ដី"
+    ]
+  },
   "real": {
     "syn": [
       "genuine",
@@ -2740,6 +7076,20 @@
       "ជាក់ស្តែង"
     ]
   },
+  "recreation": {
+    "syn": [
+      "amusement",
+      "pleasure",
+      "pastime"
+    ],
+    "ant": [
+      "work",
+      "labor"
+    ],
+    "kmSyn": [
+      "ការកម្សាន្ត"
+    ]
+  },
   "reduce": {
     "syn": [
       "decrease",
@@ -2752,7 +7102,9 @@
       "increase",
       "expand",
       "raise",
-      "boost"
+      "boost",
+      "enlarge",
+      "amplify"
     ],
     "kmSyn": [
       "កាត់បន្ថយ",
@@ -2761,13 +7113,85 @@
       "ស្រក"
     ]
   },
+  "refute": {
+    "syn": [
+      "contradict",
+      "dispute"
+    ],
+    "ant": [
+      "agree",
+      "concur"
+    ],
+    "kmSyn": [
+      "បដិសេធដោយភស្តុតាង"
+    ]
+  },
+  "regular": {
+    "syn": [
+      "routine",
+      "customary",
+      "steady"
+    ],
+    "ant": [
+      "irregular",
+      "abnormal"
+    ],
+    "kmSyn": [
+      "ទៀងទាត់"
+    ]
+  },
+  "regulate": {
+    "syn": [
+      "control",
+      "oversee",
+      "handle"
+    ],
+    "ant": [
+      "decontrol"
+    ],
+    "kmSyn": [
+      "គ្រប់គ្រង",
+      "កំណត់បទប្បញ្ញត្តិ"
+    ]
+  },
+  "relentless": {
+    "syn": [
+      "persistent",
+      "merciless",
+      "unyielding"
+    ],
+    "ant": [
+      "lenient",
+      "sympathetic"
+    ],
+    "kmSyn": [
+      "មិនឈប់ឈរ",
+      "មិនត្រាប្រណី"
+    ]
+  },
+  "relevant": {
+    "syn": [
+      "pertinent",
+      "suitable",
+      "apropos"
+    ],
+    "ant": [
+      "irrelevant",
+      "insignificant"
+    ],
+    "kmSyn": [
+      "ពាក់ព័ន្ធ"
+    ]
+  },
   "reliable": {
     "syn": [
       "dependable",
       "trustworthy",
       "authentic",
       "sound",
-      "credible"
+      "credible",
+      "steadfast",
+      "stable"
     ],
     "ant": [
       "unreliable",
@@ -2778,7 +7202,106 @@
       "គួរឱ្យទុកចិត្ត",
       "ពឹងពាក់បាន",
       "ទៀងទាត់",
-      "រឹងមាំ"
+      "រឹងមាំ",
+      "អាចទុកចិត្តបាន"
+    ]
+  },
+  "reluctant": {
+    "syn": [
+      "unwilling",
+      "hesitant"
+    ],
+    "ant": [
+      "willing",
+      "accommodating"
+    ],
+    "kmSyn": [
+      "ស្ទាក់ស្ទើរ",
+      "មិនសូវចង់"
+    ]
+  },
+  "remote": {
+    "syn": [
+      "secluded",
+      "isolated",
+      "distant"
+    ],
+    "ant": [
+      "close",
+      "accessible"
+    ],
+    "kmSyn": [
+      "ដាច់ស្រយាល"
+    ]
+  },
+  "repulsive": {
+    "syn": [
+      "hideous",
+      "offensive",
+      "gruesome"
+    ],
+    "ant": [
+      "pleasing",
+      "alluring"
+    ],
+    "kmSyn": [
+      "គួរឱ្យខ្ពើមរអើម"
+    ]
+  },
+  "reputable": {
+    "syn": [
+      "honorable",
+      "upstanding",
+      "honest"
+    ],
+    "ant": [
+      "dishonest",
+      "untrustworthy"
+    ],
+    "kmSyn": [
+      "មានកេរ្តិ៍ឈ្មោះល្អ"
+    ]
+  },
+  "resist": {
+    "syn": [
+      "oppose",
+      "withstand",
+      "defy"
+    ],
+    "ant": [
+      "comply",
+      "conform"
+    ],
+    "kmSyn": [
+      "ប្រឆាំង",
+      "ទប់ទល់"
+    ]
+  },
+  "retaliate": {
+    "syn": [
+      "avenge",
+      "revenge",
+      "reciprocate"
+    ],
+    "ant": [],
+    "kmSyn": [
+      "សងសឹក",
+      "វាយបក"
+    ]
+  },
+  "reveal": {
+    "syn": [
+      "show",
+      "disclose",
+      "divulge"
+    ],
+    "ant": [
+      "hide",
+      "conceal"
+    ],
+    "kmSyn": [
+      "បង្ហាញ",
+      "លាតត្រដាង"
     ]
   },
   "rich": {
@@ -2802,6 +7325,48 @@
       "មានបាន"
     ]
   },
+  "ridiculous": {
+    "syn": [
+      "nonsensical",
+      "foolish",
+      "preposterous"
+    ],
+    "ant": [
+      "sensible",
+      "believable"
+    ],
+    "kmSyn": [
+      "គួរឱ្យអស់សំណើច"
+    ]
+  },
+  "risky": {
+    "syn": [
+      "hazardous",
+      "perilous",
+      "chancy"
+    ],
+    "ant": [
+      "safe",
+      "sound"
+    ],
+    "kmSyn": [
+      "មានហានិភ័យ"
+    ]
+  },
+  "rowdy": {
+    "syn": [
+      "boisterous",
+      "rambunctious"
+    ],
+    "ant": [
+      "well-mannered",
+      "genteel"
+    ],
+    "kmSyn": [
+      "អ៊ូអរ",
+      "បង្កភាពរញ៉េរញ៉ៃ"
+    ]
+  },
   "rude": {
     "syn": [
       "impolite",
@@ -2814,7 +7379,8 @@
       "polite",
       "courteous",
       "respectful",
-      "gentle"
+      "gentle",
+      "mannerly"
     ],
     "kmSyn": [
       "ឈ្លើយ",
@@ -2829,7 +7395,8 @@
       "sorrowful",
       "depressed",
       "gloomy",
-      "mournful"
+      "mournful",
+      "dejected"
     ],
     "ant": [
       "happy",
@@ -2841,7 +7408,8 @@
       "កើតទុក្ខ",
       "ព្រួយចិត្ត",
       "ក្រៀមក្រំ",
-      "ស្រពោន"
+      "ស្រពោន",
+      "សោកសៅ"
     ]
   },
   "safe": {
@@ -2863,6 +7431,192 @@
       "សុខសាន្ត",
       "ក្សេមក្សាន្ត",
       "គ្មានគ្រោះថ្នាក់"
+    ]
+  },
+  "same": {
+    "syn": [
+      "identical",
+      "alike",
+      "equivalent"
+    ],
+    "ant": [
+      "different",
+      "diverse"
+    ],
+    "kmSyn": [
+      "ដូចគ្នា"
+    ]
+  },
+  "savage": {
+    "syn": [
+      "uncivilized",
+      "barbarous"
+    ],
+    "ant": [
+      "civilized",
+      "gentle",
+      "tame"
+    ],
+    "kmSyn": [
+      "ព្រៃផ្សៃ"
+    ]
+  },
+  "save": {
+    "syn": [
+      "preserve",
+      "conserve",
+      "keep"
+    ],
+    "ant": [
+      "spend",
+      "discard"
+    ],
+    "kmSyn": [
+      "រក្សាទុក",
+      "សន្សំ"
+    ]
+  },
+  "scarce": {
+    "syn": [
+      "scanty",
+      "rare",
+      "sparse"
+    ],
+    "ant": [
+      "plentiful",
+      "abundant"
+    ],
+    "kmSyn": [
+      "ខ្វះខាត",
+      "កម្រ"
+    ]
+  },
+  "scrawny": {
+    "syn": [
+      "skinny",
+      "gaunt",
+      "spindly"
+    ],
+    "ant": [
+      "husky",
+      "chubby"
+    ],
+    "kmSyn": [
+      "ស្គមស្គាំង"
+    ]
+  },
+  "scrupulous": {
+    "syn": [
+      "meticulous",
+      "ethical",
+      "fastidious"
+    ],
+    "ant": [
+      "unethical",
+      "careless"
+    ],
+    "kmSyn": [
+      "ម៉ត់ចត់",
+      "ប្រកបដោយសុចរិតភាព"
+    ]
+  },
+  "seize": {
+    "syn": [
+      "apprehend",
+      "grab",
+      "snatch"
+    ],
+    "ant": [
+      "release",
+      "free"
+    ],
+    "kmSyn": [
+      "ចាប់យក",
+      "រឹបអូស"
+    ]
+  },
+  "separate": {
+    "syn": [
+      "divide",
+      "segregate",
+      "partition"
+    ],
+    "ant": [
+      "unite",
+      "join"
+    ],
+    "kmSyn": [
+      "បំបែក",
+      "ដាក់ដោយឡែក"
+    ]
+  },
+  "serene": {
+    "syn": [
+      "peaceful",
+      "tranquil",
+      "calm"
+    ],
+    "ant": [
+      "disturbed",
+      "upset"
+    ],
+    "kmSyn": [
+      "ស្ងប់សុខ"
+    ]
+  },
+  "serious": {
+    "syn": [
+      "grave",
+      "solemn",
+      "pensive"
+    ],
+    "ant": [
+      "flighty",
+      "fickle"
+    ],
+    "kmSyn": [
+      "ធ្ងន់ធ្ងរ",
+      "ម៉ឺងម៉ាត់"
+    ]
+  },
+  "shrewd": {
+    "syn": [
+      "clever",
+      "cunning",
+      "crafty"
+    ],
+    "ant": [
+      "unthinking",
+      "careless"
+    ],
+    "kmSyn": [
+      "ឆ្លាតប៉ិនប្រសប់"
+    ]
+  },
+  "shy": {
+    "syn": [
+      "bashful",
+      "timid"
+    ],
+    "ant": [
+      "bold",
+      "aggressive"
+    ],
+    "kmSyn": [
+      "អៀន"
+    ]
+  },
+  "sick": {
+    "syn": [
+      "ill",
+      "ailing"
+    ],
+    "ant": [
+      "well",
+      "healthy"
+    ],
+    "kmSyn": [
+      "ឈឺ"
     ]
   },
   "simple": {
@@ -2904,6 +7658,50 @@
       "មិនក្លែងក្លាយ"
     ]
   },
+  "slim": {
+    "syn": [
+      "slender",
+      "thin",
+      "svelte"
+    ],
+    "ant": [
+      "stout",
+      "stocky"
+    ],
+    "kmSyn": [
+      "ស្លីម",
+      "រាងស្តើង"
+    ]
+  },
+  "sluggish": {
+    "syn": [
+      "listless",
+      "lethargic",
+      "inactive"
+    ],
+    "ant": [
+      "quick",
+      "speedy"
+    ],
+    "kmSyn": [
+      "យឺតយ៉ាវ",
+      "អសកម្ម"
+    ]
+  },
+  "small": {
+    "syn": [
+      "little",
+      "insignificant",
+      "trivial"
+    ],
+    "ant": [
+      "large",
+      "important"
+    ],
+    "kmSyn": [
+      "តូច"
+    ]
+  },
   "smart": {
     "syn": [
       "intelligent",
@@ -2925,6 +7723,158 @@
       "រហ័សរហួន"
     ]
   },
+  "smooth": {
+    "syn": [
+      "slick",
+      "glossy",
+      "level"
+    ],
+    "ant": [
+      "rough"
+    ],
+    "kmSyn": [
+      "រលោង"
+    ]
+  },
+  "sociable": {
+    "syn": [
+      "friendly",
+      "cordial",
+      "gregarious"
+    ],
+    "ant": [
+      "unfriendly",
+      "aloof"
+    ],
+    "kmSyn": [
+      "ចូលចិត្តរាប់អានគេ"
+    ]
+  },
+  "sorrow": {
+    "syn": [
+      "woe",
+      "anguish",
+      "grief"
+    ],
+    "ant": [
+      "joy",
+      "ecstasy"
+    ],
+    "kmSyn": [
+      "ទុក្ខព្រួយ"
+    ]
+  },
+  "special": {
+    "syn": [
+      "exceptional",
+      "notable",
+      "particular"
+    ],
+    "ant": [
+      "ordinary",
+      "usual"
+    ],
+    "kmSyn": [
+      "ពិសេស"
+    ]
+  },
+  "spontaneous": {
+    "syn": [
+      "instinctive",
+      "automatic",
+      "natural"
+    ],
+    "ant": [
+      "planned",
+      "rehearsed"
+    ],
+    "kmSyn": [
+      "កើតឡើងដោយឯកឯង"
+    ]
+  },
+  "stable": {
+    "syn": [
+      "steady",
+      "unchanging",
+      "settled"
+    ],
+    "ant": [
+      "unsettled"
+    ],
+    "kmSyn": [
+      "មានស្ថិរភាព"
+    ]
+  },
+  "stationary": {
+    "syn": [
+      "fixed",
+      "immobile",
+      "firm"
+    ],
+    "ant": [
+      "movable",
+      "portable"
+    ],
+    "kmSyn": [
+      "នៅនឹងកន្លែង"
+    ]
+  },
+  "stimulate": {
+    "syn": [
+      "rouse",
+      "stir",
+      "motivate"
+    ],
+    "ant": [
+      "stifle",
+      "suppress"
+    ],
+    "kmSyn": [
+      "ជំរុញ",
+      "រំញោច"
+    ]
+  },
+  "stop": {
+    "syn": [
+      "quit",
+      "cease",
+      "terminate"
+    ],
+    "ant": [
+      "start",
+      "begin"
+    ],
+    "kmSyn": [
+      "ឈប់",
+      "បញ្ឈប់"
+    ]
+  },
+  "strenuous": {
+    "syn": [
+      "vigorous",
+      "laborious"
+    ],
+    "ant": [
+      "effortless",
+      "easy"
+    ],
+    "kmSyn": [
+      "ដែលត្រូវប្រើកម្លាំងខ្លាំង"
+    ]
+  },
+  "strict": {
+    "syn": [
+      "stringent",
+      "severe",
+      "stern"
+    ],
+    "ant": [
+      "lenient"
+    ],
+    "kmSyn": [
+      "តឹងរ៉ឹង"
+    ]
+  },
   "strong": {
     "syn": [
       "powerful",
@@ -2932,7 +7882,8 @@
       "sturdy",
       "mighty",
       "tough",
-      "durable"
+      "durable",
+      "potent"
     ],
     "ant": [
       "weak",
@@ -2945,6 +7896,34 @@
       "ខ្លាំង",
       "មាំមួន",
       "មានអំណាច"
+    ]
+  },
+  "stupid": {
+    "syn": [
+      "unintelligent",
+      "dense",
+      "foolish"
+    ],
+    "ant": [
+      "knowledgeable",
+      "smart"
+    ],
+    "kmSyn": [
+      "ល្ងង់"
+    ]
+  },
+  "subsequent": {
+    "syn": [
+      "following",
+      "succeeding",
+      "latter"
+    ],
+    "ant": [
+      "preceding",
+      "previous"
+    ],
+    "kmSyn": [
+      "បន្ទាប់មក"
     ]
   },
   "succeed": {
@@ -2967,25 +7946,249 @@
       "មានបាន"
     ]
   },
+  "successful": {
+    "syn": [
+      "thriving",
+      "prosperous",
+      "triumphant"
+    ],
+    "ant": [
+      "failing",
+      "unsuccessful"
+    ],
+    "kmSyn": [
+      "ជោគជ័យ"
+    ]
+  },
+  "sufficient": {
+    "syn": [
+      "ample",
+      "enough",
+      "adequate"
+    ],
+    "ant": [
+      "lacking",
+      "insufficient"
+    ],
+    "kmSyn": [
+      "គ្រប់គ្រាន់"
+    ]
+  },
+  "superb": {
+    "syn": [
+      "magnificent",
+      "exquisite"
+    ],
+    "ant": [
+      "inferior",
+      "mediocre"
+    ],
+    "kmSyn": [
+      "ល្អអស្ចារ្យ"
+    ]
+  },
+  "suppress": {
+    "syn": [
+      "restrain",
+      "inhibit",
+      "squelch"
+    ],
+    "ant": [
+      "foster",
+      "encourage"
+    ],
+    "kmSyn": [
+      "បង្ក្រាប",
+      "ទប់ស្កាត់"
+    ]
+  },
+  "surplus": {
+    "syn": [
+      "excess",
+      "additional",
+      "extra"
+    ],
+    "ant": [
+      "lack",
+      "deficit"
+    ],
+    "kmSyn": [
+      "លើសតម្រូវការ",
+      "អតិរេក"
+    ]
+  },
+  "swift": {
+    "syn": [
+      "fast",
+      "speedy",
+      "hasty"
+    ],
+    "ant": [
+      "slow",
+      "sluggish"
+    ],
+    "kmSyn": [
+      "រហ័ស"
+    ]
+  },
+  "synthetic": {
+    "syn": [
+      "man-made",
+      "artificial"
+    ],
+    "ant": [
+      "natural"
+    ],
+    "kmSyn": [
+      "សំយោគ",
+      "សិប្បនិម្មិត"
+    ]
+  },
+  "tall": {
+    "syn": [
+      "high",
+      "lofty"
+    ],
+    "ant": [
+      "short"
+    ],
+    "kmSyn": [
+      "ខ្ពស់"
+    ]
+  },
+  "tangible": {
+    "syn": [
+      "concrete",
+      "definite"
+    ],
+    "ant": [
+      "vague",
+      "ambiguous"
+    ],
+    "kmSyn": [
+      "អាចប៉ះបាន",
+      "ជាក់ស្តែង"
+    ]
+  },
+  "taut": {
+    "syn": [
+      "tense",
+      "tight",
+      "stiff"
+    ],
+    "ant": [
+      "relaxed"
+    ],
+    "kmSyn": [
+      "តឹង"
+    ]
+  },
+  "tender": {
+    "syn": [
+      "delicate",
+      "gentle",
+      "affectionate"
+    ],
+    "ant": [
+      "harsh",
+      "rough"
+    ],
+    "kmSyn": [
+      "ទន់ភ្លន់",
+      "ទន់"
+    ]
+  },
   "terrible": {
     "syn": [
       "awful",
       "horrible",
       "dreadful",
       "appalling",
-      "atrocious"
+      "atrocious",
+      "vile"
     ],
     "ant": [
       "wonderful",
       "great",
       "excellent",
-      "pleasant"
+      "pleasant",
+      "superb"
     ],
     "kmSyn": [
       "គួរឱ្យខ្លាច",
       "អាក្រក់ណាស់",
       "រន្ធត់",
-      "អាក្រក់ក្រៃលែង"
+      "អាក្រក់ក្រៃលែង",
+      "អាក្រក់ខ្លាំង"
+    ]
+  },
+  "thaw": {
+    "syn": [
+      "melt",
+      "defrost"
+    ],
+    "ant": [
+      "freeze"
+    ],
+    "kmSyn": [
+      "រលាយទឹកកក"
+    ]
+  },
+  "thrifty": {
+    "syn": [
+      "economical",
+      "frugal",
+      "prudent"
+    ],
+    "ant": [
+      "wasteful",
+      "extravagant"
+    ],
+    "kmSyn": [
+      "សន្សំសំចៃ"
+    ]
+  },
+  "thrive": {
+    "syn": [
+      "prosper",
+      "flourish",
+      "develop"
+    ],
+    "ant": [
+      "fail",
+      "fade",
+      "shrivel"
+    ],
+    "kmSyn": [
+      "រីកចម្រើន"
+    ]
+  },
+  "total": {
+    "syn": [
+      "whole",
+      "entire",
+      "complete"
+    ],
+    "ant": [
+      "partial"
+    ],
+    "kmSyn": [
+      "សរុប",
+      "ទាំងមូល"
+    ]
+  },
+  "trivial": {
+    "syn": [
+      "insignificant",
+      "worthless"
+    ],
+    "ant": [
+      "important",
+      "crucial"
+    ],
+    "kmSyn": [
+      "តូចតាច",
+      "ឥតសារៈសំខាន់"
     ]
   },
   "true": {
@@ -3030,6 +8233,49 @@
       "ពឹងពាក់"
     ]
   },
+  "turbulent": {
+    "syn": [
+      "tumultuous",
+      "blustering",
+      "violent"
+    ],
+    "ant": [
+      "calm",
+      "peaceful"
+    ],
+    "kmSyn": [
+      "ច្របូកច្របល់",
+      "ខ្លាំងក្លា"
+    ]
+  },
+  "turmoil": {
+    "syn": [
+      "commotion",
+      "disturbance",
+      "fracas"
+    ],
+    "ant": [
+      "quiet",
+      "tranquility"
+    ],
+    "kmSyn": [
+      "ភាពចលាចល"
+    ]
+  },
+  "unbiased": {
+    "syn": [
+      "impartial",
+      "unprejudiced",
+      "fair"
+    ],
+    "ant": [
+      "prejudiced",
+      "partial"
+    ],
+    "kmSyn": [
+      "មិនលម្អៀង"
+    ]
+  },
   "understand": {
     "syn": [
       "comprehend",
@@ -3071,13 +8317,30 @@
       "ដាច់ដោយឡែក"
     ]
   },
+  "upset": {
+    "syn": [
+      "perturb",
+      "ruffle",
+      "agitate"
+    ],
+    "ant": [
+      "soothe",
+      "calm"
+    ],
+    "kmSyn": [
+      "ធ្វើឱ្យអន់ចិត្ត",
+      "រំខាន"
+    ]
+  },
   "urgent": {
     "syn": [
       "pressing",
       "critical",
       "crucial",
       "immediate",
-      "emergency"
+      "emergency",
+      "important",
+      "imperative"
     ],
     "ant": [
       "unimportant",
@@ -3111,6 +8374,47 @@
       "ផ្តល់ផលល្អ"
     ]
   },
+  "vacant": {
+    "syn": [
+      "unoccupied",
+      "empty"
+    ],
+    "ant": [
+      "filled",
+      "occupied"
+    ],
+    "kmSyn": [
+      "ទំនេរ"
+    ]
+  },
+  "vague": {
+    "syn": [
+      "unclear",
+      "obscure",
+      "indistinct"
+    ],
+    "ant": [
+      "clear",
+      "definite"
+    ],
+    "kmSyn": [
+      "មិនច្បាស់លាស់"
+    ]
+  },
+  "valiant": {
+    "syn": [
+      "courageous",
+      "brave",
+      "heroic"
+    ],
+    "ant": [
+      "cowardly",
+      "fearful"
+    ],
+    "kmSyn": [
+      "ក្លាហាន"
+    ]
+  },
   "valuable": {
     "syn": [
       "precious",
@@ -3129,6 +8433,36 @@
       "មានតម្លៃខ្ពស់",
       "កម្ររកបាន",
       "មានប្រយោជន៍"
+    ]
+  },
+  "vibrate": {
+    "syn": [
+      "shake",
+      "quiver",
+      "tremble"
+    ],
+    "ant": [
+      "firm",
+      "steady"
+    ],
+    "kmSyn": [
+      "ញ័រ",
+      "រំញ័រ"
+    ]
+  },
+  "vicious": {
+    "syn": [
+      "malicious",
+      "spiteful",
+      "ferocious"
+    ],
+    "ant": [
+      "kind",
+      "humane"
+    ],
+    "kmSyn": [
+      "កាចសាហាវ",
+      "ព្យាបាទ"
     ]
   },
   "victory": {
@@ -3151,6 +8485,48 @@
       "ជ័យជំនះ"
     ]
   },
+  "virtuous": {
+    "syn": [
+      "moral",
+      "righteous",
+      "angelic"
+    ],
+    "ant": [
+      "sinful",
+      "wicked"
+    ],
+    "kmSyn": [
+      "ប្រកបដោយគុណធម៌"
+    ]
+  },
+  "vulgar": {
+    "syn": [
+      "offensive",
+      "uncouth",
+      "coarse"
+    ],
+    "ant": [
+      "refined",
+      "tasteful"
+    ],
+    "kmSyn": [
+      "អសុរោះ",
+      "ឈ្លើយ"
+    ]
+  },
+  "wealth": {
+    "syn": [
+      "riches",
+      "prosperity",
+      "assets"
+    ],
+    "ant": [
+      "poverty"
+    ],
+    "kmSyn": [
+      "ទ្រព្យសម្បត្តិ"
+    ]
+  },
   "wealthy": {
     "syn": [
       "rich",
@@ -3171,19 +8547,78 @@
       "សម្បូរសប្បាយ"
     ]
   },
+  "weary": {
+    "syn": [
+      "tired",
+      "fatigued",
+      "lethargic"
+    ],
+    "ant": [
+      "energetic",
+      "lively"
+    ],
+    "kmSyn": [
+      "ហត់នឿយ"
+    ]
+  },
+  "wholehearted": {
+    "syn": [
+      "earnest",
+      "sincere"
+    ],
+    "ant": [
+      "insincere"
+    ],
+    "kmSyn": [
+      "អស់ពីចិត្ត"
+    ]
+  },
+  "wild": {
+    "syn": [
+      "uncivilized",
+      "savage",
+      "reckless"
+    ],
+    "ant": [
+      "tame",
+      "calm"
+    ],
+    "kmSyn": [
+      "ព្រៃ",
+      "មិនចេះទប់ខ្លួន"
+    ]
+  },
+  "win": {
+    "syn": [
+      "triumph",
+      "succeed",
+      "prevail"
+    ],
+    "ant": [
+      "lose"
+    ],
+    "kmSyn": [
+      "ឈ្នះ"
+    ]
+  },
   "wise": {
     "syn": [
       "intelligent",
       "knowledgeable",
       "sensible",
       "prudent",
-      "sage"
+      "sage",
+      "knowing",
+      "scholarly",
+      "smart"
     ],
     "ant": [
       "foolish",
       "stupid",
       "ignorant",
-      "unwise"
+      "unwise",
+      "dull",
+      "uneducated"
     ],
     "kmSyn": [
       "ឆ្លាតវៃ",
@@ -3198,12 +8633,15 @@
       "fantastic",
       "terrific",
       "splendid",
-      "superb"
+      "superb",
+      "incredible"
     ],
     "ant": [
       "terrible",
       "dreadful",
-      "awful"
+      "awful",
+      "ordinary",
+      "blah"
     ],
     "kmSyn": [
       "អស្ចារ្យ",
@@ -3212,13 +8650,29 @@
       "ល្អប្លែក"
     ]
   },
+  "worn": {
+    "syn": [
+      "used",
+      "impaired",
+      "old"
+    ],
+    "ant": [
+      "new",
+      "fresh"
+    ],
+    "kmSyn": [
+      "សឹករេចរឹល",
+      "ចាស់"
+    ]
+  },
   "wrong": {
     "syn": [
       "incorrect",
       "mistaken",
       "erroneous",
       "inaccurate",
-      "false"
+      "false",
+      "untrue"
     ],
     "ant": [
       "right",
@@ -3232,6 +8686,36 @@
       "ខុសឆ្គង",
       "ភាន់ច្រឡំ"
     ]
+  },
+  "yield": {
+    "syn": [
+      "produce",
+      "bear",
+      "provide"
+    ],
+    "ant": [
+      "keep",
+      "retain"
+    ],
+    "kmSyn": [
+      "ផ្តល់ផល",
+      "ផ្តល់ឱ្យ"
+    ]
+  },
+  "zenith": {
+    "syn": [
+      "peak",
+      "pinnacle",
+      "apex"
+    ],
+    "ant": [
+      "bottom",
+      "base"
+    ],
+    "kmSyn": [
+      "ចំណុចកំពូល"
+    ]
   }
 };
+  window.KD.thesaurus = window.KD.data.thesaurus;
 })();

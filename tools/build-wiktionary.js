@@ -20,6 +20,8 @@ const TOEFL_IFL_CURATED = path.join(ROOT, 'data-source', 'toefl_ifl_curated.js')
 const IFL_500_CURATED = path.join(ROOT, 'data-source', 'ifl_500_curated.js');
 const EALD_CURATED = path.join(ROOT, 'data-source', 'eald_dictionary_curated.js');
 const PHRASEBOOK_CURATED = path.join(ROOT, 'data-source', 'phrasebook_curated.js');
+const SYN_ANT_CURATED = path.join(ROOT, 'data-source', 'synonyms_antonyms_curated.js');
+const VERB_FORMS_CURATED = path.join(ROOT, 'data-source', 'verb_forms_curated.js');
 const OUT_DIR = path.join(ROOT, 'src', 'data', 'shards');
 
 const POS_MAP = [
@@ -210,6 +212,24 @@ if (fs.existsSync(PHRASEBOOK_CURATED)) {
   }
 }
 
+// 12. Inject Curated Synonyms & Antonyms (472 entries, CAM-EDU)
+if (fs.existsSync(SYN_ANT_CURATED)) {
+  console.log('Processing Curated Synonyms & Antonyms Vocabulary...');
+  const saWords = require(SYN_ANT_CURATED);
+  for (const item of saWords) {
+    addWord(item.en, item.km, item.pos || 'o', '', '', true);
+  }
+}
+
+// 13. Inject Curated 1,000 English Verb Forms (999 verbs, CAM-EDU)
+if (fs.existsSync(VERB_FORMS_CURATED)) {
+  console.log('Processing Curated 1,000 English Verb Forms Vocabulary...');
+  const vfWords = require(VERB_FORMS_CURATED);
+  for (const item of vfWords) {
+    addWord(item.en, item.km, 'v', '', '', true);
+  }
+}
+
 console.log(`Total indexed vocabulary: ${entries.size}`);
 
 // Group into shards A-Z and _
@@ -263,7 +283,7 @@ const manifest = `/* Generated Shard Manifest */\nObject.assign(window.KD.data.s
   keys,
   counts,
   total: totalWords,
-  attribution: 'Curated vocabulary from EALD Bilingual Dictionary, English-Khmer Phrasebook, 500+ Essential Words for IFL, 200+ TOEFL Words for IFL, Daily Conversation, English for Cambodia (G7-G12), Newspapers, & Wiktionary.'
+  attribution: 'Curated vocabulary from 1,000 English Verb Forms, Synonyms & Antonyms (CAM-EDU), EALD Bilingual Dictionary, English-Khmer Phrasebook, 500+ Essential Words for IFL, 200+ TOEFL Words for IFL, Daily Conversation, English for Cambodia (G7-G12), Newspapers, & Wiktionary.'
 })});\n`;
 
 fs.writeFileSync(path.join(OUT_DIR, 'manifest.js'), manifest, 'utf8');

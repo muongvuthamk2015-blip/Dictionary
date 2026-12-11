@@ -50,6 +50,7 @@ window.KD.data.registerShard("j", [
 ["joint-venture",["n","សមាគម","",""]],
 ["jointly agreed",["adj","ព្រម","",""]],
 ["joke",["n","រឿងកំប្លែង; ពាក្យនិយាយលេង; ល្បែងលេងសើច; ហាសវត្ថុ","His funny joke caused everyone to smile and laugh.","រឿងកំប្លែងរបស់គាត់បានធ្វើឱ្យមនុស្សគ្រប់គ្នាញញឹមនិងអស់សំណើច។"]],
+["jolly",["adj","រីករាយ","",""]],
 ["jolt",["v","ក្រឡុក","",""]],
 ["Jordan",["o","ហ៊្សកដានី","",""]],
 ["journal",["n","ទស្សនាវដ្ដី","",""]],
@@ -60,6 +61,7 @@ window.KD.data.registerShard("j", [
 ["joyful",["adj","ក្លា; អរ","",""]],
 ["joyous",["adj","សុខ","",""]],
 ["Juba",["o","ជូបា","",""]],
+["jubilant",["adj","រីករាយយ៉ាងខ្លាំង","",""]],
 ["Jubilation",["n","ភាពរីករាយយ៉ាងក្រៃលែង","There was widespread jubilation in the streets when the home team won.","មានការអបអរសាទរនិងសប្បាយរីករាយយ៉ាងក្រៃលែងតាមដងផ្លូវនៅពេលក្រុមម្ចាស់ផ្ទះឈ្នះ។"]],
 ["Judas goat",["n","ធ្នាក់","",""]],
 ["judge",["v","កាត់","The impartial judge reviewed all submitted evidence.","ចៅក្រមដែលឥតលម្អៀងបានពិនិត្យមើលរាល់ភស្តុតាងដែលបានដាក់ជូន។"],["n","ចៅក្រម; កាត់ក្តី; ចៅក្រម; សុភា","The impartial judge reviewed all submitted evidence.","ចៅក្រមដែលឥតលម្អៀងបានពិនិត្យមើលរាល់ភស្តុតាងដែលបានដាក់ជូន។"]],
@@ -90,7 +92,7 @@ window.KD.data.registerShard("j", [
 ["just wait until",["conj","ចាំ","",""]],
 ["justice",["n","យុត្តិធម៌; តុលាការ","Equal justice under law protects every citizen.","យុត្តិធម៌ស្មើភាពគ្នាក្រោមច្បាប់ការពារប្រជាពលរដ្ឋគ្រប់រូប។"]],
 ["justification",["n","ហេតុផល","",""]],
-["justify",["v","បង្ហាញហេតុផលថាត្រឹមត្រូវ","The report must justify the expense with clear evidence.",""]],
+["justify",["v","បង្ហាញហេតុផលត្រឹមត្រូវ; បង្ហាញហេតុផលថាត្រឹមត្រូវ","The report must justify the expense with clear evidence.",""]],
 ["juvenile",["n","យុវជន","",""]],
 ["Juxtaposition",["n","ការដាក់ទន្ទឹមគ្នាដើម្បីប្រៀបធៀប","The juxtaposition of traditional wooden huts next to modern skyscrapers is striking.","ការដាក់ទន្ទឹមគ្នារវាងផ្ទះឈើបុរាណនិងអគារខ្ពស់កប់ពពកទំនើបបង្កើតបានជាទិដ្ឋភាពគួរឲ្យចាប់អារម្មណ៍។"]]
 ]);

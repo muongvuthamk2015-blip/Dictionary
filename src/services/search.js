@@ -42,6 +42,25 @@
     cannot: 'can', could: 'can',
   };
 
+  // Auto-register inflected verb forms from the curated 1,000 Verb Forms dataset
+  // without overriding core irregular mappings above (e.g. went → go, saw → see).
+  if (window.KD.data && window.KD.data.verbForms) {
+    for (const [base, rows] of Object.entries(window.KD.data.verbForms)) {
+      for (const row of rows) {
+        for (let i = 1; i <= 4; i++) {
+          const cell = row[i];
+          if (!cell) continue;
+          for (const part of String(cell).split('/')) {
+            const form = part.trim().toLowerCase();
+            if (form && form !== base && !(form in IRREGULAR)) {
+              IRREGULAR[form] = base;
+            }
+          }
+        }
+      }
+    }
+  }
+
   const normalize = (s) => s.normalize('NFC').trim().toLowerCase();
   const isKhmer = (s) => KHMER_RE.test(s);
 

@@ -302,19 +302,74 @@
       .map((pos) => ({ pos, senses: entry.senses.filter((s) => s.pos === pos) }))
       .filter((g) => g.senses.length);
 
-    // Offline Thesaurus: Synonyms & Antonyms
+    // Offline Verb Forms (1,000 English Verb Forms: V1, V2, V3, -s/-es, -ing)
     const wordKey = entry.word.toLowerCase();
-    const thesEntry = (window.KD.thesaurus && window.KD.thesaurus[wordKey]) || null;
+    const verbRows = (window.KD.data && window.KD.data.verbForms && window.KD.data.verbForms[wordKey]) || null;
+    const makeVerbCell = (text) => {
+      const speakText = String(text || '').split('/')[0].replace(/\([^)]*\)/g, '').trim();
+      return h('td', null,
+        speech.supported && speakText
+          ? h('button', {
+              type: 'button',
+              class: 'verb-form-btn',
+              lang: 'en',
+              title: `Pronounce “${speakText}” · ស្តាប់សំឡេង`,
+              on: { click: () => speech.speak(speakText) },
+            }, text)
+          : h('span', { lang: 'en' }, text)
+      );
+    };
+    const verbFormsSection = verbRows && verbRows.length
+      ? h('section', { class: 'verb-forms-panel' },
+          h('h3', { class: 'verb-forms-title' },
+            h('span', { class: 'verb-forms-icon', 'aria-hidden': 'true' }, '📘'),
+            h('span', null, 'ទម្រង់កិរិយាសព្ទ · Verb Forms (V1 – V5)'),
+          ),
+          h('div', { class: 'verb-forms-table-wrap' },
+            h('table', { class: 'verb-forms-table' },
+              h('thead', null,
+                h('tr', null,
+                  h('th', null, 'Base (V1)'),
+                  h('th', null, 'Past (V2)'),
+                  h('th', null, 'Past Part. (V3)'),
+                  h('th', null, '-s / -es'),
+                  h('th', null, '-ing'),
+                  verbRows.length > 1 ? h('th', null, 'ន័យខ្មែរ') : null,
+                )
+              ),
+              h('tbody', null,
+                ...verbRows.map((row) =>
+                  h('tr', null,
+                    makeVerbCell(row[0]),
+                    makeVerbCell(row[1]),
+                    makeVerbCell(row[2]),
+                    makeVerbCell(row[3]),
+                    makeVerbCell(row[4]),
+                    verbRows.length > 1 ? h('td', { class: 'verb-km-cell', lang: 'km' }, row[5]) : null,
+                  )
+                )
+              )
+            )
+          ),
+        )
+      : null;
+
+    // Offline Thesaurus: Synonyms & Antonyms
+    const thesMap = (window.KD.data && window.KD.data.thesaurus) || window.KD.thesaurus;
+    const thesEntry = (thesMap && thesMap[wordKey]) || null;
+    const kmSynDisplay = thesEntry && thesEntry.kmSyn
+      ? (Array.isArray(thesEntry.kmSyn) ? thesEntry.kmSyn.join(' · ') : String(thesEntry.kmSyn))
+      : '';
     const thesaurusSection = thesEntry
       ? h('section', { class: 'thesaurus-panel' },
           h('h3', { class: 'thesaurus-title' },
             h('span', { class: 'thesaurus-icon' }, '🔄'),
-            h('span', null, 'ពាក្យន័យដូច & ស្រដៀង · Synonyms & Related Words'),
+            h('span', null, 'ពាក្យន័យដូច & ន័យផ្ទុយ · Synonyms & Antonyms'),
           ),
-          thesEntry.kmSyn
+          kmSynDisplay
             ? h('div', { class: 'km-syn-box' },
                 h('span', { class: 'syn-label' }, 'ន័យស្រដៀងជាភាសាខ្មែរ: '),
-                h('span', { class: 'km-syn-text', lang: 'km' }, thesEntry.kmSyn),
+                h('span', { class: 'km-syn-text', lang: 'km' }, kmSynDisplay),
               )
             : null,
           thesEntry.syn && thesEntry.syn.length
@@ -395,6 +450,7 @@
           ),
         ),
       ),
+      verbFormsSection,
       thesaurusSection,
       enDefSection,
     );
@@ -723,11 +779,16 @@
    */
   async function openWord(word, scroll = false) {
     await loader.ensureFor(word);
-    if (!findEntry(word)) return false;
     state.query = word;
     els.input.value = word;
+    if (els.clearSearch) els.clearSearch.hidden = !word;
     state.pos = 'all';
     for (const chip of els.filters.children) chip.setAttribute('aria-pressed', String(chip.dataset.pos === 'all'));
+    if (!findEntry(word)) {
+      await runSearch('top');
+      if (scroll && narrow.matches) els.detail.scrollIntoView({ behavior: reduceMotion.matches ? 'auto' : 'smooth', block: 'start' });
+      return false;
+    }
     await runSearch('none');
     selectWord(word, { record: true, scroll: scroll && narrow.matches });
     return true;

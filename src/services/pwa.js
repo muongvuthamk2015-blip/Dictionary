@@ -62,7 +62,7 @@
       banner.id = 'pwa-update-banner';
       banner.className = 'pwa-update-banner';
       banner.innerHTML = `
-        <span class="pwa-update-text">🎉 មានកំណែថ្មី <strong>v2.3.2</strong> (ពាក្យន័យដូច & កែសម្រួលទម្រង់បង្ហាញ)!</span>
+        <span class="pwa-update-text">🎉 មានកំណែថ្មី <strong>v2.5.0</strong> (បន្ថែម 1,000 កិរិយាសព្ទ & 472 ពាក្យន័យដូច/ផ្ទុយ)!</span>
         <button type="button" class="btn-update-now" onclick="window.KD.forceUpdate()">ចុច Update ភ្លាមៗ</button>
       `;
       document.body.prepend(banner);

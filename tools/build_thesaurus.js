@@ -835,6 +835,48 @@ const thesaurusData = {
   }
 };
 
+// Merge curated Synonyms & Antonyms (472 entries from CAM-EDU PDF)
+const synAntPath = path.resolve(__dirname, '..', 'data-source', 'synonyms_antonyms_curated.js');
+if (fs.existsSync(synAntPath)) {
+  const synAntList = require(synAntPath);
+
+  function mergeUnique(target, incoming) {
+    const seen = new Set(target.map((x) => x.toLowerCase()));
+    for (const raw of incoming || []) {
+      const val = String(raw || '').trim();
+      if (!val) continue;
+      const lower = val.toLowerCase();
+      if (!seen.has(lower)) {
+        seen.add(lower);
+        target.push(val);
+      }
+    }
+    return target;
+  }
+
+  for (const item of synAntList) {
+    const key = item.en.trim().toLowerCase();
+    if (!key) continue;
+    if (!thesaurusData[key]) {
+      thesaurusData[key] = { syn: [], ant: [], kmSyn: [] };
+    }
+    const entry = thesaurusData[key];
+    entry.syn = mergeUnique(entry.syn || [], item.syn || []);
+    entry.ant = mergeUnique(entry.ant || [], item.ant || []);
+    const kmParts = String(item.km || '')
+      .split(/[;,]/)
+      .map((s) => s.trim())
+      .filter(Boolean);
+    entry.kmSyn = mergeUnique(Array.isArray(entry.kmSyn) ? entry.kmSyn : (entry.kmSyn ? [entry.kmSyn] : []), kmParts);
+  }
+}
+
+// Sort keys alphabetically for clean output
+const sortedThesaurus = {};
+for (const key of Object.keys(thesaurusData).sort()) {
+  sortedThesaurus[key] = thesaurusData[key];
+}
+
 const outputPath = path.resolve(__dirname, '..', 'src', 'data', 'thesaurus.js');
 const jsContent = `/**
  * Curated Offline Thesaurus: Synonyms (ពាក្យន័យដូច) & Antonyms (ពាក្យផ្ទុយ)
@@ -844,9 +886,10 @@ const jsContent = `/**
   'use strict';
   window.KD = window.KD || {};
   window.KD.data = window.KD.data || {};
-  window.KD.data.thesaurus = ${JSON.stringify(thesaurusData, null, 2)};
+  window.KD.data.thesaurus = ${JSON.stringify(sortedThesaurus, null, 2)};
+  window.KD.thesaurus = window.KD.data.thesaurus;
 })();
 `;
 
 fs.writeFileSync(outputPath, jsContent, 'utf8');
-console.log('Successfully written thesaurus with', Object.keys(thesaurusData).length, 'entries to', outputPath);
+console.log('Successfully written thesaurus with', Object.keys(sortedThesaurus).length, 'entries to', outputPath);

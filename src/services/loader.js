@@ -30,7 +30,7 @@
     if (loading.has(key)) return loading.get(key);
     const promise = new Promise((resolve) => {
       const script = document.createElement('script');
-      script.src = `src/data/shards/${encodeURIComponent(key)}.js`;
+      script.src = `src/data/shards/${encodeURIComponent(key)}.js?v=2.5.0`;
       script.async = true;
       script.onload = () => {
         const rows = shardRows[key] || [];

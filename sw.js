@@ -1,9 +1,9 @@
 /**
  * Service Worker for English-Khmer Dictionary PWA
- * Provides 100% offline functionality for all 10,961+ words.
+ * Provides 100% offline functionality for all 11,346+ words, verb forms, and thesaurus.
  */
 
-const CACHE_NAME = 'khmer-dic-v2.4.0';
+const CACHE_NAME = 'khmer-dic-v2.5.0';
 
 // All alphabet shards A-Z and _
 const SHARD_FILES = [
@@ -19,6 +19,7 @@ const PRECACHE_URLS = [
   './src/app.js',
   './src/data/dictionary.js',
   './src/data/thesaurus.js',
+  './src/data/verbForms.js',
   './src/data/shards/manifest.js',
   './src/services/search.js',
   './src/services/loader.js',
@@ -74,7 +75,9 @@ self.addEventListener('fetch', event => {
                      url.pathname.includes('/src/styles.css') ||
                      url.pathname.includes('/src/app.js') ||
                      url.pathname.includes('/src/services/') ||
-                     url.pathname.includes('/src/data/thesaurus.js');
+                     url.pathname.includes('/src/data/thesaurus.js') ||
+                     url.pathname.includes('/src/data/verbForms.js') ||
+                     url.pathname.includes('/src/data/shards/manifest.js');
 
   if (isAppShell) {
     event.respondWith(
